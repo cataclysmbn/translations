@@ -1,5 +1,4 @@
 # Translators:
-# hiro9888 <hiro9888@gmail.com>, 2026
 # HuanSen233, 2026
 # 2d5da1cfdc39ef9b402f18bfee009cb2_46cf527, 2026
 # H_Hedgehog, 2026
@@ -9,14 +8,15 @@
 # LuXts, 2026
 # Zarathustra, 2026
 # 皮皮山上的咕咕⑨, 2026
-# Jeremy Wu <jeremy7986111@yahoo.com.tw>, 2026
 # Coolthulhu <Coolthulhu@gmail.com>, 2026
+# hiro9888 <hiro9888@gmail.com>, 2026
+# Jeremy Wu <jeremy7986111@yahoo.com.tw>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-11 23:58+0000\n"
-"Last-Translator: Coolthulhu <Coolthulhu@gmail.com>, 2026\n"
+"POT-Creation-Date: 2026-12-13 04:37+0000\n"
+"Last-Translator: Jeremy Wu <jeremy7986111@yahoo.com.tw>, 2026\n"
 "Language-Team: Chinese (Taiwan) (https://app.transifex.com/bn-team/teams/113585/zh_TW/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -34540,7 +34540,7 @@ msgstr "\"跟你的脑袋说再见吧！\""
 
 #: data/json/speech.jsonc
 msgid "\"Hudda hudda huh!\""
-msgstr ""
+msgstr "唔哒唔哒哈！"
 
 #: data/json/spells_trap.json
 msgid "Can Alarm Trigger"
@@ -52206,7 +52206,7 @@ msgid ""
 "carbide in an arc furnace."
 msgstr "焦炭和石灰的粉末混合物，可以在電弧爐中熔煉成可用的碳化鈣。"
 
-#: data/json/items/ammo.json
+#: data/json/items/ammo.json data/json/items/ammo_types.json
 msgid "coal"
 msgid_plural "coals"
 msgstr[0] "煤炭"
@@ -133646,7 +133646,7 @@ msgstr "疯人士兵击发了它的狙击步枪！"
 #: data/json/monsters/feral_humans.jsonc
 msgid "feral burner"
 msgid_plural "feral burners"
-msgstr[0] ""
+msgstr[0] "疯人喷火兵"
 
 #. ~ Description for {'str': 'feral burner'}
 #: data/json/monsters/feral_humans.jsonc
@@ -133656,10 +133656,11 @@ msgid ""
 "soldier, now feral with rage.  Tense, dirty hands grip a working "
 "flamethrower as they peer from their mask for threats."
 msgstr ""
+"当子弹不足以阻止世界末日时，军方动用了火焰。而他们失败的代价，便是眼前这名衣衫褴褛、浑身浴血的士兵——如今他已被狂怒吞噬，彻底陷入疯狂。一双紧绷而肮脏的手死死攥着一把仍能运作的喷火器，他正透过面具搜寻着四周的威胁。"
 
 #: data/json/monsters/feral_humans.jsonc
 msgid "The feral burner fires their flamethrower!"
-msgstr ""
+msgstr "疯人喷火兵喷射了火焰！"
 
 #: data/json/monsters/feral_humans.jsonc
 msgid "feral armored bio-operator"
@@ -242147,6 +242148,18 @@ msgid ""
 msgstr "显而易见，这个激愤且亢奋的人已经失去了理智，试图仅凭手中的一把刀去对抗不死生物。"
 
 #: data/mods/Civilians/civilians.json
+msgid "furious prisoner"
+msgid_plural "furious prisoners"
+msgstr[0] "暴怒的囚犯"
+
+#. ~ Description for {'str': 'furious prisoner'}
+#: data/mods/Civilians/civilians.json
+msgid ""
+"This prisoner seems rabid with rage, trying to beat the undead with their "
+"own hands."
+msgstr "这名囚犯似乎狂怒得失去了理智，正试图徒手痛击丧尸。"
+
+#: data/mods/Civilians/civilians.json
 msgid "hospitalized human"
 msgid_plural "hospitalized humans"
 msgstr[0] "住院病患"
@@ -294142,6 +294155,14 @@ msgid "You memorized the recipe for %s!"
 msgstr "你記住了 %s 的配方!"
 
 #: src/crafting.cpp
+msgid "You don't have the necessary tools to continue crafting!"
+msgstr "你沒有所需的工具來繼續製作！"
+
+#: src/crafting.cpp
+msgid "<npcname> don't have the necessary tools to continue crafting!"
+msgstr "<npcname>没有继续制造所需的工具！"
+
+#: src/crafting.cpp
 msgid "You don't have the required components to continue crafting!"
 msgstr "你沒有所需的元件來繼續製作！"
 
@@ -294164,14 +294185,6 @@ msgstr ""
 #: src/crafting.cpp
 msgid "You stop crafting."
 msgstr "你停止製作。"
-
-#: src/crafting.cpp
-msgid "You don't have the necessary tools to continue crafting!"
-msgstr "你沒有所需的工具來繼續製作！"
-
-#: src/crafting.cpp
-msgid "<npcname> don't have the necessary tools to continue crafting!"
-msgstr "<npcname>没有继续制造所需的工具！"
 
 #: src/crafting.cpp
 msgid "Use which selection of components?"
@@ -308629,12 +308642,12 @@ msgstr "<bold>近战伤害</bold>："
 #: src/item.cpp
 #, c-format
 msgid "Minimum range: %s"
-msgstr ""
+msgstr "最小范围：%s"
 
 #: src/item.cpp
 #, c-format
 msgid "Maximum range: %s"
-msgstr ""
+msgstr "最大范围：%s"
 
 #: src/item.cpp
 msgid "<bold>Techniques when worn</bold>: "
@@ -325222,6 +325235,22 @@ msgstr "自動瞄準目標"
 #: src/options.cpp
 msgid "If true, automatically follow the crosshair when firing/throwing."
 msgstr "設定為 [是], 會自動把游標移動到可攻擊或投擲的目標上。"
+
+#: src/options.cpp
+msgid "Initial aim target"
+msgstr "初始瞄准目标"
+
+#: src/options.cpp
+msgid "Choose where to put the crosshair when you start aiming."
+msgstr "选择开始瞄准时准星的位置。"
+
+#: src/options.cpp
+msgid "Closest target"
+msgstr "最近的目标"
+
+#: src/options.cpp
+msgid "Last target"
+msgstr "上一个目标"
 
 #: src/options.cpp
 msgid "Reaim after firing"
