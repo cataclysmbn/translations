@@ -10,7 +10,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-14 07:51+0000\n"
+"POT-Creation-Date: 2026-12-15 02:46+0000\n"
 "Last-Translator: Coolthulhu <Coolthulhu@gmail.com>, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/bn-team/teams/113585/ja/)\n"
 "MIME-Version: 1.0\n"
@@ -20170,6 +20170,10 @@ msgstr "ジャンクフードを食べた"
 #: data/json/morale_types.json
 msgid "Wheat Allergy"
 msgstr "小麦アレルギー"
+
+#: data/json/morale_types.json
+msgid "Nut Allergy"
+msgstr ""
 
 #: data/json/morale_types.json
 msgid "Enjoyed sugary food"
@@ -131195,7 +131199,7 @@ msgstr "プレイヤー"
 msgid "Monster"
 msgstr "モンスター"
 
-#: data/json/lua/iuse/item_var_viewer.lua src/options.cpp
+#: data/json/lua/iuse/item_var_viewer.lua src/options.cpp src/wish.cpp
 msgid "NPC"
 msgstr "NPC"
 
@@ -144162,6 +144166,18 @@ msgid ""
 "suffer morale penalties and obtain less nutrition from them."
 msgstr ""
 "小麦や燕麦など、ほとんどの種類の穀物を食べられない珍しいアレルギーを持つ。穀物を食べることは可能だが、意欲が低下し、得られる栄養が減少する。"
+
+#: data/json/mutations/mutations.json
+msgid "Nut Intolerance"
+msgstr ""
+
+#. ~ Description for {'str': 'Nut Intolerance'}
+#: data/json/mutations/mutations.json
+msgid ""
+"You have a common allergy to peanuts and tree nuts.  It's possible for you "
+"to eat them, but you will suffer morale penalties and obtain less nutrition "
+"from them."
+msgstr ""
 
 #: data/json/mutations/mutations.json
 msgid "Sweet Tooth"
@@ -188612,7 +188628,7 @@ msgstr "武器"
 #: data/json/recipes/recipes.json
 #: data/mods/Arcana_BN/recipes/recipe_categories.json
 #: data/mods/DinoMod/recipes/recipes.json
-#: data/mods/MagicalNights/qualities.json src/crafting_gui.cpp
+#: data/mods/MagicalNights/qualities.json src/crafting_gui.cpp src/wish.cpp
 msgid "ALL"
 msgstr "すべて"
 
@@ -336767,9 +336783,24 @@ msgstr "ポイント:%d 視認:%d 醜悪:%d"
 
 #: src/wish.cpp
 #, c-format
-msgid ""
-"[%s] find, [%s] quit, [t] toggle base trait, [c] mutation categories menu"
-msgstr "[%s] 検索、[%s] 終了、[t] 基本特性を切り替え、[c] 変異カテゴリメニュー"
+msgid "[%s]/[%s] category, [%s] find, [%s] quit, [t] toggle base trait"
+msgstr ""
+
+#: src/wish.cpp
+msgid "GENERIC"
+msgstr ""
+
+#: src/wish.cpp
+msgid "DEBUG"
+msgstr ""
+
+#: src/wish.cpp
+msgid "Next mutation category"
+msgstr ""
+
+#: src/wish.cpp
+msgid "Previous mutation category"
+msgstr ""
 
 #: src/wish.cpp
 #, c-format
@@ -336886,6 +336917,14 @@ msgstr "すべてを生成するには任意のアイテムを選択 (フィル�
 #, c-format
 msgid "[%s] find, [f] choose container, [F] flag, [E] everything, [%s] quit"
 msgstr "[%s] 検索, [f] 容器を選択, [F] フラグ, [E] すべて, [%s] 終了"
+
+#: src/wish.cpp
+msgid "Next item category"
+msgstr ""
+
+#: src/wish.cpp
+msgid "Previous item category"
+msgstr ""
 
 #: src/wish.cpp
 msgid "How many of each?"

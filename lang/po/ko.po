@@ -34,7 +34,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-14 07:51+0000\n"
+"POT-Creation-Date: 2026-12-15 06:23+0000\n"
 "Last-Translator: Fruitybite, 2026\n"
 "Language-Team: Korean (https://app.transifex.com/bn-team/teams/113585/ko/)\n"
 "MIME-Version: 1.0\n"
@@ -20559,6 +20559,10 @@ msgstr "정크 푸드를 먹음"
 #: data/json/morale_types.json
 msgid "Wheat Allergy"
 msgstr "소맥 알러지"
+
+#: data/json/morale_types.json
+msgid "Nut Allergy"
+msgstr "견과류 알러지"
 
 #: data/json/morale_types.json
 msgid "Enjoyed sugary food"
@@ -42620,7 +42624,7 @@ msgstr "거미 알주머니"
 msgid ""
 "Much too large, off-white egg sack.  Kind of icky.  Something IS moving in "
 "there."
-msgstr "굉장히 큰, 옅은 황백색 알주머니. 끈적거려서 기분나쁩니다. 안에서 무언가가 움직이고 있습니다."
+msgstr "좀 지나치게 커보이는 옅은 황백색 알주머니입니다. 끈적거려서 기분나쁩니다. 무언가가 안에서 분명히 움직이고 있습니다."
 
 #: data/json/furniture_and_terrain/furniture-eggs.json
 #: data/json/furniture_and_terrain/furniture-migo.json
@@ -42632,14 +42636,14 @@ msgstr "촤악!"
 msgid ""
 "Bulbous mass of spider eggs.  More than kind of icky.  Something IS moving "
 "in there."
-msgstr "둥글납작한 거미 알주머니 덩어리. 기분이 굉장히 나쁩니다. 안에서 무언가가 움직이고 있습니다."
+msgstr "둥글납작한 거미 알주머니 덩어리입니다. 끈적거려서 끔찍하게 기분나쁩니다. 무언가가 안에서 분명히 움직이고 있습니다."
 
 #. ~ Description for spider egg sack
 #: data/json/furniture_and_terrain/furniture-eggs.json
 msgid ""
 "A horrifyingly oversized egg sack.  Something IS moving in there.  If you're"
 " seeing this, you're already too close to it."
-msgstr "지독하게 큰 알 무더기입니다. 뭔가가 안에서 분명히 움직이고 있습니다. 이걸 봤다면, 이미 너무 가까이 있는겁니다."
+msgstr "지독하게 큰 알 무더기입니다. 무언가가 안에서 분명히 움직이고 있습니다. 이걸 봤다면, 이미 너무 가까이 있는겁니다."
 
 #: data/json/furniture_and_terrain/furniture-eggs.json
 msgid "ruptured egg sack"
@@ -135232,7 +135236,7 @@ msgstr "플레이어"
 msgid "Monster"
 msgstr "괴물"
 
-#: data/json/lua/iuse/item_var_viewer.lua src/options.cpp
+#: data/json/lua/iuse/item_var_viewer.lua src/options.cpp src/wish.cpp
 msgid "NPC"
 msgstr "NPC"
 
@@ -148711,6 +148715,18 @@ msgstr ""
 "얻습니다."
 
 #: data/json/mutations/mutations.json
+msgid "Nut Intolerance"
+msgstr "견과류불내증"
+
+#. ~ Description for {'str': 'Nut Intolerance'}
+#: data/json/mutations/mutations.json
+msgid ""
+"You have a common allergy to peanuts and tree nuts.  It's possible for you "
+"to eat them, but you will suffer morale penalties and obtain less nutrition "
+"from them."
+msgstr "당신은 땅콩 및 견과류에 알러지가 있습니다. 먹을 수는 있지만, 기분이 나빠지고 영양도 덜 얻습니다."
+
+#: data/json/mutations/mutations.json
 msgid "Sweet Tooth"
 msgstr "어린애 입맛"
 
@@ -150546,6 +150562,7 @@ msgid ""
 "Through exposure to mutagen or rare pre-cataclysm cosmetic treatment, you "
 "have a short, stubby tail like a rabbit's.  It serves no purpose."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 토끼처럼 짧고 뭉툭한 꼬리가 생겼습니다. 딱히 쓸모는 없습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Tail Fin"
@@ -150558,6 +150575,8 @@ msgid ""
 "have a fin-like tail.  It allows you to swim more quickly, but prevents "
 "wearing non-fabric pants.  Slightly increases wet benefits."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 지느러미같은 꼬리가 생겼습니다. 더 빠르게 헤엄칠 수 있지만, 천 "
+"재질이 아닌 바지를 입을 수 없습니다. 몸이 젖었을 때의 이득을 약간 높입니다."
 
 #: data/json/mutations/mutations.json
 msgid "Long Tail"
@@ -150571,6 +150590,8 @@ msgid ""
 "balance, making your ability to dodge higher, but prevents wearing non-"
 "fabric pants."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 커다란 고양이처럼 길고 우아한 꼬리가 생겼습니다. 균형을 잡는데 도움이"
+" 되고 회피 능력을 향상시키지만, 천 재질이 아닌 바지를 입을 수 없습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Cattle Tail"
@@ -150584,6 +150605,8 @@ msgid ""
 "swatting away flies with it, though it's not as effective at balancing you "
 "as you'd like.  Prevents wearing non-fabric pants."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 끄트머리에 술이 달린 긴 꼬리가 생겼습니다. 본능적으로 꼬리를 흔들어서"
+" 파리를 쫓게 되지만, 균형을 잡는데는 그다지 도움이 되지 않습니다. 천 재질이 아닌 바지를 입을 수 없습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Rodent Tail"
@@ -150596,6 +150619,8 @@ msgid ""
 "have a long but hairless tail.  It's a pretty effective balancing aid, but "
 "does look, uh, ratty.  Prevents wearing non-fabric pants."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 길고 털 없는 꼬리가 생겼습니다. 균형을 잡는데 꽤 도움이 되지만, "
+"어, 쥐새끼같습니다. 천 재질이 아닌 바지를 입을 수 없습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Thick Tail"
@@ -150608,6 +150633,8 @@ msgid ""
 "have a long, thick, lizardlike tail.  It helps you balance a bit but also "
 "makes a serviceable whip.  Prevents wearing non-fabric pants."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 도마뱀처럼 길고 두꺼운 꼬리가 생겼습니다. 균형을 잡는데 약간 도움이 "
+"되고, 괜찮은 채찍처럼 휘두를 수도 있습니다. 천 재질이 아닌 바지를 입을 수 없습니다."
 
 #: data/json/mutations/mutations.json
 msgid "You whap %s with your tail"
@@ -150642,6 +150669,8 @@ msgid ""
 "have a long, fluffy-furred tail.  It greatly improves your balance, making "
 "your ability to dodge much higher.  Prevents wearing non-fabric pants."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 푹신한 털로 덮인 긴 꼬리가 생겼습니다. 균형을 잡는데 매우 도움이 "
+"되고, 회피 능력을 크게 향상시킵니다. 천 재질이 아닌 바지를 입을 수 없습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Spiked Tail"
@@ -150982,6 +151011,8 @@ msgid ""
 " grown an extra pair of canine ears.  They enhance your hearing, allowing "
 "you to hear at greater distances."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 개 특유의 귀 한 쌍이 더 생겼습니다. 청력을 향상시켜 더 먼 거리의 "
+"소리를 들을 수 있습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Lupine Ears"
@@ -150994,6 +151025,8 @@ msgid ""
 "have canine ears hearing on par with that of wolves.  You can hear things "
 "significantly farther away."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 늑대 특유의 귀 한 쌍이 생겼습니다. 훨씬 더 먼 거리의 소리를 들을 "
+"수 있습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Feline Ears"
@@ -151006,6 +151039,8 @@ msgid ""
 " grown an extra pair of feline ears.  You find it easier to tune in on "
 "sounds from afar.  They are also very fluffy!"
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 고양이 특유의 귀 한 쌍이 더 생겼습니다. 더 먼 거리의 소리에 집중할"
+" 수 있고, 무척 푹신합니다!"
 
 #: data/json/mutations/mutations.json
 msgid "Ursine Ears"
@@ -151018,6 +151053,8 @@ msgid ""
 " grown an extra pair of ursine ears.  You can hear things a little farther "
 "away."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 곰 특유의 귀 한 쌍이 더 생겼습니다. 청력을 향상시켜 조금 더 먼 "
+"거리의 소리를 들을 수 있습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Pointed Ears"
@@ -151044,6 +151081,8 @@ msgid ""
 "have an extra pair of ears that are huge, round, and gray!  They're rather "
 "fascinating, and help you hear from a much greater distance."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 거대하고 둥근 잿빛 귀 한 쌍이 더 생겼습니다! 그럭저럭 멋진데다, "
+"훨씬 더 먼 거리의 소리를 들을 수 있습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Web Walker"
@@ -152990,6 +153029,8 @@ msgid ""
 "ears have grown into tall, flexible and pretty rabbit ears.  They are "
 "slender and enhance your hearing beyond the normal range."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 당신의 귀가 길고 유연하며 예쁜 토끼 귀로 변했습니다. 말쑥한데다, "
+"청력을 향상시켜 본래보다 더 먼 거리의 소리를 들을 수 있습니다."
 
 #: data/json/mutations/mutations.json
 msgid "Rabbit Tail"
@@ -153002,6 +153043,8 @@ msgid ""
 "have a stubby tail, fuzzy and round.  It looks adorable, but doesn't seem to"
 " serve another purpose beyond that."
 msgstr ""
+"뮤타젠에 노출되었거나 혹은 대재앙 이전의 희귀한 미용 수술을 통해 보송보송한 솜털로 덮여있으며 둥글고 뭉툭한 토끼 꼬리가 생겼습니다. "
+"사랑스럽지만, 그 이외에 딱히 쓸모는 없어보입니다."
 
 #: data/json/mutations/mutations.json
 msgid "Rabbit Fur"
@@ -195191,7 +195234,7 @@ msgstr "무기"
 #: data/json/recipes/recipes.json
 #: data/mods/Arcana_BN/recipes/recipe_categories.json
 #: data/mods/DinoMod/recipes/recipes.json
-#: data/mods/MagicalNights/qualities.json src/crafting_gui.cpp
+#: data/mods/MagicalNights/qualities.json src/crafting_gui.cpp src/wish.cpp
 msgid "ALL"
 msgstr "전체"
 
@@ -227535,7 +227578,7 @@ msgstr "아콘의 숙주가 사용하는 그림자 소환 능력입니다. 이�
 msgid ""
 "Spawns a fake shadow, used by the Seraphic Shade.  This is a bug if you find"
 " one of these."
-msgstr ""
+msgstr "천사의 그림자가 사용하는 가짜 그림자 소환 능력입니다. 이걸 보고 있다면 버그입니다."
 
 #: data/mods/Arcana_BN/items/tools.json
 msgid "draconic claws"
@@ -228765,6 +228808,8 @@ msgid ""
 "corruptive, addictive life-draining magic, but you'll be unable to let go of"
 " it until the effect wears off."
 msgstr ""
+"어두운 금속으로 만들어진 양손검입니다. \"네헤리트 아셰이리\" 라고 읽히는 문구와 낯선 문양이 새겨져있습니다. 작동시키면 사용자에게 "
+"강력하고 침식성 및 중독성이 있는 생명력 흡수 마법을 불어넣지만, 효과가 사라질 때까지 손에서 놓을 수 없게 됩니다."
 
 #: data/mods/Arcana_BN/items/tools.json
 msgid "cursed blade (on)"
@@ -228786,6 +228831,8 @@ msgid ""
 "symbols.  You feel as if the blade thirsts for blood, refusing to leave your"
 " grasp until it is sated."
 msgstr ""
+"어두운 금속으로 만들어진 양손검입니다. 낯선 문양이 새겨져있습니다. 검이 피를 갈망하고 있으며, 충분히 만족할 때까지 당신의 손아귀에서 "
+"벗어나는 것을 거부합니다."
 
 #. ~ Description for {'str': 'distortion amplifier motor'}
 #: data/mods/Arcana_BN/items/vehiclepart_items.json
@@ -228933,7 +228980,7 @@ msgstr "상위 아콘의 응시"
 #. ~ Description for {'str': "Greater Archon's Gaze"}
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "This is a monster spell, used by the seraphic shade."
-msgstr ""
+msgstr "천사의 그림자가 사용하는 괴물용 주문입니다."
 
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "Archon's Gaze"
@@ -228962,7 +229009,7 @@ msgstr "마비의 바늘"
 #. ~ Description for {'str': 'Paralytic Dart'}
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "This is a monster spell, used by summoned triffids."
-msgstr ""
+msgstr "소환된 트리피드가 사용하는 괴물용 주문입니다."
 
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "Greater Paralytic Dart"
@@ -228971,7 +229018,7 @@ msgstr "상위 마비 다트"
 #. ~ Description for {'str': 'Greater Paralytic Dart'}
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "This is a monster spell, used by summoned yuggs."
-msgstr ""
+msgstr "소환된 유그가 사용하는 괴물용 주문입니다."
 
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "Hellfire Aura"
@@ -228980,7 +229027,7 @@ msgstr "지옥불 오라"
 #. ~ Description for {'str': 'Hellfire Aura'}
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "This is a monster spell, used by the spirit of fire."
-msgstr ""
+msgstr "불의 정령이 사용하는 괴물용 주문입니다."
 
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "Failed Breath Weapon"
@@ -228989,7 +229036,7 @@ msgstr "망가진 숨결 무기"
 #. ~ Description for {'str': 'Failed Breath Weapon'}
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "This is a monster spell, used by the dracolich."
-msgstr ""
+msgstr "드라코리치가 사용하는 괴물용 주문입니다."
 
 #: data/mods/Arcana_BN/monsters/monster_attacks.json
 msgid "Failed Breath Weapon Gore"
@@ -229471,7 +229518,7 @@ msgstr ""
 msgid ""
 "A radiant beam of otherworldly energy lances out from the seraphic shade's "
 "body!"
-msgstr ""
+msgstr "천사의 그림자의 유신으로부터 이계의 기운으로 이뤄진 광선이 뿜어져나옵니다!"
 
 #. ~ Attack message of monster "{'str': 'seraphic shade'}"'s spell "None"
 #: data/mods/Arcana_BN/monsters/monsters.json
@@ -229479,7 +229526,7 @@ msgstr ""
 msgid ""
 "You briefly sense the seraphic shade's otherworldly presence, as it glares "
 "at %3$s."
-msgstr ""
+msgstr "천사의 그림자가 %3$s(을)를 주시하자 놈의 이 세상의 것이 아닌 존재감이 잠시 느껴집니다."
 
 #. ~ Description for {'str': 'seraphic shade'}
 #: data/mods/Arcana_BN/monsters/monsters.json
@@ -265761,10 +265808,14 @@ msgid ""
 "Gain bash, cut, stab armor equal to 50% of Strength.\n"
 "Lasts 3 turns."
 msgstr ""
+"공격을 받으면 방어가 올라갑니다.\n"
+"\n"
+"근력의 50%만큼 타격, 절단, 관통 방어력을 얻습니다.\n"
+"3턴 동안 지속."
 
 #: data/mods/MMA/martialarts.json
 msgid "Sniper"
-msgstr "저격수"
+msgstr "스나이퍼"
 
 #. ~ Description of buff 'Sniper' for martial art '{'str': 'Pokken'}'
 #: data/mods/MMA/martialarts.json
@@ -265774,10 +265825,14 @@ msgid ""
 "+50% damage.\n"
 "Lasts 1 turn."
 msgstr ""
+"공격을 급소에 맞혔을 때 위력이 더욱 올라갑니다.\n"
+"\n"
+"피해 +50%.\n"
+"1턴 동안 지속."
 
 #: data/mods/MMA/martialarts.json
 msgid "Moxie"
-msgstr "투지"
+msgstr "자기과신"
 
 #. ~ Description of buff 'Moxie' for martial art '{'str': 'Pokken'}'
 #: data/mods/MMA/martialarts.json
@@ -265787,6 +265842,10 @@ msgid ""
 "+50% damage.\n"
 "Lasts 3 turns."
 msgstr ""
+"상대를 쓰러뜨리면 자신감이 붙어서 공격이 올라갑니다.\n"
+"\n"
+"피해 +50%.\n"
+"3턴 동안 지 속."
 
 #: data/mods/MMA/martialarts.json
 msgid "Setting Sun"
@@ -265827,6 +265886,10 @@ msgid ""
 "Dodging Skill increased by 20% of Intelligence, enables \"Mighty Throw\" and \"Ballista Throw\" techniques.\n"
 "Lasts 1 turn."
 msgstr ""
+"적을 혼란스럽게 만들고 떨쳐버릴 수 있도록 의도적으로 기묘하게 움직이고 자리잡습니다.\n"
+"\n"
+"지능의 20%만큼 회피 기술이 증가하고, \"통렬한 투척\" 및 \"공성의 투척\" 테크닉을 사용할 수 있습니다.\n"
+"1턴 동안 지속."
 
 #: data/mods/MMA/martialarts.json
 msgid "Feigned Opening"
@@ -279265,7 +279328,7 @@ msgstr ""
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Dry Clay"
-msgstr ""
+msgstr "메마른 점토색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Screed Grey"
@@ -279309,7 +279372,7 @@ msgstr ""
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Putty Grey"
-msgstr ""
+msgstr "퍼티 회색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Peanutbutter"
@@ -279537,7 +279600,7 @@ msgstr "백단나무 베이지색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Hair Blonde"
-msgstr ""
+msgstr "머리카락 금색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Off White"
@@ -279545,11 +279608,11 @@ msgstr ""
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Light Corn"
-msgstr ""
+msgstr "밝은 옥수수색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Chalk Yellow"
-msgstr ""
+msgstr "분필 노란색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Anemone White"
@@ -279557,7 +279620,7 @@ msgstr ""
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Tree Bark Brown"
-msgstr ""
+msgstr "생나무껍질 갈색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Caraway Brown"
@@ -279569,7 +279632,7 @@ msgstr "나무껍질 갈색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Lizard Brown"
-msgstr ""
+msgstr "도마뱀 갈색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Rye Dough Brown"
@@ -279581,7 +279644,7 @@ msgstr ""
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Grog Yellow"
-msgstr ""
+msgstr "그로그 노란색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Amber Brown"
@@ -279597,7 +279660,7 @@ msgstr "쿠민 황토색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Putty Yellow"
-msgstr ""
+msgstr "퍼티 노란색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Walnut Shell Brown"
@@ -279673,7 +279736,7 @@ msgstr "잿빛 노란색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Orient Yellow"
-msgstr ""
+msgstr "동양 노란색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Carriage Yellow"
@@ -279697,7 +279760,7 @@ msgstr ""
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Dessert Cream"
-msgstr ""
+msgstr "디저트 크림색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Butter White"
@@ -279769,7 +279832,7 @@ msgstr "칠리 초록색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Dirt Yellow"
-msgstr ""
+msgstr "흙 노란색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Chamois Yellow"
@@ -279797,7 +279860,7 @@ msgstr "대나무 노란색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Brass Yellow"
-msgstr ""
+msgstr "황동 노란색"
 
 #: data/mods/MoreVehicleColors/named_colors.json
 msgid "Fig Mustard Yellow"
@@ -345198,9 +345261,24 @@ msgstr "포인트: %d 변이: %d 못생김: %d"
 
 #: src/wish.cpp
 #, c-format
-msgid ""
-"[%s] find, [%s] quit, [t] toggle base trait, [c] mutation categories menu"
-msgstr "[%s] 검색, [%s종료], [t] 기본 특성 활성화/비활성화, [c] 돌연변이 종류 메뉴"
+msgid "[%s]/[%s] category, [%s] find, [%s] quit, [t] toggle base trait"
+msgstr "[%s]/[%s] 분류, [%s] 검색, [%s] 종료, [t] 기본 특성 활성화/비활성화"
+
+#: src/wish.cpp
+msgid "GENERIC"
+msgstr "일반"
+
+#: src/wish.cpp
+msgid "DEBUG"
+msgstr "디버그"
+
+#: src/wish.cpp
+msgid "Next mutation category"
+msgstr "다음 돌연변이 분류"
+
+#: src/wish.cpp
+msgid "Previous mutation category"
+msgstr "이전 돌연변이 분류"
 
 #: src/wish.cpp
 #, c-format
@@ -345317,6 +345395,14 @@ msgstr "생성할 아무 물품을 선택하세요 (필터를 무시합니다)."
 #, c-format
 msgid "[%s] find, [f] choose container, [F] flag, [E] everything, [%s] quit"
 msgstr "[%s] 검색, [f] 용기 선택, [F] 플래그, [E] 전체, [%s] 종료"
+
+#: src/wish.cpp
+msgid "Next item category"
+msgstr "다음 물품 분류"
+
+#: src/wish.cpp
+msgid "Previous item category"
+msgstr "이전 물품 분류"
 
 #: src/wish.cpp
 msgid "How many of each?"
