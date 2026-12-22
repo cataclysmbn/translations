@@ -34,7 +34,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-21 00:00+0000\n"
+"POT-Creation-Date: 2026-12-22 02:04+0000\n"
 "Last-Translator: Fruitybite, 2026\n"
 "Language-Team: Korean (https://app.transifex.com/bn-team/teams/113585/ko/)\n"
 "MIME-Version: 1.0\n"
@@ -8566,7 +8566,7 @@ msgstr "감염됨"
 msgid "AI tag used for the infected NPC quest.  This is a bug if you have it."
 msgstr "감염된 NPC 임무에 사용되는 AI 태그입니다. 당신이 갖고 있다면 버그입니다."
 
-#: data/json/effects.json data/json/legacy_artifact_active.json
+#: data/json/effects.json data/json/artifact/artifact_actives.jsonc
 msgid "Pet"
 msgstr "애완동물"
 
@@ -9961,7 +9961,7 @@ msgstr "항천식제 복용"
 msgid "You have taken an antiasthmatic drug recently."
 msgstr "최근에 항천식제를 복용했습니다."
 
-#: data/json/effects.json data/json/legacy_artifact_passive.json
+#: data/json/effects.json data/json/artifact/artifact_passives.jsonc
 msgid "Being Watched"
 msgstr "시선을 느끼는 중"
 
@@ -11568,6 +11568,16 @@ msgstr "<good>불로 인한 피해 방지</good>"
 
 #. ~ Please leave anything in <angle brackets> unchanged.
 #: data/json/enchantment_flags.json
+msgid "<good>Protects against all electic attacks</good>"
+msgstr "<good>모든 전기 공격으로부터 보호합니다</good>"
+
+#. ~ Please leave anything in <angle brackets> unchanged.
+#: data/json/enchantment_flags.json
+msgid "<good>Protects the mental state from otherworldly assaults</good>"
+msgstr "<good>이계의 영향으로부터 정신을 보호합니다</good>"
+
+#. ~ Please leave anything in <angle brackets> unchanged.
+#: data/json/enchantment_flags.json
 msgid "<bad>Prevents waking up from overheating</bad>"
 msgstr "<bad>과열로 인한 기상 방지</bad>"
 
@@ -11582,6 +11592,11 @@ msgid ""
 "<good>Prevents penalties from reading books you cannot easily "
 "understand</good>"
 msgstr "<good>쉽게 이해하기 어려운 책을 읽을 때 페널티 방지</good>"
+
+#. ~ Please leave anything in <angle brackets> unchanged.
+#: data/json/enchantment_flags.json
+msgid "<bad>Grants an addictive power</bad>"
+msgstr "<bad>중독적인 힘을 부여합니다</bad>"
 
 #. ~ Description of enchantment value 'STRENGTH'
 #. ~ Description of enchantment value 'STRENGTH_PERMANENT'
@@ -15237,481 +15252,6 @@ msgstr "장비 무기"
 #: data/json/item_category.json
 msgid "USABLE THINGS"
 msgstr "이용 가능한 물품"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Adrenaline"
-msgstr "아티팩트: 광폭"
-
-#. ~ Description for {'str': 'Artifact Adrenaline'}
-#: data/json/legacy_artifact_active.json
-msgid "Causes a surge of adrenaline to flow throughout your body."
-msgstr "당신의 전신에 아드레날린이 솟아나게 만듭니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Adrenaline'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "You're filled with a roaring energy!"
-msgstr "전신에서 힘이 솟구칩니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Blood"
-msgstr "아티팩트: 출혈"
-
-#. ~ Description for {'str': 'Artifact Blood'}
-#: data/json/legacy_artifact_active.json
-msgid "Causes blood to leak from nearby terrain."
-msgstr "인근 지형에서 피가 흐르게 만듭니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Blood'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Blood soaks out of the ground and walls."
-msgstr "벽과 땅에서 피가 배어나옵니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Heal"
-msgstr "아티팩트: 치유"
-
-#. ~ Description for {'str': 'Artifact Heal'}
-#: data/json/legacy_artifact_active.json
-msgid "Will heal injuries all over your body."
-msgstr "전신의 부상을 회복시킵니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Heal'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "You feel healed."
-msgstr "상처가 낫는 것이 느껴집니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Confused"
-msgstr "아티팩트: 혼란"
-
-#. ~ Description for {'str': 'Artifact Confused'}
-#: data/json/legacy_artifact_active.json
-msgid "Causes nearby enemies to become confused."
-msgstr "인근의 적들을 혼란 상태로 만듭니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Pain"
-msgstr "아티팩트: 고통"
-
-#. ~ Description for {'str': 'Artifact Pain'}
-#: data/json/legacy_artifact_active.json
-msgid "Owchie that hurts."
-msgstr "아오 그거 아픈대오."
-
-#. ~ Message for SPELL '{'str': 'Artifact Pain'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "You're wracked with pain!"
-msgstr "고통에 짓눌립니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Teleport"
-msgstr "아티팩트: 공간이동"
-
-#. ~ Description for {'str': 'Artifact Teleport'}
-#: data/json/legacy_artifact_active.json
-msgid "Randomly teleports you a short distance."
-msgstr "근거리 내 임의의 지점으로 공간이동합니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Teleport'}'
-#: data/json/legacy_artifact_active.json
-msgid "You teleport!"
-msgstr "몸이 저절로 사라지더니… 짠!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Attention"
-msgstr "아티팩트: 주의집중"
-
-#. ~ Description for {'str': 'Artifact Attention'}
-#: data/json/legacy_artifact_active.json
-msgid ""
-"You're not quite sure what you did, but something is watching you for it."
-msgstr "뭘 한건지는 잘 모르겠지만, 방금 그것 때문에 무언가가 당신을 지켜보기 시작합니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Attention'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "You feel like your action has attracted attention."
-msgstr "당신의 행동이 무언가의 주의를 끌었습니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Teleglow"
-msgstr "아티팩트: 차원발광"
-
-#. ~ Description for {'str': 'Artifact Teleglow'}
-#: data/json/legacy_artifact_active.json
-msgid "DO YOU HEAR THE VOICES TOO?"
-msgstr "저 목소리 너도 들었어?"
-
-#. ~ Message for SPELL '{'str': 'Artifact Teleglow'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "You feel unhinged."
-msgstr "기분이 기묘합니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Vomit"
-msgstr "아티팩트: 구토"
-
-#. ~ Description for {'str': 'Artifact Vomit'}
-#: data/json/legacy_artifact_active.json
-msgid "Causes the caster to vomit."
-msgstr "사용자를 구토하게 만듭니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Vomit'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "A wave of nausea passes through you!"
-msgstr "참을 수 없는 구역질이 솟구칩니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Shadows"
-msgstr "아티팩트: 영귀"
-
-#. ~ Description for {'str': 'Artifact Shadows'}
-#: data/json/legacy_artifact_active.json
-msgid "Summons shadows"
-msgstr "그림자를 불러냅니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Shadows'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Shadows form around you."
-msgstr "주변에서 그림자가 빚어집니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Stamina Empty"
-msgstr "아티팩트: 지구력 고갈"
-
-#. ~ Description for {'str': 'Artifact Stamina Empty'}
-#: data/json/legacy_artifact_active.json
-msgid "does a variable amount of stamina damage"
-msgstr "지구력 피해를 입힙니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Stamina Empty'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Your body feels like jelly."
-msgstr "몸이 젤리가 된 기분입니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Radiation"
-msgstr "아티팩트: 방사능"
-
-#. ~ Description for {'str': 'Artifact Radiation'}
-#: data/json/legacy_artifact_active.json
-msgid "causes radiation"
-msgstr "방사능을 유발합니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Radiation'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Horrible gases are emitted!"
-msgstr "지독한 가스가 방출됩니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Hurtall"
-msgstr "아티팩트: 집단부상"
-
-#. ~ Description for {'str': 'Artifact Hurtall'}
-#: data/json/legacy_artifact_active.json
-msgid "Hurts all monsters within your view distance"
-msgstr "시야 내 모든 괴물에게 피해를 가합니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Acidball"
-msgstr "아티팩트: 애시드볼"
-
-#. ~ Description for {'str': 'Artifact Acidball'}
-#: data/json/legacy_artifact_active.json
-msgid "fires an acidball"
-msgstr "강산 구체를 쏘아냅니다."
-
-#. ~ Description for {'str': 'Pet'}
-#: data/json/legacy_artifact_active.json
-msgid "Makes the target a pet"
-msgstr "대상을 애완동물로 만듭니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Flies Buzz"
-msgstr "아티팩트: 파리떼의 비행"
-
-#. ~ Description for {'str': 'Artifact Flies Buzz'}
-#: data/json/legacy_artifact_active.json
-msgid "Flies buzz around you"
-msgstr "파리가 주위를 날아다닙니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Flies Buzz'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Flies buzz around you."
-msgstr "파리가 주위를 날아다닙니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Summon Flies"
-msgstr "아티팩트: 파리 떼 소환"
-
-#. ~ Description for {'str': 'Artifact Summon Flies'}
-#: data/json/legacy_artifact_active.json
-msgid "Summons some flies"
-msgstr "파리를 몇 마리 불러냅니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Summon Flies'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Giant flies appear!"
-msgstr "거대 파리 떼가 나타났습니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Summon Bees"
-msgstr "아티팩트: 벌 떼 소환"
-
-#. ~ Description for {'str': 'Artifact Summon Bees'}
-#. ~ Message for SPELL '{'str': 'Artifact Summon Bees'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Giant bees appear!"
-msgstr "거대한 벌들이 나타났습니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Summon Wasps"
-msgstr "아티팩트: 말벌 떼 소환"
-
-#. ~ Description for {'str': 'Artifact Summon Wasps'}
-#: data/json/legacy_artifact_active.json
-msgid "Summons some wasps"
-msgstr "말벌 떼를 불러냅니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Summon Wasps'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Giant wasps appear!"
-msgstr "거대한 말벌들이 나타났습니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Bugs"
-msgstr "아티팩트: 벌레 무리"
-
-#. ~ Description for {'str': 'Artifact Bugs'}
-#: data/json/legacy_artifact_active.json
-msgid "Summon some bugs."
-msgstr "벌레 무리... 버그를 소환합니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Noise"
-msgstr "아티팩트: 소음"
-
-#. ~ Description for {'str': 'Artifact Noise'}
-#: data/json/legacy_artifact_active.json
-msgid "Makes a noise at your location"
-msgstr "당신이 위치한 곳에 큰 소음을 냅니다."
-
-#. ~ Description for the sound of spell '{'str': 'Artifact Noise'}'
-#: data/json/legacy_artifact_active.json
-msgid "a deafening boom"
-msgstr "귀가 먹먹해지는 굉음"
-
-#. ~ Message for SPELL '{'str': 'Artifact Noise'}'
-#: data/json/legacy_artifact_active.json
-msgid "You hear a deafening boom from your location!"
-msgstr "귀가 먹먹해지는 굉음이 당신이 있는 곳에서 들려옵니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Light"
-msgstr "아티팩트: 빛"
-
-#. ~ Description for {'str': 'Artifact Light'}
-#: data/json/legacy_artifact_active.json
-msgid "Makes some light."
-msgstr "빛을 만들어냅니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Light'}'
-#: data/json/legacy_artifact_active.json
-msgid "You glow brightly!"
-msgstr "당신이 밝게 빛납니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Dim"
-msgstr "아티팩트: 그늘"
-
-#. ~ Description for {'str': 'Artifact Dim'}
-#: data/json/legacy_artifact_active.json
-msgid "Darkens the sky."
-msgstr "하늘을 어둡게 만듭니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Dim'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "The sky starts to dim."
-msgstr "하늘이 어둠에 잠깁니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Dimensional Fatigue"
-msgstr "아티팩트: 차원 피로"
-
-#. ~ Description for {'str': 'Artifact Dimensional Fatigue'}
-#: data/json/legacy_artifact_active.json
-msgid "Creates some dimensional fatigue at a random point within range"
-msgstr "사거리 내 임의의 지점에 차원 피로를 유발합니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Fireball"
-msgstr "아티팩트: 파이어볼"
-
-#. ~ Description for {'str': 'Artifact Fireball'}
-#: data/json/legacy_artifact_active.json
-msgid "Causes an explosion at the target"
-msgstr "목표에 폭발을 일으킵니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Flash"
-msgstr "아티팩트: 섬광"
-
-#. ~ Description for {'str': 'Artifact Flash'}
-#: data/json/legacy_artifact_active.json
-msgid "Causes a flashbang at the target"
-msgstr "목표에 섬광 폭발을 유발합니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Paralyze"
-msgstr "아티팩트: 마비"
-
-#. ~ Description for {'str': 'Artifact Paralyze'}
-#: data/json/legacy_artifact_active.json
-msgid "Paralyzes you for a second or two"
-msgstr "당신을 1초 내지는 2초 동안 마비시킵니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Paralyze'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "You're paralyzed!"
-msgstr "마비되었습니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Map"
-msgstr "아티팩트: 지도"
-
-#. ~ Description for {'str': 'Artifact Map'}
-#: data/json/legacy_artifact_active.json
-msgid "Reveals an area around you on the overmap"
-msgstr "오버맵 상에서 당신 인근 지역을 드러냅니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Map'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "You have a vision of the surrounding area…"
-msgstr "주변 지형이 한눈에 들어옵니다..."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Firestorm"
-msgstr "아티팩트: 화염폭풍"
-
-#. ~ Description for {'str': 'Artifact Firestorm'}
-#: data/json/legacy_artifact_active.json
-msgid "Calls a firestorm around you"
-msgstr "당신 주변에 화염 폭풍을 불러일으킵니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Firestorm'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Fire rains down around you!"
-msgstr "당신 주변에 불타는 비가 내리기 시작합니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Fun"
-msgstr "아티팩트: 즐거움"
-
-#. ~ Description for {'str': 'Artifact Fun'}
-#: data/json/legacy_artifact_active.json
-msgid "Makes you feel pretty good"
-msgstr "당신의 기분이 무척 좋아집니다."
-
-#. ~ Message for SPELL '{'str': 'Artifact Fun'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "You're filled with euphoria!"
-msgstr "압도적인 행복감으로 충만해집니다!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Mutate"
-msgstr "아티팩트: 변이"
-
-#. ~ Description for {'str': 'Artifact Mutate'}
-#: data/json/legacy_artifact_active.json
-msgid "Mutates you randomly"
-msgstr "당신에게 임의의 변이를 발생시킵니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Bolt"
-msgstr "번개"
-
-#. ~ Description for {'str': 'Bolt'}
-#: data/json/legacy_artifact_active.json
-msgid "One of the bolts thrown by AEA_STORM"
-msgstr "폭풍으로 유발된 번개 한 발입니다."
-
-#. ~ Description for the sound of spell '{'str': 'Bolt'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "Ka-BOOM!"
-msgstr "콰-앙!"
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Storm"
-msgstr "아티팩트: 폭풍"
-
-#. ~ Description for {'str': 'Artifact Storm'}
-#: data/json/legacy_artifact_active.json
-msgid "Calls down a storm near you"
-msgstr "당신 주변에 폭풍을 불러일으킵니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Morale Scream"
-msgstr "사기의 비명"
-
-#. ~ Description for {'str': 'Morale Scream'}
-#: data/json/legacy_artifact_active.json
-msgid "Morale effect from AEA_SCREAM"
-msgstr "비명으로 인해 발생한 사기 효과입니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Entrance"
-msgstr "아티팩트: 황홀"
-
-#. ~ Description for {'str': 'Artifact Entrance'}
-#: data/json/legacy_artifact_active.json
-msgid "Entrances surrounding monsters"
-msgstr "주변 괴물들을 황홀 상태로 만듭니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Scream"
-msgstr "아티팩트: 비명"
-
-#. ~ Description for {'str': 'Artifact Scream'}
-#: data/json/legacy_artifact_active.json
-msgid "An ethereal scream"
-msgstr "영계의 비명"
-
-#. ~ Description for the sound of spell '{'str': 'Artifact Scream'}'
-#: data/json/legacy_artifact_active.json
-msgid "an ethereal scream"
-msgstr "영계의 비명"
-
-#: data/json/legacy_artifact_active.json
-msgid "Bash Terrain"
-msgstr "지형 후려치기"
-
-#. ~ Description for {'str': 'Bash Terrain'}
-#. ~ Description for {'str': 'Artifact Pulse'}
-#: data/json/legacy_artifact_active.json
-msgid "Damages the terrain"
-msgstr "지형에 피해를 줍니다."
-
-#: data/json/legacy_artifact_active.json
-msgid "Artifact Pulse"
-msgstr "아티팩트: 진동"
-
-#. ~ Description for the sound of spell '{'str': 'Artifact Pulse'}'
-#: data/json/legacy_artifact_active.json src/iuse.cpp
-msgid "The earth shakes!"
-msgstr "땅이 흔들립니다!"
-
-#: data/json/legacy_artifact_passive.json
-msgid "EEEEEEVVVVVIIIIILLLL!"
-msgstr "사아아아아아아아악하아아아암!"
-
-#. ~ Description for EEEEEEVVVVVIIIIILLLL!
-#: data/json/legacy_artifact_passive.json
-msgid "You debugged in this spell!  It makes you evil for 30 minutes."
-msgstr "주문으로 디버깅합니다! 30분간 사악해집니다."
-
-#. ~ Description for Being Watched
-#: data/json/legacy_artifact_passive.json
-msgid "Grants nether attention for 30 minutes."
-msgstr "30분 동안 지옥의 관심을 받습니다."
 
 #: data/json/loot_zone_groups.json
 msgid "Food and drinks"
@@ -33617,7 +33157,7 @@ msgstr[0] "성난 말벌 떼"
 
 #: data/json/species.json
 msgid "BZZZZZZZZZZZZZZZZZ!"
-msgstr "부우우우우우우우웅!"
+msgstr "부우우우우우우우웅 하는 소리"
 
 #: data/json/species.json
 msgid "a loud buzzing"
@@ -34895,16 +34435,16 @@ msgstr "뭔가 부러지는 소리"
 #: data/json/speech.jsonc src/iexamine.cpp src/iuse_actor.cpp
 #: src/vehicle/vehicle_use.cpp
 msgid "beep!"
-msgstr "삐익!"
+msgstr "삐익 하는 소리"
 
 #: data/json/speech.jsonc src/mattack_actors.cpp
 #: src/player_hardcoded_effects.cpp
 msgid "beep-beep-beep!"
-msgstr "삐익-삐익-삐익!"
+msgstr "삐익-삐익-삐익 하는 소리"
 
 #: data/json/speech.jsonc
 msgid "BEEP!"
-msgstr "삐-삑!"
+msgstr "삑 하는 소리"
 
 #: data/json/speech.jsonc
 msgid "a loud hiss."
@@ -35248,17 +34788,17 @@ msgstr "\"넌 나한테 거짓말을 했어! 네가 해놓은 짓거리를 보�
 msgid ""
 "a soft robotic voice say, \"Come here and stand still for a few minutes, "
 "I'll give you a check-up.\""
-msgstr "부드러운 로봇 음성이 이야기합니다. \"이리 오셔서 잠시 가만히 계시면 제가 진찰해드리겠습니다.\""
+msgstr "\"이리 오셔서 잠시 가만히 계시면 제가 진찰해드리겠습니다.\" 라고 이야기하는 부드러운 로봇 목소리"
 
 #: data/json/speech.jsonc src/monattack.cpp
 msgid ""
 "a soft robotic voice say, \"Come on.  I don't bite, I promise it won't hurt "
 "one bit.\""
-msgstr "부드러운 로봇 음성이 들려온다. \"자. 해치지 않아요. 조금도 다치지 않을 거예요.\""
+msgstr "\"자. 해치지 않아요. 해치지 않을거라고 약속할게요.\" 라고 이야기하는 부드러운 로봇 목소리"
 
 #: data/json/speech.jsonc src/monattack.cpp
 msgid "a soft robotic voice say, \"Here we go.  Just hold still.\""
-msgstr "부드러운 로봇 음성이 들려옵니다. \"시작합니다. 잠시 누워 계세요.\""
+msgstr "\"시작합니다. 잠시 누워 계세요.\" 라고 이야기하는 부드러운 로봇 목소리"
 
 #: data/json/speech.jsonc
 msgid ""
@@ -39061,6 +38601,66 @@ msgid "none"
 msgid_plural "none"
 msgstr[0] "없음"
 
+#: data/json/traps.json
+msgid "look around tutorial"
+msgstr "주변 둘러보기 튜토리얼"
+
+#: data/json/traps.json
+msgid "movement modes tutorial"
+msgstr "움직임 모드 튜토리얼"
+
+#: data/json/traps.json
+msgid "melee tutorial"
+msgstr "근접전 튜토리얼"
+
+#: data/json/traps.json
+msgid "reach attack tutorial"
+msgstr "도달 무기 공격 튜토리얼"
+
+#: data/json/traps.json
+msgid "wear items tutorial"
+msgstr "물품 착용 튜토리얼"
+
+#: data/json/traps.json
+msgid "firearms tutorial"
+msgstr "총기 튜토리얼"
+
+#: data/json/traps.json
+msgid "inventory tutorial"
+msgstr "소지품창 튜토리얼"
+
+#: data/json/traps.json
+msgid "flashlight tutorial"
+msgstr "손전등 튜토리얼"
+
+#: data/json/traps.json
+msgid "water container tutorial"
+msgstr "물그릇 튜토리얼"
+
+#: data/json/traps.json
+msgid "remote use tutorial"
+msgstr "원격 사용 튜토리얼"
+
+#: data/json/traps.json
+msgid "crafting tutorial"
+msgstr "제작 튜토리얼"
+
+#: data/json/traps.json
+msgid "construction tutorial"
+msgstr "건설 튜토리얼"
+
+#: data/json/traps.json
+msgid "pain management tutorial"
+msgstr "고통 관리 튜토리얼"
+
+#: data/json/traps.json
+msgid "throwing tutorial"
+msgstr "투척 튜토리얼"
+
+#: data/json/traps.json
+msgid "tutorial finale"
+msgstr "최종 튜토리얼"
+
 #: data/json/traps.json data/json/items/tool/traps.json
 msgid "bubble wrap"
 msgid_plural "bubble wraps"
@@ -39219,7 +38819,7 @@ msgstr "광선 분해기"
 #. ~ Trap-vehicle collision message for trap 'dissector'
 #: data/json/traps.json
 msgid "BRZZZAP!"
-msgstr "브즈쯔쯥!"
+msgstr "지지지직 하는 소리"
 
 #: data/json/traps.json
 msgid "sinkhole"
@@ -39762,6 +39362,503 @@ msgid ""
 "An alternate dimension dominated by arid desert terrain with a scorching "
 "sun."
 msgstr "작열하는 태양이 떠있는 메마른 사막 지형으로 뒤덮인 대체 차원입니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Adrenaline"
+msgstr "아티팩트: 광폭"
+
+#. ~ Description for {'str': 'Artifact Adrenaline'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Causes a surge of adrenaline to flow throughout your body."
+msgstr "당신의 전신에 아드레날린이 솟아나게 만듭니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Adrenaline'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "You're filled with a roaring energy!"
+msgstr "전신에서 힘이 솟구칩니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Blood"
+msgstr "아티팩트: 출혈"
+
+#. ~ Description for {'str': 'Artifact Blood'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Causes blood to leak from nearby terrain."
+msgstr "인근 지형에서 피가 흐르게 만듭니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Blood'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Blood soaks out of the ground and walls."
+msgstr "벽과 땅에서 피가 배어나옵니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Heal"
+msgstr "아티팩트: 치유"
+
+#. ~ Description for {'str': 'Artifact Heal'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Will heal injuries all over your body."
+msgstr "전신의 부상을 회복시킵니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Heal'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "You feel healed."
+msgstr "상처가 낫는 것이 느껴집니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Confused"
+msgstr "아티팩트: 혼란"
+
+#. ~ Description for {'str': 'Artifact Confused'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Causes nearby enemies to become confused."
+msgstr "인근의 적들을 혼란 상태로 만듭니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Pain"
+msgstr "아티팩트: 고통"
+
+#. ~ Description for {'str': 'Artifact Pain'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Owchie that hurts."
+msgstr "아오 그거 아픈대오."
+
+#. ~ Message for SPELL '{'str': 'Artifact Pain'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "You're wracked with pain!"
+msgstr "고통에 짓눌립니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Teleport"
+msgstr "아티팩트: 공간이동"
+
+#. ~ Description for {'str': 'Artifact Teleport'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Randomly teleports you a short distance."
+msgstr "근거리 내 임의의 지점으로 공간이동합니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Teleport'}'
+#: data/json/artifact/artifact_actives.jsonc
+msgid "You teleport!"
+msgstr "몸이 저절로 사라지더니… 짠!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Attention"
+msgstr "아티팩트: 주의집중"
+
+#. ~ Description for {'str': 'Artifact Attention'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid ""
+"You're not quite sure what you did, but something is watching you for it."
+msgstr "뭘 한건지는 잘 모르겠지만, 방금 그것 때문에 무언가가 당신을 지켜보기 시작합니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Attention'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "You feel like your action has attracted attention."
+msgstr "당신의 행동이 무언가의 주의를 끌었습니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Teleglow"
+msgstr "아티팩트: 차원발광"
+
+#. ~ Description for {'str': 'Artifact Teleglow'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "DO YOU HEAR THE VOICES TOO?"
+msgstr "저 목소리 너도 들었어?"
+
+#. ~ Message for SPELL '{'str': 'Artifact Teleglow'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "You feel unhinged."
+msgstr "기분이 기묘합니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Vomit"
+msgstr "아티팩트: 구토"
+
+#. ~ Description for {'str': 'Artifact Vomit'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Causes the caster to vomit."
+msgstr "사용자를 구토하게 만듭니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Vomit'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "A wave of nausea passes through you!"
+msgstr "참을 수 없는 구역질이 솟구칩니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Shadows"
+msgstr "아티팩트: 영귀"
+
+#. ~ Description for {'str': 'Artifact Shadows'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Summons shadows"
+msgstr "그림자를 불러냅니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Shadows'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Shadows form around you."
+msgstr "주변에서 그림자가 빚어집니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Stamina Empty"
+msgstr "아티팩트: 지구력 고갈"
+
+#. ~ Description for {'str': 'Artifact Stamina Empty'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "does a variable amount of stamina damage"
+msgstr "지구력 피해를 입힙니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Stamina Empty'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Your body feels like jelly."
+msgstr "몸이 젤리가 된 기분입니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Radiation"
+msgstr "아티팩트: 방사능"
+
+#. ~ Description for {'str': 'Artifact Radiation'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "causes radiation"
+msgstr "방사능을 유발합니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Radiation'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Horrible gases are emitted!"
+msgstr "지독한 가스가 방출됩니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Hurtall"
+msgstr "아티팩트: 집단부상"
+
+#. ~ Description for {'str': 'Artifact Hurtall'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Hurts all monsters within your view distance"
+msgstr "시야 내 모든 괴물에게 피해를 가합니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Acidball"
+msgstr "아티팩트: 애시드볼"
+
+#. ~ Description for {'str': 'Artifact Acidball'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "fires an acidball"
+msgstr "강산 구체를 쏘아냅니다."
+
+#. ~ Description for {'str': 'Pet'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Makes the target a pet"
+msgstr "대상을 애완동물로 만듭니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Flies Buzz"
+msgstr "아티팩트: 파리떼의 비행"
+
+#. ~ Description for {'str': 'Artifact Flies Buzz'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Flies buzz around you"
+msgstr "파리가 주위를 날아다닙니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Flies Buzz'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Flies buzz around you."
+msgstr "파리가 주위를 날아다닙니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Summon Flies"
+msgstr "아티팩트: 파리 떼 소환"
+
+#. ~ Description for {'str': 'Artifact Summon Flies'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Summons some flies"
+msgstr "파리를 몇 마리 불러냅니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Summon Flies'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Giant flies appear!"
+msgstr "거대 파리 떼가 나타났습니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Summon Bees"
+msgstr "아티팩트: 벌 떼 소환"
+
+#. ~ Description for {'str': 'Artifact Summon Bees'}
+#. ~ Message for SPELL '{'str': 'Artifact Summon Bees'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Giant bees appear!"
+msgstr "거대한 벌들이 나타났습니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Summon Wasps"
+msgstr "아티팩트: 말벌 떼 소환"
+
+#. ~ Description for {'str': 'Artifact Summon Wasps'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Summons some wasps"
+msgstr "말벌 떼를 불러냅니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Summon Wasps'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Giant wasps appear!"
+msgstr "거대한 말벌들이 나타났습니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Bugs"
+msgstr "아티팩트: 벌레 무리"
+
+#. ~ Description for {'str': 'Artifact Bugs'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Summon some bugs."
+msgstr "벌레 무리... 버그를 소환합니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Noise"
+msgstr "아티팩트: 소음"
+
+#. ~ Description for {'str': 'Artifact Noise'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Makes a noise at your location"
+msgstr "당신이 위치한 곳에 큰 소음을 냅니다."
+
+#. ~ Description for the sound of spell '{'str': 'Artifact Noise'}'
+#: data/json/artifact/artifact_actives.jsonc
+msgid "a deafening boom"
+msgstr "귀가 먹먹해지는 굉음"
+
+#. ~ Message for SPELL '{'str': 'Artifact Noise'}'
+#: data/json/artifact/artifact_actives.jsonc
+msgid "You hear a deafening boom from your location!"
+msgstr "귀가 먹먹해지는 굉음이 당신이 있는 곳에서 들려옵니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Light"
+msgstr "아티팩트: 빛"
+
+#. ~ Description for {'str': 'Artifact Light'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Makes some light."
+msgstr "빛을 만들어냅니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Light'}'
+#: data/json/artifact/artifact_actives.jsonc
+msgid "You glow brightly!"
+msgstr "당신이 밝게 빛납니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Dim"
+msgstr "아티팩트: 그늘"
+
+#. ~ Description for {'str': 'Artifact Dim'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Darkens the sky."
+msgstr "하늘을 어둡게 만듭니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Dim'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "The sky starts to dim."
+msgstr "하늘이 어둠에 잠깁니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Dimensional Fatigue"
+msgstr "아티팩트: 차원 피로"
+
+#. ~ Description for {'str': 'Artifact Dimensional Fatigue'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Creates some dimensional fatigue at a random point within range"
+msgstr "사거리 내 임의의 지점에 차원 피로를 유발합니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Fireball"
+msgstr "아티팩트: 파이어볼"
+
+#. ~ Description for {'str': 'Artifact Fireball'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Causes an explosion at the target"
+msgstr "목표에 폭발을 일으킵니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Flash"
+msgstr "아티팩트: 섬광"
+
+#. ~ Description for {'str': 'Artifact Flash'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Causes a flashbang at the target"
+msgstr "목표에 섬광 폭발을 유발합니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Paralyze"
+msgstr "아티팩트: 마비"
+
+#. ~ Description for {'str': 'Artifact Paralyze'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Paralyzes you for a second or two"
+msgstr "당신을 1초 내지는 2초 동안 마비시킵니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Paralyze'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "You're paralyzed!"
+msgstr "마비되었습니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Map"
+msgstr "아티팩트: 지도"
+
+#. ~ Description for {'str': 'Artifact Map'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Reveals an area around you on the overmap"
+msgstr "오버맵 상에서 당신 인근 지역을 드러냅니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Map'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "You have a vision of the surrounding area…"
+msgstr "주변 지형이 한눈에 들어옵니다..."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Firestorm"
+msgstr "아티팩트: 화염폭풍"
+
+#. ~ Description for {'str': 'Artifact Firestorm'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Calls a firestorm around you"
+msgstr "당신 주변에 화염 폭풍을 불러일으킵니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Firestorm'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Fire rains down around you!"
+msgstr "당신 주변에 불타는 비가 내리기 시작합니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Fun"
+msgstr "아티팩트: 즐거움"
+
+#. ~ Description for {'str': 'Artifact Fun'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Makes you feel pretty good"
+msgstr "당신의 기분이 무척 좋아집니다."
+
+#. ~ Message for SPELL '{'str': 'Artifact Fun'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "You're filled with euphoria!"
+msgstr "압도적인 행복감으로 충만해집니다!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Mutate"
+msgstr "아티팩트: 변이"
+
+#. ~ Description for {'str': 'Artifact Mutate'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Mutates you randomly"
+msgstr "당신에게 임의의 변이를 발생시킵니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Bolt"
+msgstr "번개"
+
+#. ~ Description for {'str': 'Bolt'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "One of the bolts thrown by AEA_STORM"
+msgstr "폭풍으로 유발된 번개 한 발입니다."
+
+#. ~ Description for the sound of spell '{'str': 'Bolt'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "Ka-BOOM!"
+msgstr "콰-앙!"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Storm"
+msgstr "아티팩트: 폭풍"
+
+#. ~ Description for {'str': 'Artifact Storm'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Calls down a storm near you"
+msgstr "당신 주변에 폭풍을 불러일으킵니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Morale Scream"
+msgstr "사기의 비명"
+
+#. ~ Description for {'str': 'Morale Scream'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Morale effect from AEA_SCREAM"
+msgstr "비명으로 인해 발생한 사기 효과입니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Entrance"
+msgstr "아티팩트: 황홀"
+
+#. ~ Description for {'str': 'Artifact Entrance'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Entrances surrounding monsters"
+msgstr "주변 괴물들을 황홀 상태로 만듭니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Scream"
+msgstr "아티팩트: 비명"
+
+#. ~ Description for {'str': 'Artifact Scream'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "An ethereal scream"
+msgstr "영계의 비명"
+
+#. ~ Description for the sound of spell '{'str': 'Artifact Scream'}'
+#: data/json/artifact/artifact_actives.jsonc
+msgid "an ethereal scream"
+msgstr "영계의 비명"
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Bash Terrain"
+msgstr "지형 후려치기"
+
+#. ~ Description for {'str': 'Bash Terrain'}
+#. ~ Description for {'str': 'Artifact Pulse'}
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Damages the terrain"
+msgstr "지형에 피해를 줍니다."
+
+#: data/json/artifact/artifact_actives.jsonc
+msgid "Artifact Pulse"
+msgstr "아티팩트: 진동"
+
+#. ~ Description for the sound of spell '{'str': 'Artifact Pulse'}'
+#: data/json/artifact/artifact_actives.jsonc src/iuse.cpp
+msgid "The earth shakes!"
+msgstr "땅이 흔들립니다!"
+
+#: data/json/artifact/artifact_passives.jsonc
+msgid "EEEEEEVVVVVIIIIILLLL!"
+msgstr "사아아아아아아아악하아아아암!"
+
+#. ~ Description for EEEEEEVVVVVIIIIILLLL!
+#: data/json/artifact/artifact_passives.jsonc
+msgid "You debugged in this spell!  It makes you evil for 30 minutes."
+msgstr "주문으로 디버깅합니다! 30분간 사악해집니다."
+
+#. ~ Description for Being Watched
+#: data/json/artifact/artifact_passives.jsonc
+msgid "Grants nether attention for 30 minutes."
+msgstr "30분 동안 지옥의 관심을 받습니다."
+
+#: data/json/artifact/artifact_passives.jsonc
+msgid "Sap Life"
+msgstr "생명력 흡수"
+
+#. ~ Description for {'str': 'Sap Life'}
+#. ~ Description for {'str': 'React: Drain Life Effect'}
+#. ~ Description for {'str': 'Life Drain Effect'}
+#: data/json/artifact/artifact_passives.jsonc
+#: data/mods/Arcana_BN/spells/spells_react.json
+#: data/mods/CRT_EXPANSION/items/crt_tools.json
+msgid "This creates the effect that heals the caster."
+msgstr "시전자를 치유하는 효과를 발생시킵니다."
+
+#: data/json/artifact/artifact_passives.jsonc
+msgid "Snaaaake!"
+msgstr "배애애애애앰!"
+
+#. ~ Description for {'str': 'Snaaaake!'}
+#: data/json/artifact/artifact_passives.jsonc
+msgid "Creates a shadow snake."
+msgstr "그림자 뱀을 생성합니다."
 
 #: data/json/artifact/debug_artifacts.json
 msgid "The Architect's Cube"
@@ -81651,6 +81748,15 @@ msgstr ""
 " 가벼운 덕분에 손을 쓰는데 걸리적거리지 않습니다."
 
 #: data/json/items/armor/shields.json
+msgid "Spiked Shield Effect"
+msgstr "징 박힌 방패 효과"
+
+#. ~ Description for {'str': 'Spiked Shield Effect'}
+#: data/json/items/armor/shields.json
+msgid "On-hit effect for spiked shield."
+msgstr "징 박힌 방패의 적중시 효과입니다."
+
+#: data/json/items/armor/shields.json
 msgid "spiked shield"
 msgid_plural "spiked shields"
 msgstr[0] "징 박힌 방패"
@@ -81659,8 +81765,17 @@ msgstr[0] "징 박힌 방패"
 #: data/json/items/armor/shields.json
 msgid ""
 "A metal reinforced shield with spikes jutting out of it.  Can be used as a "
-"melee weapon if need be."
-msgstr "가시가 여럿 돋혀있는 금속보강 방패입니다. 필요하다면 근접무기로 써먹을 수도 있습니다."
+"melee weapon if need be, or to give attackers a nasty surprise."
+msgstr "가시가 여럿 돋혀있는 금속보강 방패입니다. 필요하다면 근접무기로 써먹어 상대를 놀래킬 수도 있습니다."
+
+#: data/json/items/armor/shields.json
+msgid "Large Spiked Shield Effect"
+msgstr "대형 징 박힌 방패 효과"
+
+#. ~ Description for {'str': 'Large Spiked Shield Effect'}
+#: data/json/items/armor/shields.json
+msgid "On-hit effect for large spiked shield."
+msgstr "대형 징 박힌 방패의 적중시 효과입니다."
 
 #: data/json/items/armor/shields.json
 msgid "large spiked shield"
@@ -81671,8 +81786,8 @@ msgstr[0] "대형 징 박힌 방패"
 #: data/json/items/armor/shields.json
 msgid ""
 "A large metal reinforced shield with spikes jutting out of it.  Can be used "
-"as a melee weapon if need be."
-msgstr "가시가 여럿 돋혀있는 커다란 금속보강 방패입니다. 필요하다면 근접무기로 써먹을 수도 있습니다."
+"as a melee weapon if need be, or to give attackers a nasty surprise."
+msgstr "가시가 여럿 돋혀있는 커다란 금속보강 방패입니다. 필요하다면 근접무기로 써먹어 상대를 놀래킬 수도 있습니다."
 
 #: data/json/items/armor/shields.json
 msgid "bronze shield"
@@ -135273,11 +135388,11 @@ msgstr "제련로 안에 제련할 수 있는 금속이 없습니다."
 #: data/json/lua/iuse/ore_smelter.lua
 #, c-format
 msgid ""
-"Smelting %s ores will require %s charcoal. \n"
+"Smelting %s ores will require %s charcoal or %s coal. \n"
 "\n"
 " Continue?"
 msgstr ""
-"광석 %s개를 제련하려면 목탄 %s개가 필요합니다.\n"
+"광석 %s개를 제련하려면 목탄 %s개 또는 석탄 %s개가 필요합니다.\n"
 "\n"
 "계속할까요?"
 
@@ -141982,6 +142097,18 @@ msgid ""
 "This monster exists only for testing purposes.  It's used in the DPS "
 "calculations for Mixed."
 msgstr "이 괴물은 시험 용도로 존재합니다. 혼합 유형의 DPS 계산에 쓰입니다."
+
+#: data/json/monsters/misc.json
+msgid "dummy"
+msgid_plural "dummies"
+msgstr[0] "허수아비"
+
+#. ~ Description for {'str': 'dummy', 'str_pl': 'dummies'}
+#: data/json/monsters/misc.json
+msgid ""
+"This dummy serves for only one purpose - to teach players how to hit "
+"monsters."
+msgstr "플레이어가 괴물을 어떻게 공격해야 하는지 가르치기 위한 용도의 허수아비입니다."
 
 #: data/json/monsters/misc.json
 msgid "ancient red dragon"
@@ -172820,6 +172947,7 @@ msgid ""
 "They're better to me than most people.  I'm glad they're sensible people, "
 "too.  I've actually gotten to sleep at night without earbuds in."
 msgstr ""
+"다른 작자들에 비하면 훨씬 좋은 사람들이지. 분별 있는 사람들이라 참 반갑기도 하고. 드디어 귀마개 없이 밤에 잘 수 있다니까."
 
 #: data/json/npcs/marloss/MARLOSS_4_Ameth_Aria.json
 msgid "I'd feel better if you took a few steps away from me, thanks."
@@ -173052,6 +173180,7 @@ msgid ""
 "Well, there's hardly any reason not to!  Free food, friendship, and free "
 "shelter!  I mean, it'd be a bit foolish to pass this up, am I right?  Haha!"
 msgstr ""
+"글쎄, 그러지 않을 이유가 없잖아! 공짜 음식에, 친구들에, 공짜 은신처까지! 그러니까, 이걸 지나치면 멍청이나 다름없잖아? 하하!"
 
 #: data/json/npcs/marloss/MARLOSS_5_Tarius_Indigo.json
 msgid ""
@@ -173059,6 +173188,8 @@ msgid ""
 "lately, I can't force myself to eat anything else.  Just goes to show you "
 "how great the Marloss is, right?  It's a super food in every way."
 msgstr ""
+"그야 굶어죽을 수는 없으니까. 평범한 음식은 요즘 너무 밍밍해져서, 뭘 먹을 수가 없어. 말로스가 얼마나 대단한지 느껴지지, 응? 모든 "
+"점에서 끝내주는 음식이라구."
 
 #: data/json/npcs/marloss/MARLOSS_5_Tarius_Indigo.json
 msgid ""
@@ -206383,164 +206514,147 @@ msgstr "\"한때 기갑소대였던 것을 찾았다. 저들을 저 꼴로 만�
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"Welcome to the Cataclysm tutorial!  As you play, pop-ups like this one will "
-"appear to guide you through the basic game actions.  Pressing spacebar will "
-"close the pop-up."
+"Welcome to the Cataclysm: Bright Nights tutorial!  As you play, pop-ups like this one will appear to guide you through the basic game actions.\n"
+"\n"
+"At any time, you can press <color_yellow>?</color> to open the <color_light_cyan>Keybindings menu</color> to view or modify the controls for the game or specific menu that you are in, though the <color_red>tutorial assumes you are using default keybinds</color>.\n"
+"\n"
+"Pressing <color_yellow>spacebar</color>, <color_yellow>Enter</color>, or <color_yellow>Escape</color> will close the pop-up."
 msgstr ""
-"카타클리즘 튜토리얼에 어서오십시오! 튜토리얼을 하는 동안 지금 떠있는 이런 팝업 창이 기본적인 게임 행동을 할 때마다 뜰 것입니다. "
-"스페이스바를 눌러서 팝업을 닫을 수 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"The '@' character in the center of the screen represents you.  To move, you "
-"can use the numpad, the vikeys (hjklyubn), or the arrow keys.  To have your "
-"character wait in place, press '.'"
+"The character in the center of the screen represents you.  By default, you can move around using the <color_yellow>numpad</color>, <color_yellow>vikeys</color>, or the <color_yellow>arrow keys</color>.\n"
+"\n"
+"Wait in place: <color_yellow>'.' (period)</color> or <color_yellow>5</color>\n"
+"Jump over a tile: <color_yellow>spacebar</color>\n"
+"\n"
+"You can also use <color_yellow>left mouse button</color> to select the location you want to move, and then press it again to confirm the movement.\n"
+"\n"
+"To continue the tutorial, please move to the door to the east."
 msgstr ""
-"화면 중앙의 '@' 표시는 플레이어, 즉 당신을 나타냅니다. 움직이려면 넘버패드나 vi키(hjklyubn) 혹은 방향키를 사용해야 "
-"합니다. 잠시 대기하려면 '.'키를 누르면 됩니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"To see what the symbols around you mean, press ';'.  You'll be able to "
-"scroll around and get information on the terrain, monsters, and items in the"
-" world around you."
+"Most of the time your character will be walking when you move.  But sometimes it's useful to change your movement mode to something else.\n"
+"\n"
+"There are four movement modes:\n"
+"<color_light_cyan>Walking</color>: default mode, average movement speed, stamina draining speed, and noise\n"
+"<color_light_cyan>Running</color>: <color_light_green>move much faster</color>, but will <color_light_red>drain your stamina quickly</color>\n"
+"<color_light_cyan>Crouching</color>: will make your character <color_light_green>less visible to monsters</color> by allowing you to hide behind some obstacles, <color_light_red>decreased movement speed</color> and <color_light_green>noise</color>\n"
+"<color_light_cyan>Prone</color>: <color_light_green>even less visibility</color> to monsters, <color_light_red>even less movement speed</color> and <color_light_green>noise</color>\n"
+"\n"
+"Pressing <color_yellow>\" (quote sign)</color> will open the <color_light_cyan>Movement Mode</color> menu, which allows you to switch the mode at any time.  There are extra keybindings that can be set to switch to each mode individually for convenience.\n"
+"\n"
+"To continue the tutorial, please move to the end of the corridor."
 msgstr ""
-"주변의 기호가 무엇을 뜻하는지 확인하려면 ';'키를 누른 뒤 이동키로 선택해서 확인하면 됩니다. 이것으로 지형, 괴물, 바닥에 떨어져 "
-"있는 물건 등을 확인할 수 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"That brown '+' next to you is a closed door.  To open it, either simply walk"
-" into it, or press 'o' and then a movement key."
+"You can also use the mouse to see things around you.  The "
+"<color_light_cyan>Mouse View</color> window will appear on the sidebar, and "
+"you'll be able to get information on the terrain, monsters, and items in the"
+" world around you.  Alternatively, you can press <color_yellow>'x'</color> "
+"to open the <color_light_cyan>Look Around</color> window."
 msgstr ""
-"옆에 있는 갈색 '+' 표시는 닫혀있는 문을 뜻합니다. 문을 열려면 그냥 그쪽으로 걸어가거나, 근처에서 'o'키를 누른 뒤 방향키를 "
-"누르면 됩니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"You can close an opened door by pressing 'c' and then a movement key.  "
-"Closing doors behind you can often slow down throngs of monsters greatly."
+"You're standing next to a closed door.  To open it, either walk into it, or "
+"press <color_yellow>'o'</color> and then a movement key.  Using "
+"<color_yellow>'o'</color> will also let you open windows, gates, fences, "
+"safes and more."
 msgstr ""
-"'c'키를 누른 뒤 방향키를 누르면 열린 문을 닫을 수 있습니다. 문을 닫는 행동은 괴물들의 추격 속도를 줄여줄 수 있습니다."
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"You can close an opened door by pressing <color_yellow>'c'</color> and then "
+"a movement key.  Closing doors behind you can often slow down crowds of "
+"monsters greatly."
+msgstr ""
 
 #: data/json/snippets/tutorial.json
 msgid ""
 "Most monsters will have to smash their way through a closed door.  If a door"
-" is locked or stuck, you can smash it by pressing 's' and then a movement "
-"key."
+" is locked or partially broken, you can smash it by pressing "
+"<color_yellow>'s'</color> and then a movement key."
 msgstr ""
-"대부분의 괴물들은 닫힌 문이 앞을 가로막고 있다면 부숴버립니다. 문이 잠겨있거나 열리지 않는다면, 's'키를 누른 뒤 방향키로 방향을 "
-"선택해서 부술 수 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"You can smash through windows by pressing 's' and then a movement key.  A "
-"smashed window takes a long time to climb through, and it's possible to hurt"
-" yourself on the broken glass, but it's a good last-ditch escape route.  You"
-" can smash through other things, too."
+"You can smash through windows by pressing <color_yellow>'s'</color> and then"
+" a movement key.  A smashed window takes a long time to climb through, and "
+"it's possible to hurt yourself on the broken glass, but it's a good last-"
+"ditch escape route.  Smashing a broken window again will clear the glass so "
+"you can move through it safely, although it will still be quite slow.  "
+"Almost everything can be smashed, given you have enough strength or are "
+"doing enough damage."
 msgstr ""
-"'s'키와 방향키를 누름으로서 창문을 깨트릴 수 있습니다. 깨진 창문은 넘어가는 데 오래 걸리며 깨진 유리조각에 다칠 수도 있습니다만 "
-"위급할 때에는 좋은 탈출방법이 됩니다. 몇몇 다른 것들 역시 부수어서 통과할 수 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"You just stepped on a space with one or more items.  If you wish to pick it "
-"up, press ',' or 'g'."
-msgstr "하나 이상의 물품이 놓인 칸에 서있습니다. 물품을 집고 싶다면 ',' 키나 'g' 키를 입력하세요."
-
-#: data/json/snippets/tutorial.json
-msgid ""
-"The nearby { is a display rack, and the blue background indicates that there"
-" are items there.  If you press 'g' while adjacent to the rack, you can pick"
-" up items without moving to the square."
+"You just stepped on a space with one or more items.  If you wish to pick it up, press <color_yellow>',' (comma)</color> or <color_yellow>'g'</color>.  To select the tile directly underneath you, press <color_yellow>'.' (period)</color> or <color_yellow>5</color>.\n"
+"\n"
+"In the <color_light_cyan>Pickup</color> menu, press:\n"
+"<color_yellow>right arrow</color> or <color_yellow>'l'</color> to select the items you wish to pick up\n"
+"<color_yellow>left arrow</color> or <color_yellow>'h'</color> to deselect\n"
+"<color_yellow>Enter</color> to confirm\n"
+"\n"
+"Note that you don't need to stand directly on the space with items to pick them up, you can pick them up when standing near them.\n"
+"\n"
+"If the item is too big to fit in your inventory, or is a weapon that you want to wield, you can press <color_yellow>'w'</color> to wield it from the ground or from the <color_light_cyan>Pickup</color> menu.\n"
+"\n"
+"To continue the tutorial, please pick up the <color_light_cyan>baseball bat</color> you're standing on and move to the door to the south."
 msgstr ""
-"\"근처의 {는 진열대이며, 파란색 배경은 그곳에 아이템이 있음을 나타냅니다. 진열대에 인접하여 'g'를 누르면 해당 칸으로 이동하지 "
-"않고도 아이템을 주울 수 있습니다.\""
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"The Examine command 'e' can be used for interacting with some terrain and "
-"furniture.  Interactive terrain is often designated with a '6' symbol."
-msgstr "상호작용 키인 'e' 는 특정 지형과 가구에 상호작용하는데 쓰입니다. 상호작용 가능한 지형은 흔히 '6' 기호로 표시됩니다."
-
-#: data/json/snippets/tutorial.json
-msgid ""
-"You don't have space in your inventory to store the item you just tried to "
-"pick up.  You need to wear something with storage space, like a backpack or "
-"cargo pants, to gain more storage space."
+"There is a display rack next to you with a steel spear lying on it.  You can press <color_yellow>'w'</color> to directly wield an item, without the need of picking it up first.  Pressing <color_yellow>'w'</color> will open the <color_light_cyan>Wield item</color> menu.  Select the item you want to wield and confirm by pressing <color_yellow>Enter</color>.\n"
+"\n"
+"As you have no free space in your inventory, you will have to drop the <color_light_cyan>baseball bat</color> on the ground before you can wield the spear.\n"
+"\n"
+"If you wish to free your hands (i.e. wield nothing), press <color_yellow>'w'</color> and select your currently wielded item.  Alternatively, you could drop the wielded item by pressing <color_yellow>'d'</color> and selecting your currently wielded item.\n"
+"\n"
+"To continue the tutorial, please wield the spear and move to the counters west of you."
 msgstr ""
-"집어들려 한 물건을 넣을 공간이 부족합니다. 운반 공간을 더 마련하고 싶다면 운반 공간이 있는 무언가를 착용하세요. 배낭이나 카고바지 "
-"같은 것들 말이에요."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"The item you just picked up has been wielded as a weapon automatically.  "
-"This happened because you do not have space in your inventory to stash the "
-"item, and so you must carry it in your hand.  To expand your inventory "
-"space, try wearing clothing with a lot of storage space, like a backpack, or"
-" cargo pants."
+"There is a <color_light_cyan>water dispenser</color> around the corner.  "
+"Pick up the <color_light_cyan>plastic bottle</color> from the rack and "
+"proceed to the dispenser."
 msgstr ""
-"주운 물품이 무기로 장비되었습니다. 지금은 물건을 넣을만한 저장 공간이 없기 때문에, 손에 들고 있는 것입니다. 저장 공간을 늘리려면 "
-"가방이나 카고바지처럼 저장 공간을 늘려주는 의류를 착용해야 합니다."
-
-#: data/json/snippets/tutorial.json
-msgid ""
-"The item you just picked up has been wielded as a weapon automatically.  "
-"This happened because it is a good melee weapon, and you were empty-handed."
-"  This usually is faster than than picking it up, then wielding it."
-msgstr ""
-"주운 물품이 무기로 장비되었습니다. 주운 물품이 좋은 근접 무기거나, 현재 손에 든 것이 없기 때문입니다. 이 방법은 물건을 주운 다음 "
-"장비하는 것보다 더 빠릅니다."
-
-#: data/json/snippets/tutorial.json
-msgid ""
-"The item you just picked up went into your inventory, the shared storage "
-"space of all the clothing you're wearing.  To view your inventory, press "
-"'i'.  You can then press the letter of any item to get more information "
-"about it."
-msgstr ""
-"방금 주운 물품은 입고 있는 모든 의복 저장 공간의 총합인 소지품창에 들어갔습니다. 소지품창을 보려면 'i' 키를 누르면 됩니다. 그 "
-"뒤에 원하는 물품의 글자를 눌러 그 물품에 대해 더 많은 정보를 볼 수 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
 "The item you just picked up is a type of clothing!  To wear clothing, press "
-"W and then select an item.  To take off clothing, press T, or simply take it"
-" off and drop it in one action by pressing d."
+"<color_yellow>'W'</color> and then select an item.  To take off clothing, "
+"press <color_yellow>'T'</color>, or simply take it off and drop it in one "
+"action by pressing <color_yellow>'d'</color>."
 msgstr ""
-"지금 주운 물품은 의류입니다! 의류를 입으려면 'W'키를 누른 뒤에 해당 물품을 선택하면 됩니다. 의류를 벗으려면 'T'키를 누른 뒤에 "
-"해당 물품을 선택하면 됩니다. 간단히 벗어서 버리려면 'd'키를 사용한 후 물품을 선택하면 됩니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"The item you just picked up is a good weapon!  To wield a weapon, press w, "
-"then pick what to wield.  To wield nothing, either drop your weapon with d, "
-"or press 'w-' to put it away.  A zombie has spawned nearby.  To attack it, "
-"simply move into it."
+"The item you just picked up is a good weapon!  To wield a weapon, press "
+"<color_yellow>'w'</color>, then pick what to wield.  To wield nothing, "
+"either drop your weapon with <color_yellow>'d'</color>, or press "
+"<color_yellow>'w'</color> to put it away."
 msgstr ""
-"방금 주운 물건은 좋은 무기입니다! 무기를 장비하려면 'w'키를 누른 뒤에 해당 물품의 기호를 누르면 됩니다. 무기를 내려놓거나 다시 "
-"가방에 넣으려면 'd'키로 버리거나, 'w'키를 누른 다음 '-'키를 누르면 됩니다. 좀비가 근처에 생성되었습니다. 공격하려면 좀비 "
-"쪽으로 이동하면 됩니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
 "The item you just picked up is a comestible!  To eat a comestible, press "
-"'E'.  Comestibles are items you can use up, like food, drink, pills, etc.  "
-"Most food expires eventually, so be careful.  Some comestibles, especially "
-"drugs, can cause subtle, long-term effects."
+"<color_yellow>'E'</color>.  Comestibles are items you can use up, like food,"
+" drink, pills, etc.  Most food expires eventually, so be careful.  Some "
+"comestibles, especially drugs, can cause subtle, long-term effects."
 msgstr ""
-"방금 주운 물품은 소모품입니다! 소모품을 소비하기 위해서는 'E' 키를 누르면 됩니다. 소모품이란 사용하면 다시 쓸 수 없는 물건들, 즉"
-" 음식, 음료, 약 등을 의미합니다. 대부분의 음식은 언젠가는 썩으니 주의해야 합니다. 몇몇 소모품, 그 중에서도 특히 약은 지속적인 "
-"효과를 낼 수 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"The item you just picked up is a tool!  To activate a tool, press 'a'.  Some"
-" tools have a set charge, which can be reloaded once depleted.  Other are "
-"single-use items, and still others are reusable."
+"The item you just picked up is a tool!  To activate a tool, press "
+"<color_yellow>'a'</color>.  Some tools have a set charge, which can be "
+"reloaded once depleted.  Others are single-use items, and still others are "
+"reusable."
 msgstr ""
-"방금 주운 물건은 도구입니다! 도구를 사용하려면 'a'키를 누르면 됩니다. 몇몇 도구는 충전량을 가지고 있는데, 사용하더라도 다시 충전이"
-" 가능합니다. 몇 가지는 일회용인 경우도 있지만, 대부분 다시 사용할 수 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
@@ -206561,102 +206675,79 @@ msgid ""
 "The item you just picked up is ammunition, used with a gun.  It has many "
 "special attributes.  The damage value is the maximum done on a standard hit;"
 " a critical hit or headshot will do much more damage.  Some monsters or NPCs"
-" will wear armor which reduces the damage from gunfire; a high Armor-pierce "
-"value will reduce this effect.  The Range is the maximum range the ammo can "
+" will wear armor which reduces the damage from gunfire; a high armor-pierce "
+"value will reduce this effect.  The range is the maximum range the ammo can "
 "achieve, and the dispersion affects its chance to hit."
 msgstr ""
-"지금 주운 물건은 탄약입니다. 총기에 사용되며, 여러 특수한 수치가 있습니다. 사격 피해는 일반적으로 명중시 최대 피해량을 뜻하며, "
-"치명타나 헤드샷을 터뜨릴 경우 더 큰 피해를 줍니다. 몇몇 괴물이나 NPC는 갑옷을 입어서 총기에 대한 피해가 감소하기도 합니다. 높은 "
-"관통력은 이런 방어 효과를 감소시킵니다. 사거리는 탄약의 최대 사거리를 뜻하며, 분산도는 명중률에 영향을 줍니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
 "You just put on an article of clothing that provides physical protection.  "
-"There are two types of damage that clothing defends against, bashing, and "
-"cutting.  Most monsters deal bashing damage, but cutting is often the more "
-"deadly of the two.  Bullets are considered cutting damage."
+"There are three types of damage that clothing defends against: "
+"<color_light_cyan>bashing</color>, <color_light_cyan>cutting</color>, and "
+"<color_light_cyan>ballistic</color>.  Most monsters deal bashing damage, but"
+" cutting is often the more deadly of the two.  Not many enemies deal "
+"ballistic damage; among them are some robots, turrets, and non-playable "
+"characters (NPCs)."
 msgstr ""
-"방금 입은 옷은 물리적인 피해로부터 몸을 보호해 줍니다. 의복이 보호해 줄 수 있는 피해는  타격과 절단의 두 종류입니다. 대부분의 "
-"괴물들은 타격 피해를 입히지만, 때때로 절단 피해가 보다 치명적일 수 있습니다. 탄환은 절단 피해로 간주됩니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"You just put on an article of clothing that provides ample storage space.  "
-"This will allow you to carry much more stuff, but be aware that there is "
-"also a limit on the weight you can carry which depends on strength.  The "
-"item you put on also encumbered your torso.  This will make combat a little "
-"more difficult.  To check encumbrance, press @."
+"You just put on an article of clothing that provides ample storage space.  This will allow you to carry more stuff, but be aware that there is also a limit on the weight you can carry which depends on strength.  The item you put on also encumbered your torso.  This will make combat a little more difficult.  To check encumbrance, press <color_yellow>`@`</color>.\n"
+"\n"
+"To continue the tutorial, please move to the corridor to the north and wear all clothing you find on the racks."
 msgstr ""
-"방금 입은 옷은 충분한 저장 공간을 가지고 있습니다. 이로서 더 많은 물건을 들고 다닐 수 있게 되었지만, 들고 다닐 수 있는 무게 또한"
-" 제한이 있음을 주의해야 합니다. 이 제한은 근력에 의해 결정됩니다. 이 물품은 또한 몸통의 움직임을 방해해서 전투가 약간 힘들어질 "
-"것입니다. 방해도를 확인하려면 '@'키를 누르면 됩니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
 "You just put on an article of clothing that protects against the "
 "environment.  The most common and important are respiratory devices, which "
-"will protect you against smoke, air-born toxins or organisms, and other "
-"common hazards.  However, they also make it a little harder to breath when "
-"running, so you'll move more slowly.  To check encumbrance, press @."
+"will protect you against smoke, airborne toxins or organisms, and other "
+"common hazards.  However, they also make it a little harder to breathe when "
+"running, so you'll move more slowly.  To check your encumbrance, press "
+"<color_yellow>`@`</color>."
 msgstr ""
-"방금 입은 옷은 환경으로부터 몸을 보호해 줍니다. 가장 흔하고 중요한 것은 호흡기를 보호해주는 것들로서 연기, 공기로 운반되는 독소나 "
-"생명체, 그리고 다른 흔한 위험요소들로부터 보호해 줍니다. 하지만 그런 옷들은 뛸 때 숨쉬는 것을 방해해 더 천천히 뛰게 될 것입니다. "
-"방해도를 확인하려면 '@'키를 누르면 됩니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"If you press 'i' and then the letter of your weapon, you'll see its combat "
-"stats.  Bashing damage ignores most armor, but varies greatly and requires "
-"strength.  Cutting damage is a fixed amount, but is blocked by armor.  The "
-"To-hit bonus affects your chances of hitting.  The amount of time it takes "
-"to swing your melee weapon depends on both its size and weight; small, "
-"compact weapons are the fastest."
+"If you press <color_yellow>'i'</color> and then the letter of your weapon, "
+"you'll see its combat stats.  Bashing damage ignores most armor, but varies "
+"greatly and requires strength.  Cutting damage is a fixed amount, but is "
+"blocked by armor.  The To-hit bonus affects your chances of hitting.  The "
+"amount of time it takes to swing your melee weapon depends on both its size "
+"and weight; small, compact weapons are the fastest."
 msgstr ""
-"'i'키를 누르고 무기에 해당하는 글자를 누르면 그 무기의 전투 능력치를 확인할 수 있습니다. 타격 피해는 대부분의 장갑을 무시하지만, "
-"그 피해량이 일정하지 않으며, 근력의 영향을 받습니다, 절단 피해는 고정된 피해를 주지만, 장갑에 막힐 수 있습니다. 적중 보너스는 "
-"공격이 맞을 확률에 영향을 줍니다. 무기를 휘두르는 데에 걸리는 시간은 무기의 키기와 무게에 영향을 받습니다. 작고 가벼운 무기가 더 "
-"빠르게 공격하게 됩니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"Hitting a monster will stun it briefly, allowing you to escape or get in "
-"another attack.  Your dexterity and melee skills are used to determine "
-"whether an attack hits, while strength affects damage."
+"Hitting a monster will damage it.  Your dexterity is used to determine "
+"whether an attack hits, your strength determines damage, and melee skills "
+"improve both accuracy and damage."
 msgstr ""
-"괴물을 공격하는데 성공하면 기절시킬 수 있는 확률이 있습니다. 괴물을 기절시키면 도망가거나 추가 공격을 가할 기회가 생기죠. 민첩성과 "
-"근접 공격 기술로 명중률이 결정되고, 근력으로 피해량이 결정됩니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"Taking damage often causes pain.  Small amounts of pain are tolerable, but "
-"as it gets worse your stats will drop and you will move much slower.  To "
-"reduce pain, take painkillers like codeine, or simply wait it out."
+"Looks like you suddenly felt pain.  The pain status is indicated on the sidebar and also in the <color_yellow>'@'</color>-menu.\n"
+"\n"
+"Small amounts of pain are tolerable, but as it gets worse your stats will drop and you will move much slower.  To reduce pain, take painkillers like <color_light_cyan>codeine</color> on the rack nearby (by activating it with <color_yellow>'a'</color>), or simply wait it out."
 msgstr ""
-"피해를 입으면 고통이 발생합니다. 크지 않은 고통은 참을만 하지만, 심해질수록 능력치가 감소하고 움직이는 속도가 떨어집니다. 고통을 "
-"줄이려면 코데인 같은 진통제를 먹거나, 그냥 기다려야 합니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
 "When you kill a monster it will often leave behind a corpse.  Corpses can be"
-" important sources of food, but you must Butcher them by standing on the "
+" important sources of food, but you must butcher them by standing on the "
 "corpse and pressing 'B'.  You'll need a bladed weapon in your inventory, "
 "preferably a small, very sharp one.  An unskilled butcher may only get a few"
 " pieces of meat, or none at all.  Note that many monsters, such as zombies, "
 "leave tainted meat, unsuitable for consumption."
 msgstr ""
-"괴물을 죽이면 대부분 시체가 남습니다. 시체는 중요한 식량 공급원이며, 고기를 얻으려면 시체 위에서 'B'키를 눌러 해체하면 됩니다. "
-"물론 날붙이를 가지고 있어야 하며, 작고 날카로울수록 편하고 좋습니다. 고기를 잘라내는 기술이 부족하면 아예 고기를 얻지 못하거나 몇 점"
-" 밖에 잘라내지 못합니다. 참고로 좀비같은 괴물들은 오염된 고기를 남기는데, 이것은 먹지 않는 편이 좋습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"That drug you just took is a painkiller.  Painkillers are very important to "
-"keep on hand, as pain both penalizes your stats and makes you slower.  Be "
-"careful, as the stronger painkillers can make you woozy, and some are even "
-"addictive."
+"That drug you just took is a <color_light_cyan>painkiller</color>.  Painkillers are very important to keep on hand, as pain both penalizes your stats and makes you slower.  Be careful though, as the stronger painkillers can make you woozy, and some are even addictive.\n"
+"\n"
+"Please also note that painkillers don't work the moment you take them.  They need some time to start working, and you don't need to take another dose right now if you don't see the immediate effect.  Just wait, and sooner or later the pain will start going away."
 msgstr ""
-"지금 주운 약물은 진통제입니다. 진통제를 가지고 다니는 것은 중요합니다. 고통이 심해지면 능력치도 낮아지고, 이동 속도도 느려집니다. "
-"하지만 강력한 진통제는 몸을 느려지게 하며, 어떤 것들은 중독성까지 가지고 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
@@ -206689,94 +206780,202 @@ msgstr ""
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"You just placed a trap.  Traps are permanent until set off, and can be an "
-"important defensive tactic, particularly when sleeping in unsafe territory."
-"  Try stepping on that _ -- don't worry, it's a harmless bubblewrap trap."
+"This thing here on the floor is a <color_light_cyan>trap</color>.  Traps are"
+" permanent until set off or disarmed, and can be an important defensive "
+"tactic, particularly when sleeping in unsafe territory.  Try stepping on the"
+" bubblewrap.  Don't worry, it's harmless, but it will make some noise.  You "
+"can attempt to disarm some traps by using <color_yellow>'e'</color> while "
+"adjacent.  Disarming can carry a chance to activate the trap though so be "
+"careful!  There are other types of traps that will cause varying amounts of "
+"damage or even teleport you, so watch your step carefully."
 msgstr ""
-"트랩을 설치했습니다. 트랩은 발동할 때까지 영구히 남아 있으며, 위험한 곳에서 잘 때 중요한 방어 전술입니다. 한번 밟아 보세요 "
-"-괜찮아요. 무해한 뽁뽁이 함정이니까요."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"You're carrying more volume than you have storage for, which means you are "
-"carrying some stuff in the crook of your arm or in some other awkward "
-"manner.  While overloaded like this, you will suffer SEVERE encumbrance "
-"penalties, making combat dangerous.  Either drop an item, or possibly wield "
-"something-- the object you are wielding does not take up inventory space."
+"In the next room you'll find a row of racks with a gun, a magazine for it, and ammo for it.  To be able to fire a gun, you'll need to insert a magazine with ammo in it.  Press <color_yellow>'r'</color> to open the <color_light_cyan>Reload item</color> menu and put ammo in the magazine, and then press <color_yellow>'r'</color> once again to insert a magazine into a gun.\n"
+"\n"
+"If you wish to unload your gun, possibly to change ammunition types, press <color_yellow>'U'</color>."
 msgstr ""
-"가지고 이동할 수 있는 부피 이상을 가지고 있습니다. 이 말은 현재 팔에 간신히 들고 있거나 꽤나 아슬아슬하게 어떻게든 들고 있다는 "
-"말입니다. 이런 상태에서는 상당한 방해 패널티를 받게 되며, 전투시 극히 위험해집니다. 물품을 버리거나 부피를 많이 차지하는 물건을 손에"
-" 들어야 합니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"To use a gun, first wield it with the 'w' key.  Next you need to reload "
-"using the 'r' key, assuming you have the proper ammo.  If you wish to unload"
-" your gun, possibly to change ammunition types, press 'U'."
+"Finally, to fire a gun, press <color_yellow>'f'</color>. You'll automatically target the last monster you shot at, or the closest monster to you.  You can change your target with the <color_yellow>movement keys</color>, or cycle through monsters with <color_yellow>'<'</color> and <color_yellow>'>'</color>.  Select the <color_light_cyan>dummy</color> as a target and press <color_yellow>Enter</color> or <color_yellow>'f'</color> to fire a single shot.  With many guns, you can change the fire mode to burst or full auto by pressing <color_yellow>'s'</color>.\n"
+"\n"
+"There are detailed instructions on how to aim and fire in the <color_light_cyan>Aiming and firing</color> menu, so make sure to check it carefully.\n"
+"\n"
+"To continue the tutorial, please fire a couple of times at the dummy and move to the corridor to the west."
 msgstr ""
-"총을 사용하려면 우선 'w'키로 장비를 해야 하고, 그 다음에는 'r'키를 눌러 장전해야 합니다. 물론 알맞은 탄약이 있어야 되겠지요. "
-"탄약을 총에서 다시 빼내고 싶다면 'U'키로 빼낼 수 있습니다. 이는 장전된 탄약의 종류를 바꿀 때 유용한 기능입니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"Once you have a loaded gun wielded, you can fire it.  Press the 'f' key to "
-"fire a single shot.  With many guns, you can fire a burst by pressing 'F'.  "
-"You'll automatically target the last monster you shot at, or the closest "
-"monster to you.  You can change your target with the movement keys, or cycle"
-" through monsters with '<' and '>'.  To fire, press 'f' or '.'; to cancel, "
-"hit the escape key."
+"Firing your gun will increase your recoil level.  You can see its level in "
+"the <color_light_cyan>Aiming and firing</color> menu (by pressing "
+"<color_yellow>'f'</color>).  Generally speaking, the more damaging the ammo,"
+" the worse the recoil.  Recoil severely reduces your chance to hit, but you "
+"can eliminate recoil by pausing (<color_yellow>'.' (period)</color>) for a "
+"turn.  High strength reduces recoil, so weak characters might want to stick "
+"to .22 or 9x19mm guns."
 msgstr ""
-"장전된 총을 손에 들었으면 총을 쏠 수 있습니다. 'f' 키를 눌러 단발 사격을 합니다. 많은 총들은 'F'키를 눌러 점사를 할 수 "
-"있습니다. 마지막으로 쏜 몬스터나 가장 가까이에 있는 몬스터를 자동으로 조준합니다. 이동 키로 표적을 바꾸거나, '<' 키와 '>'키로 "
-"몬스터들을 전환할 수 있습니다. 'f'키와 '.'키로 사격할 수 있고 'Esc' 키로 취소할 수 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"After firing your gun, you will probably notice a Recoil alert in the lower "
-"right.  Generally speaking, the more damaging the ammo, the worse the "
-"recoil.  Recoil severely reduces your chance to hit, but you can eliminate "
-"recoil by pausing ('.') for a turn or moving normally.  High strength "
-"reduces recoil, so weak characters might want to stick to .22 or 9x19mm "
-"guns."
+"This is a staircase leading down.  To go downstairs, step onto the staircase"
+" and press the <color_yellow>'>'</color> key.  Similarly, to go upstairs, "
+"stand on the staircase leading up and press the <color_yellow>'<'</color> "
+"key."
 msgstr ""
-"총을 쏜 뒤, 우측 하단에 반동 경고가 나오는게 보일 것입니다. 일반적으로, 탄약의 파괴력이 강할수록 반동도 더 강합니다. 반동은 당신의"
-" 명중률을 크게 감소시키지만, 그냥 움직이거나 '.'를 눌러 한 턴 동안 대기하여 반동을 잡을 수 있습니다. 근력이 높을수록 반동을 더 "
-"잘 상쇄하므로, 근력이 약한 캐릭터는 .22구경이나 9x19mm 총기에 의존해야 할 것입니다."
-
-#: data/json/snippets/tutorial.json
-msgid ""
-"That yellow > next to you is a staircase leading down.  To go downstairs, "
-"step onto the staircase and press the '>' key.  Similarly, a yellow < is "
-"stairs leading up, and can be followed with the '<' key."
-msgstr ""
-"캐릭터 옆에 있는 노란 > 모양은 아래로 내려가는 계단입니다. 아래로 내려가려면 계단 위에 올라서서 '>' 키를 누르십시오. 이와 "
-"유사하게 노란 < 모양은 위로 올라가는 계단이고, '<' 키를 눌러 위로 올라갈 수 있습니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
 "It's dark down here!  Without a source of light, you'll be limited to seeing"
 " only one space in any direction.  You'll encounter darkness while "
-"underground or at night.  Press '<' to go back upstairs, and look around for"
-" a flashlight."
+"underground or at night.  Press <color_yellow>'<'</color> to go back "
+"upstairs, and look around for a flashlight."
 msgstr ""
-"여긴 어둡군요! 빛이 없으면 시야가 제한되어 한 칸밖에 보지 못합니다. 지하로 내려가거나 밤이 되면 어두워집니다. '<'키로 다시 "
-"올라가거나, 손전등을 찾아야 합니다."
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"It's dark down here!  Fortunately, you have a flashlight.  Press 'a' and "
+"It's dark down here!  Fortunately, you have a "
+"<color_light_cyan>flashlight</color>.  Press <color_yellow>'a'</color> and "
 "then select your flashlight to turn it on."
-msgstr "여긴 어둡군요! 운 좋게도 당신에게는 손전등이 있습니다. 'a'키를 누른 뒤 손전등을 선택해서 켜세요."
+msgstr ""
 
 #: data/json/snippets/tutorial.json
 msgid ""
-"~ is a terrain symbol that indicates water.  From a water source like this, "
-"you can fill any containers you might have.  Examine the water ('e') and "
-"press 'c' to fill a container, then select a watertight container to put the"
-" water into."
+"From a water source like this, you can fill any containers you might have.  Examine the dispenser by pressing <color_yellow>'e'</color>.  Next, press <color_yellow>'c'</color> to fill a container, then select the <color_light_cyan>plastic bottle</color> to put the water into.\n"
+"\n"
+"The Examine command (<color_yellow>'e'</color>) can be used for interacting with many types of terrain and furniture.\n"
+"\n"
+"To continue the tutorial, please fill the plastic bottle with water, drink a little of it (by pressing <color_yellow>'E'</color> and selecting <color_light_cyan>clean water</color>), and then move to the corridor to the north."
 msgstr ""
-"~ 은 물을 나타내는 지형 기호입니다. 이런 수원에서는 원하는 만큼 저장 용기에 물을 채울 수 있습니다. 'e' 키로 물을 조사한 다음 "
-"'c' 키를 눌러 저장용기에 담기를 선택하고, 물을 담을 밀봉 가능한 저장 용기를 고르세요."
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"There is a <color_light_cyan>dummy</color> standing before you.\n"
+"\n"
+"Notice that when you approach the dummy, a red <color_red>!</color> appears next to it.\n"
+"A ! of any color indicates a creature can see you.\n"
+"A red <color_red>!</color> indicates a creature is hostile, while a yellow <color_yellow>!</color> indicates a creature is neutral.\n"
+"Be wary though, as some creatures that are initially neutral can become hostile through certain actions, and vice versa.\n"
+"\n"
+"Luckily, this is just a dummy that can't fight back.  Attack it by moving into it.\n"
+"\n"
+"After you've dealt with it, please move to the door behind it."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"This door is locked.  There are several ways to deal with locked doors (lockpicking and prying being the most common), but right now you don't have the necessary tools at hand.  Instead, you can simply bash it with your <color_light_cyan>baseball bat</color> by pressing <color_yellow>'s'</color> and then selecting the direction.\n"
+"\n"
+"Note that not every door can be bashed down.  Some doors will require more strength than you have or a stronger weapon.  If you're not seeing any damage being done after a few swings, an alternative approach might be needed.\n"
+"\n"
+"To continue the tutorial, please smash the door."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"Bashing things is a hard work that will deplete your stamina.  You can see "
+"how much stamina you have on the sidebar.  The less stamina you have, the "
+"slower your movement and most other actions will be.  To restore stamina, "
+"you need only to wait.  You can press <color_yellow>| (vertical "
+"line)</color> to open <color_light_cyan>Wait for how long</color> menu and "
+"select the amount of time you want to wait.  Select option "
+"<color_light_cyan>Wait until you catch your breath</color> to fully restore "
+"all lost stamina."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"There is another <color_light_cyan>dummy</color> standing behind the counters.  Most melee weapons require standing directly adjacent to your target in order to hit it.\n"
+"\n"
+"Fortunately, some long weapons such as spears are able to perform reach attack with a range of 2 or 3, so if you have one, you don't need to climb onto the counters to stand next to the dummy.  The <color_light_cyan>steel spear</color> has a range of 2, so you can hit the dummy right over the counters.  To use the reach attack, press the <color_yellow>'f'</color> key.  Once you select your target, press <color_yellow>Enter</color> or the <color_yellow>'f'</color> key again to confirm.  You can also use the <color_yellow>Tab</color> key to automatically melee attack a target within range.\n"
+"\n"
+"After you've dealt with the dummy, please move to the corridor to the south."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"Always wielding a <color_light_cyan>steel spear</color> in your hands might be inconvenient.  Fortunately, there is a <color_light_cyan>spear strap</color> lying on the rack nearby.  You can wear it by pressing <color_yellow>'W'</color>.\n"
+"To take off any worn item, you can press <color_yellow>'T'</color>.\n"
+"\n"
+"To continue the tutorial, please wear the spear strap."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"You can put the <color_light_cyan>steel spear</color> in the <color_light_cyan>spear strap</color> to free your hands.  Press <color_yellow>'a'</color> to open the <color_light_cyan>Use item</color> menu, then select the spear strap, then select the spear, and finally press <color_yellow>Enter</color> to confirm.\n"
+"\n"
+"Alternatively, you can also use <color_yellow>'r'</color> to enter the reload menu and select the spear strap.\n"
+"\n"
+"To continue the tutorial, please put the <color_light_cyan>steel spear</color> in the <color_light_cyan>spear strap</color> and move down the corridor."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"Cataclysm Bright Nights uses a combined inventory.  Putting something into your inventory requires wearing clothing with enough storage space that they have a combined volume big enough to hold it.  Holsters such as the <color_light_cyan>spear strap</color> do not have storage space, but instead have space for particular items which can be holstered in them using <color_yellow>'a'</color>.\n"
+"\n"
+"To view your inventory, press <color_yellow>'i'</color>.  You'll see that you have only your worn clothes, of which only your jeans have a small amount of storage space.  Select your jeans and press <color_yellow>Enter</color> to see their description and amount of storage space.  To scroll through the description, press <color_yellow>'PgUp'</color> and <color_yellow>'PgDn'</color>.\n"
+"\n"
+"To continue the tutorial, move to the western rack and wear (<color_yellow>'W'</color>) the <color_light_cyan>backpack</color> to increase the available capacity of your inventory."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"There is a <color_light_cyan>flashlight</color> and a <color_light_cyan>light disposable battery</color> lying on the rack.  Flashlights are very useful tools as they allow you to see in the dark.\n"
+"\n"
+"To continue the tutorial, please reload the flashlight by pressing <color_yellow>'r'</color>.  Take it with you and move to the stairs."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"A <color_light_cyan>flashlight</color> is a good thing to have, but it drains its battery quickly, so it won't last very long.  A much better solution for long-lasting lighting is a <color_light_cyan>gasoline lantern</color>.  Reload the lantern with <color_light_cyan>gasoline</color> (<color_yellow>'r'</color>) and then activate it (<color_yellow>'a'</color>) while standing nearby.  A <color_light_cyan>lighter</color> will help you to fire the lantern.\n"
+"\n"
+"Some tools (such as lamps, dehydrators, bathroom scales etc) don't need to be picked up before activating and allow remote use.\n"
+"\n"
+"After you light the lantern, you can safely turn off your flashlight to conserve its energy; the lit lantern will give you enough light for any actions and will last much longer.\n"
+"\n"
+"To continue the tutorial, please light the lantern and then move to the corridor to the east."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"Looks like you're hungry!  The hunger status is indicated on the sidebar.  Let's make a <color_light_cyan>peanut butter sandwich</color> from <color_light_cyan>peanut butter</color> and <color_light_cyan>crackers</color> on the counter next to the wall.\n"
+"\n"
+"To make food, you need to use the <color_light_cyan>Crafting</color> menu.  Press <color_yellow>'&' (ampersand)</color> to open the menu.  Press <color_yellow>Tab</color> and <color_yellow>Backtab</color> to toggle crafting categories and select the <color_light_cyan>FOOD</color> category.  From there, select peanut butter sandwich and press <color_yellow>Enter</color> to start crafting.\n"
+"\n"
+"Note that you don't need to stand directly near the counter to be able to craft.  The <color_light_cyan>crafting radius</color> is 6 tiles, so while you're standing no farther than 6 tiles from any crafting components and tools, your character is able to still get them in order to use them.\n"
+"\n"
+"To continue the tutorial, please craft the peanut butter sandwich and then eat it by pressing <color_yellow>'E'</color>."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"In the next room, you can find a <color_light_cyan>paint brush</color> and several cans of <color_light_cyan>paint</color>.  You can use them to paint the wall in your preferred color.  To do this, open the <color_light_cyan>Construction</color> menu by pressing <color_yellow>'*' (asterisk)</color> and toggling the categories with <color_yellow>arrow keys</color>.  Find the <color_light_cyan>Decorative</color> category and select one of the options to paint the wall.\n"
+"\n"
+"To continue the tutorial, please paint some walls and move further south."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"There are 10 <color_light_cyan>baseballs</color> lying on the floor.  You might not need all 10, or you might not have enough space in your pockets.  To pick up specific amount of items, press <color_yellow>'g'</color>, select the stack of items, and type a number on the keyboard (Multiple numbers can be used for large stacks).   Finish the selection with <color_yellow>Enter</color>.  The cursor should change to a <color_light_cyan>#</color> symbol.\n"
+"\n"
+"You can throw a baseball at the <color_light_cyan>dummy</color> in the end of the corridor by pressing <color_yellow>'t'</color>.\n"
+"\n"
+"To complete the tutorial, throw some baseballs at the dummy and then move to the end of the corridor to the north."
+msgstr ""
+
+#: data/json/snippets/tutorial.json
+msgid ""
+"Congratulations!  You have completed the tutorial.  Here is some last-minute advice.\n"
+"\n"
+"You can press <color_yellow>Enter</color> to open the <color_light_cyan>Action menu</color>.  It provides a convenient way to access various actions.\n"
+"\n"
+"Not sure what keys you can press in a given menu?  Press the <color_yellow>'?' (question mark)</color> to open the <color_light_cyan>Keybindings</color> menu.  It allows you to view the existing keybindings and modify them to your liking.  Sometimes there will be lesser used or convenience actions without a default keybinding, which you can also set.\n"
+"\n"
+"You can continue exploring the tutorial rooms, or you can exit the tutorial by pressing <color_yellow>'S'</color>.  This will save your game and exit to the main menu.\n"
+"\n"
+"Consider starting your first game with \"Play Now! (Default Scenario)\" if you just want to jump straight in.  Dying is frequent in the cataclysm so if you choose to make a custom character then you can load the same initial character and scenario after death by using \"Preset Character\" -> \"Last Character\".  You can also consult the help menu on the main menu or in game using <color_yellow>'0'</color> for more information."
+msgstr ""
 
 #: data/json/vehicleparts/aisle.json
 msgid "aisle"
@@ -229790,7 +229989,7 @@ msgstr "\"곧, 본래 내 것이었을 것을 되찾으리라.\""
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "chanting in an unearthly language!"
-msgstr ""
+msgstr "이 세상의 것이 아닌 언어로 읊는 찬송가"
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "\"Ecce, sanguinem magum!\""
@@ -229810,19 +230009,19 @@ msgstr "\"...서브 말레오 데어룸!\""
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "a faint, indistinct whisper."
-msgstr ""
+msgstr "희미하고 흐릿한 속삭임"
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "quiet, otherworldly humming."
-msgstr ""
+msgstr "낯설고 조용한 흥얼거림"
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "a soft buzzing noise."
-msgstr ""
+msgstr "부드럽게 웅웅대는 소음"
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "an almost inaudible flap of wings."
-msgstr ""
+msgstr "거의 알아들을 수 없는 날개 파닥이는 소리"
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "\"Interloper…\""
@@ -229830,19 +230029,19 @@ msgstr "\"침입자...\""
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "a faint, indistinct murmur."
-msgstr ""
+msgstr "희미하고 흐릿한 웅얼거림"
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "quiet, otherworldly voices."
-msgstr ""
+msgstr "낯설고 조용한 목소리들"
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "a faint hissing noise."
-msgstr ""
+msgstr "희미하게 쉬쉭거리는 소음"
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "an almost inaudible scraping sound."
-msgstr ""
+msgstr "거의 알아들을 수 없는 무언가가 부서지는 소리"
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "\"Cast aside…\""
@@ -229914,7 +230113,7 @@ msgstr "\"우리는 모두 나약했고, 모두 가치 없는 것들이었으나
 
 #: data/mods/Arcana_BN/monsters/speech.json
 msgid "incoherent, terrified raving!"
-msgstr ""
+msgstr "장황하고 겁에 질린 헛소리"
 
 #: data/mods/Arcana_BN/mutations/dreams.json
 msgid ""
@@ -243877,7 +244076,7 @@ msgstr "화염 소환 소음"
 #. ~ Description for the sound of spell '{'str': 'Holy Flare Noise'}'
 #: data/mods/Arcana_BN/spells/spells_aftermath.json src/explosion.cpp
 msgid "an explosion!"
-msgstr "폭발!"
+msgstr "폭발음"
 
 #: data/mods/Arcana_BN/spells/spells_aftermath.json
 msgid "Free Action Timewarp"
@@ -246064,7 +246263,7 @@ msgstr "파괴 소음의 신성 두루마리"
 #. Noise'}'
 #: data/mods/Arcana_BN/spells/spells_item.json src/explosion.cpp
 msgid "a huge explosion!"
-msgstr "엄청나게 큰 폭발!"
+msgstr "거대한 폭발음"
 
 #: data/mods/Arcana_BN/spells/spells_item.json
 msgid "Divine Scroll: Destruction Attention"
@@ -247182,13 +247381,6 @@ msgstr "이게 상대를 불태웁니다."
 #: data/mods/Arcana_BN/spells/spells_react.json
 msgid "React: Drain Life Effect"
 msgstr "반응: 생명력 흡수 효과"
-
-#. ~ Description for {'str': 'React: Drain Life Effect'}
-#. ~ Description for {'str': 'Life Drain Effect'}
-#: data/mods/Arcana_BN/spells/spells_react.json
-#: data/mods/CRT_EXPANSION/items/crt_tools.json
-msgid "This creates the effect that heals the caster."
-msgstr "시전자를 치유하는 효과를 발생시킵니다."
 
 #: data/mods/Arcana_BN/spells/spells_react.json
 msgid "React: Improved Drain Life Chill"
@@ -251764,21 +251956,21 @@ msgstr "거의 사람이 아닌 것 같은 희미한 낑낑거림"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone screams frantically: 'Help! Somebody help me!'"
-msgstr "누군가가 미친듯이 외칩니다. \"도와줘요! 누가 좀 도와주세요!\""
+msgstr "\"도와줘요! 누가 좀 도와주세요!\" 라고 누군가가 미친듯이 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone babbles incoherently: 'Don't come near... go away... please go "
 "away...'"
-msgstr "누군가가 지리멸렬하게 중얼거립니다. \"가까이 오지 마... 저리 가... 제발 저리 가...\""
+msgstr "\"가까이 오지 마... 저리 가... 제발 저리 가...\" 라고 누군가가 지리멸렬하게 중얼거리는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone screams: 'This isn't real! This is just a dream, right?!'"
-msgstr "누군가가 비명지릅니다. \"이게 진짜일리 없어! 이건 꿈이야! 그치?!\""
+msgstr "\"이게 진짜일리 없어! 이건 꿈이야! 그치?!\" 라고 누군가가 비명지르는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone murmurs with hollow eyes: 'God... why have you forsaken us...'"
-msgstr "누군가가 텅 빈 눈으로 중얼거립니다. \"주여... 어찌하여 우리를 버리십니까...\""
+msgstr "\"주여... 어찌하여 우리를 버리십니까...\"  라고 누군가가 텅 빈 눈으로 웅얼대는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
@@ -251788,95 +251980,95 @@ msgstr "\"다 끝났어... 이게 세상의 종말이야...\" 라고 속닥이�
 
 #: data/mods/Civilians/speech.json
 msgid "Someone screams loudly: 'Don't grab me! Please don't eat me!'"
-msgstr "누군가가 요란하게 비명지릅니다. \"놔줘! 날 먹지 마!\""
+msgstr "\"놔줘! 날 먹지 마!\" 라고 누군가가 요란하게 비명지르는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone cries out, breaking down: 'I don't want to die! I don't want to die "
 "in a place like this!'"
-msgstr "누군가가 쩌렁쩌렁하게 울부짖습니다. \"죽고 싶지 않아! 이딴 곳에서 죽고 싶지 않아!\""
+msgstr "\"죽고 싶지 않아! 이딴 곳에서 죽고 싶지 않아!\" 라고 누군가가 쩌렁쩌렁하게 울부짖는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone roars in despair: 'Why me! Why is this happening!'"
-msgstr "누군가가 절망에 가득 차 외칩니다. \"왜 나야! 왜 나한테 이런 일이!\""
+msgstr "\"왜 나야! 왜 나한테 이런 일이!\" 라고 누군가가 절망에 빠져 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone smiles with lifeless eyes: 'Great... this nightmare is finally "
 "ending...'"
-msgstr "누군가가 생기없는 눈빛으로 미소짓습니다. \"좋아... 이 악몽이 드디어 끝나는군...\""
+msgstr "누군가가 생기없는 눈빛으로 \"좋아... 이 악몽이 드디어 끝나는군...\" 라며 미소짓는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone mutters: 'Fake... it's all fake... just close my eyes and it'll be "
 "fine...'"
-msgstr "누군가가 중얼거립니다. \"가짜... 다 가짜야... 눈을 꼭 감으면 다 괜찮아질거야...\""
+msgstr "\"가짜... 다 가짜야... 눈을 꼭 감으면 다 괜찮아질거야...\" 라며 누군가가 중얼거리는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "A child cries out loudly: 'Daddy? Mommy? Where are you!'"
-msgstr "아이가 요란하게 울부짖습니다. \"엄마? 아빠? 어딨어요!\""
+msgstr "\"엄마? 아빠? 어딨어요!\" 라며 아이가 요란하게 울부짖는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "A child sobs in fear: 'I'm so scared... I want to go home...'"
-msgstr "아이가 공포에 질려 울먹입니다. \"무서워어... 집에 갈래애...\""
+msgstr "\"무서워어... 집에 갈래애...\" 라며 아이가 겁에 질려 울먹이는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "A child screams in terror: 'Don't bite me! Go away!'"
-msgstr "아이가 공포에 질려 비명지릅니다. \"물지 마아! 저리 가아!\""
+msgstr "\"물지 마아! 저리 가아!\" 라며 아이가 겁먹고 비명지르는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "A child cries out loudly: 'Waaah... somebody save me!'"
-msgstr "아이가 요란하게 울부짖습니다. \"으아아아앙! 누가 구해줘어!\""
+msgstr "\"으아아아앙! 누가 구해줘어!\" 라며 아이가 요란하게 울부짖는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "A child shouts in panic: 'Monsters! Go away! Go away!'"
-msgstr "아이가 패닉에 빠져 외칩니다. \"괴무울! 저리 가아! 저리 가아아아!!\""
+msgstr "\"괴무울! 저리 가아! 저리 가아아아!!\" 라며 아이가 패닉에 빠져 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone screams hysterically: 'Where is my child! Have you seen my baby!'"
-msgstr "누군가가 히스테리에 빠져 비명지릅니다. \"아가! 어딨니! 누가 우리 아이 봤나요!\""
+msgstr "\"아가! 어딨니! 누가 우리 아이 봤나요!\" 라며 누군가가 히스테릭하게 부르짖는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone begs into thin air: 'Give me back my child... please...'"
-msgstr "누군가가 허공에 애원합니다. \"내 아이를 돌려줘... 제발...\""
+msgstr "\"내 아이를 돌려줘... 제발...\" 라며 누군가가 허공에 애원하는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone roars: 'Baby! Where are you! Answer me!'"
-msgstr "누군가가 외칩니다. \"아가! 어딨어! 대답해!\""
+msgstr "\"아가! 어딨어! 대답해!\" 라며 누군가가 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone bellows: 'Don't touch my child! Come at me if you dare!'"
-msgstr "누군가가 고함칩니다. \"내 새끼 건드리지 마! 내가 있는 한은 안돼!\""
+msgstr "\"내 새끼 건드리지 마! 내가 있는 한은 안돼!\" 라며 누군가가 고함치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone shouts deliriously: 'Run, baby! Don't look back! I'll hold them "
 "off!'"
-msgstr "누군가가 착란에 빠져 외칩니다. \"아가, 도망쳐! 돌아보지 마! 내가 저거 잡고 있을게!\""
+msgstr "\"아가, 도망쳐! 돌아보지 마! 내가 저거 잡고 있을게!\" 라며 누군가가 착란에 빠져 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone cries in despair: 'I'm sorry... I'm sorry I couldn't protect you...'"
-msgstr "누군가가 절망에 빠져 울먹입니다. \"미안해... 지켜주지 못해서 미안해...\""
+msgstr "\"미안해... 지켜주지 못해서 미안해...\" 라며 누군가가 절망에 빠져 울먹이는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone roars: 'Die, zombie scum!'"
-msgstr "누군가가 외칩니다. \"죽어라, 좀비 새끼야!\""
+msgstr "\"죽어라, 좀비 새끼야!\" 라며 누군가가 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone yells: 'Bring it on! We can die together!'"
-msgstr "누군가가 소리칩니다. \"다 덤벼! 오늘 여기서 같이 뒈져보자!\""
+msgstr "\"다 덤벼! 오늘 여기서 같이 뒈져보자!\" 라며 누군가가 부르짖는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone shouts: 'In the name of the law, stay back! ...Damn it, these "
 "monsters don't understand at all!'"
-msgstr "누군가가 외칩니다. \"저리 꺼져, 경찰이다! ...빌어먹을, 이 괴물 새끼들 알아듣질 못하는데!\""
+msgstr "\"저리 꺼져, 경찰이다! ...빌어먹을, 이 괴물 새끼들 알아듣질 못하는데!\" 라며 누군가가 호통치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone swings their weapon wildly: 'Kill! Kill! I'll kill you all!'"
-msgstr "누군가가 무기를 난폭하게 휘두릅니다. \"뒈져! 뒈져! 다 죽여버리겠다!\""
+msgstr "누\"뒈져! 뒈져! 다 죽여버리겠다!\" 라며 누군가가 무기를 난폭하게 휘두르는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "A wild battle cry."
@@ -251885,13 +252077,13 @@ msgstr "거친 전투 포효"
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone laughs maniacally: 'Hahaha! Even if I die, I'm taking you with me!'"
-msgstr "누군가가 광기에 찬 웃음을 흘립니다. \"하하하! 내가 죽더라도 너희는 데려간다!\""
+msgstr "\"하하하! 내가 죽더라도 너희는 데려간다!\" 라며 누군가가 광기에 빠진 채 껄껄 웃는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone shouts frantically: 'Calling HQ! Requesting backup! We are "
 "surrounded! HQ! ...Damn it!'"
-msgstr "누군가가 정신없이 외칩니다. \"본부 응답하라! 지원을 요청한다! 포위됐다! 본부! ...빌어먹을!\""
+msgstr "\"본부 응답하라! 지원을 요청한다! 포위됐다! 본부! ...빌어먹을!\" 이라며 누군가가 정신없이 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
@@ -251901,134 +252093,134 @@ msgstr "\"꼼짝마! 엎드려! 경고했다!\" 라고 외치는 떨리는 목�
 
 #: data/mods/Civilians/speech.json
 msgid "Someone shouts angrily: 'Eat this arrow!'"
-msgstr "누군가가 분노에 차 소리칩니다. \"화살 맛 좀 봐라!\""
+msgstr "\"화살 맛 좀 봐라!\" 라며 누군가가 분노로 가득 차 내지르는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone says through gritted teeth: 'Arrows aren't easy to make, you better "
 "be worth wasting this one.'"
-msgstr "누군가가 이를 악물고 말합니다. \"화살 만드는 거 쉽지 않거든. 화살 값은 하기를 바란다.\""
+msgstr "\"화살 만드는 거 쉽지 않거든. 화살 값은 하기를 바란다.\" 라며 누군가가 이를 악물고 말하는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone mutters cautiously: 'Don't move... let me aim right at your head...'"
-msgstr "누군가가 조심스럽게 속삭입니다. \"움직이지 마... 네 머리를 조준하고 있으니까...\""
+msgstr "\"움직이지 마... 네 머리를 조준하고 있으니까...\" 라며 누군가가 조심스럽게 속삭이는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone takes a nervous deep breath: 'Keep your distance... draw, aim...'"
-msgstr "누군가가 긴장에 찬 숨을 들이쉽니다. \"거리를 벌리고... 준비, 조준...\""
+msgstr "\"거리를 벌리고... 준비, 조준...\" 이라며 누군가가 긴장한 채 숨을 들이쉬는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone shouts: 'I'll shoot right through you!'"
-msgstr "누군가가 외칩니다. \"확 쏴갈겨버린다!\""
+msgstr "\"확 쏴갈겨버린다!\" 라며 누군가가 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone shouts: 'Perfect target practice for my archery skills!'"
-msgstr "누군가가 외칩니다. \"궁술 연습하기 딱 좋은 상대군!\""
+msgstr "\"궁술 연습하기 딱 좋은 상대군!\" 라며 누군가가 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone yells nervously: 'Damn, these things never stop coming!'"
-msgstr "누군가가 조마조마해하며 외칩니다. \"빌어먹을, 이 새끼들 끝이 없어!\""
+msgstr "\"빌어먹을, 이 새끼들 끝이 없어!\" 라며 누군가가 긴장한 채 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone whispers: 'This is my hunting ground... and you are the prey...'"
-msgstr "누군가가 속삭입니다. \"여기는 내 사냥터... 너는 내 사냥감...\""
+msgstr "\"여기는 내 사냥터... 너는 내 사냥감...\" 이라며 누군가가 속삭이는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone whispers: 'One arrow... down...'"
-msgstr "누군가가 속삭입니다. \"화살 한 발... 사냥감 하나...\""
+msgstr "\"화살 한 발... 사냥감 하나...\" 라며 누군가가 속삭이는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone whispers: 'Just hit the vitals to incapacitate the prey...'"
-msgstr "누군가가 속삭입니다. \"한 방에 급소를 노려...\""
+msgstr "\"한 방에 급소를 노려...\" 라며 누군가가 속삭이는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone whispers: 'Must give the prey no chance to struggle...'"
-msgstr "누군가가 속삭입니다. \"사냥감이 저항하게 두지 마라...\""
+msgstr "\"사냥감이 저항하게 두지 마라...\" 라며 누군가가 속삭이는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone sneers: 'Another moving target rushing to its death.'"
-msgstr "누군가가 비웃습니다. \"뒈지러 오는 놈 하나 늘었군.\""
+msgstr "\"뒈지러 오는 놈 하나 늘었군.\" 이라며 누군가가 비웃는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone warns: 'Stay back! Step any closer and I'll shoot!'"
-msgstr "누군가가 경고합니다. \"물러서! 한 걸음이라도 가까이 오면 쏜다!\""
+msgstr "\"물러서! 한 걸음이라도 가까이 오면 쏜다!\" 라며 누군가가 경고하는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone shouts: 'Don't think I won't pull the trigger!'"
-msgstr "누군가가 외칩니다. \"내가 방아쇠 못 당길 것 같냐!\""
+msgstr "\"내가 방아쇠 못 당길 것 같냐!\" 라며 누군가가 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone sneers: 'Let's see how many holes I can blast into you.'"
-msgstr "누군가가 비웃습니다. \"너한테 구멍이 얼마나 많이 날지 한번 보자고.\""
+msgstr "\"너한테 구멍이 얼마나 많이 날지 한번 보자고.\" 라며 누군가가 비웃는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone yells: 'Eat shit! You filthy freaks!'"
-msgstr "누군가가 외칩니다. \"엿이나 먹어라, 더러운 병신들아!\""
+msgstr "\"엿이나 먹어라, 더러운 병신들아!\" 라며 누군가가 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone mutters: 'Damn, gotta save my bullets...'"
-msgstr "누군가가 투덜거립니다. \"빌어먹을, 총알 아껴써야 하는데...\""
+msgstr "\"빌어먹을, 총알 아껴써야 하는데...\" 라며 누군가가 투덜거리는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone roars: 'As long as I'm standing, you won't get past here!'"
-msgstr "누군가가 소리지릅니다. \"내가 여기 있는 한, 넌 못 지나간다!\""
+msgstr "\"내가 여기 있는 한, 넌 못 지나간다!\" 라며 누군가가 울부짖는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone whispers: 'One shot, one kill.'"
-msgstr "누군가가 속삭입니다. \"한 방에 한 놈.\""
+msgstr "\"한 방에 한 놈.\" 이라며 누군가가 속삭이는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone shouts excitedly: 'Taste my bullets!'"
-msgstr "누군가가 흥분해서 외칩니다. \"총알 맛 좀 봐라!\""
+msgstr "\"총알 맛 좀 봐라!\" 며 누군가가 흥분해 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone yells enthusiastically: 'Enemy contact! Hold the line, not one step "
 "back!'"
-msgstr "누군가가 열심히 외칩니다. \"적 조우! 위치를 사수해라. 물러나지 마라!\""
+msgstr "\"적 조우! 위치를 사수해라. 물러나지 마라!\" 라며 누군가가 열정적으로 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone roars: 'Suppressing fire!'"
-msgstr "누군가가 외칩니다. \"제압사격!\""
+msgstr "\"제압사격!\" 이라며 누군가가 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone shouts: 'Come on, monsters! Let's see if my armor is tougher or your"
 " teeth are sharper!'"
-msgstr "누군가가 외칩니다. \"와라, 괴물 새끼들아! 니들 이빨이 날카로운지 내 갑옷이 튼튼한지 한번 보자!\""
+msgstr "\"와라, 괴물 새끼들아! 니들 이빨이 날카로운지 내 갑옷이 튼튼한지 한번 보자!\" 라며 누군가가 외치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone says through gritted teeth: 'I didn't crawl out of hell just to die "
 "by your hands!'"
-msgstr "누군가가 이를 악물고 말합니다. \"고작 너한테 죽으려고 그 지옥을 헤쳐나온게 아냐!\""
+msgstr "\"고작 너한테 죽으려고 그 지옥을 헤쳐나온게 아냐!\" 라며 누군가가 이를 악문 채 말하는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone roars: 'Come at me if you've got the guts!'"
-msgstr "누군가가 소리지릅니다. \"쫄았냐? 아니면 한번 와봐!\""
+msgstr "\"쫄았냐? 아니면 한번 와봐!\" 라며 누군가가 울부짖는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone bellows: 'Don't think you're having me for dinner!'"
-msgstr "누군가가 고함칩니다. \"날 저녁밥으로 먹으려고 했다면 큰 오산이다!\""
+msgstr "\"날 저녁밥으로 먹으려고 했다면 큰 오산이다!\" 라며 누군가가 고함치는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone scoffs dismissively: 'Just this scratch? Doesn't even compare to a "
 "bear bite.'"
-msgstr "누군가가 무시하듯 비웃습니다. \"그냥 좀 긁힌거야. 곰에 물린거랑 비교하면 아무것도 아니지.\""
+msgstr "\"그냥 좀 긁힌거야. 곰에 물린거랑 비교하면 아무것도 아니지.\" 라며 누군가가 코웃음치고 비웃는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "Someone sneers: 'Just another pile of dead meat.'"
-msgstr "누군가가 비웃습니다. \"시체 하나 늘겠군.\""
+msgstr "\"시체 하나 늘겠군.\" 이라며 누군가가 비웃는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid ""
 "Someone taps their armor and says arrogantly: 'You think you can bite "
 "through my armor? Keep dreaming!'"
-msgstr "누군가가 자기 갑옷을 두드리며 오만하게 말합니다. \"네 아가리로 내 갑옷을 뚫을 수 있을 것 같냐? 꿈 깨시지!\""
+msgstr "\"네 아가리로 내 갑옷을 뚫을 수 있을 것 같냐? 꿈 깨시지!\" 라며 누군가가 자기 갑옷을 두드리면서 오만하게 내뱉는 소리"
 
 #: data/mods/Civilians/speech.json
 msgid "A childish voice shouts: 'Take this! Taste this!'"
@@ -269831,7 +270023,7 @@ msgstr ""
 #. ~ Description for the sound of spell '{'str': 'Optical Sneeze Beam'}'
 #: data/mods/MagicalNights/Spells/technomancer.json
 msgid "bzzzzzzt!"
-msgstr "지이이이잉!"
+msgstr "지이이이잉 하는 소리"
 
 #. ~ Message for SPELL '{'str': 'Optical Sneeze Beam'}'
 #: data/mods/MagicalNights/Spells/technomancer.json
@@ -301436,7 +301628,7 @@ msgstr "귀가 먹먹해지는 포효를 내지릅니다!"
 
 #: src/character.cpp src/monattack.cpp
 msgid "an ear-piercing howl!"
-msgstr "귀를 꿰뚫는 울부짖음!"
+msgstr "귀가 찢어질 것 같은 울부짖는 소리"
 
 #: src/character.cpp
 msgid "yourself let out an ear-piercing howl!"
@@ -301760,7 +301952,7 @@ msgstr "이제 좀 멀쩡해진 기분입니다."
 
 #: src/character.cpp src/monattack.cpp src/mondeath.cpp
 msgid "Pouf!"
-msgstr "푸웁!"
+msgstr "푸웁 하는 소리"
 
 #: src/character.cpp
 msgid "You sink your roots into the soil."
@@ -305044,7 +305236,7 @@ msgstr "제작한 물품의 <color_cyan>설명</color> (느림)"
 
 #: src/crafting_gui.cpp
 msgid "reach attack"
-msgstr "끈으로"
+msgstr "도달 무기 공격"
 
 #: src/crafting_gui.cpp
 msgid ""
@@ -309085,7 +309277,7 @@ msgstr "%s(이)가 %s에 맞아, %s"
 
 #: src/explosion.cpp
 msgid "a huge boom!"
-msgstr "큰 폭발!"
+msgstr "거대한 펑 소리"
 
 #: src/explosion.cpp src/melee.cpp
 msgid "Crack!"
@@ -321698,7 +321890,7 @@ msgstr "시야가 이미 멀쩡합니다."
 #: src/iuse.cpp
 #, c-format
 msgid "You hear \"%s\""
-msgstr "%s 소리를 들었습니다."
+msgstr "%s(을)를 들었습니다."
 
 #: src/iuse.cpp
 msgid "That isn't a firearm!"
@@ -322667,7 +322859,7 @@ msgstr "RC카를 무장해제시킵니다."
 
 #: src/iuse.cpp
 msgid "buzzz…"
-msgstr "위잉..."
+msgstr "위잉... 하는 소리"
 
 #: src/iuse.cpp
 msgid "What to do with activated RC car?"
@@ -322679,7 +322871,7 @@ msgstr "RC 카를 껐다."
 
 #: src/iuse.cpp
 msgid "beep"
-msgstr "삑"
+msgstr "삑 하는 소리"
 
 #: src/iuse.cpp
 msgid "Take control of RC car"
@@ -326089,7 +326281,7 @@ msgstr "%s(을)를 시전합니다!"
 
 #: src/magic/magic.cpp
 msgid "an explosion"
-msgstr "폭발!"
+msgstr "폭발음"
 
 #: src/magic/magic.cpp
 msgid "Too Difficult!"
@@ -328015,7 +328207,7 @@ msgstr "%1$s(이)가 %2$s(을)를 사격했습니다!"
 
 #: src/mattack_actors.cpp
 msgid "Beep."
-msgstr "삐빅"
+msgstr "삐빅 하는 소리"
 
 #: src/mattack_actors.cpp src/monattack.cpp
 #, c-format
@@ -329195,7 +329387,7 @@ msgstr "%s(이)가 가까운 알을 토닥이자, 이내 알들이 부화합니�
 
 #: src/monattack.cpp
 msgid "a terrible shriek!"
-msgstr "끔찍한 비명!"
+msgstr "끔찍한 비명소리"
 
 #: src/monattack.cpp
 #, c-format
@@ -329204,7 +329396,7 @@ msgstr "%s(이)가 비명을 지릅니다!"
 
 #: src/monattack.cpp
 msgid "a piercing wail!"
-msgstr "귀를 꿰뚫는 울부짖음!"
+msgstr "귀를 찌르는 통곡"
 
 #: src/monattack.cpp
 msgid "a sibilant rattling sound!"
@@ -329423,7 +329615,7 @@ msgstr "%1$s(이)가 <npcname>의 %2$s(을)를 후려칩니다!"
 
 #: src/monattack.cpp
 msgid "thu-THUMP."
-msgstr "쿠-쿵."
+msgstr "쿠궁 하는 소리"
 
 #: src/monattack.cpp
 msgid "The root walls creak around you."
@@ -329446,7 +329638,7 @@ msgstr "%s(이)가 갑자기 숨을 깊게 들이쉽니다!"
 
 #: src/monattack.cpp
 msgid "WOOOSH!"
-msgstr "후우우웁!"
+msgstr "후우우웁 하는 소리"
 
 #: src/monattack.cpp
 #, c-format
@@ -329455,11 +329647,11 @@ msgstr "%s(이)가 엄청난 양의 포자를 토해내 불꽃을 꺼트립니�
 
 #: src/monattack.cpp
 msgid "POUFF!"
-msgstr "푸와아아아!"
+msgstr "푸와아아아 하는 소리"
 
 #: src/monattack.cpp
 msgid "POUF"
-msgstr "푹"
+msgstr "푹 하는 소리"
 
 #: src/monattack.cpp
 #, c-format
@@ -330027,15 +330219,15 @@ msgstr "%s(이)가 <npcname>(을)를 감전시킵니다!"
 
 #: src/monattack.cpp
 msgid "beep-beep."
-msgstr "삑-삑."
+msgstr "삑삑거리는 소리"
 
 #: src/monattack.cpp
 msgid "a chk!"
-msgstr "철컥!"
+msgstr "철컥 하는 소리"
 
 #: src/monattack.cpp
 msgid "boop!"
-msgstr "뿝!"
+msgstr "뿝 하는 소리"
 
 #: src/monattack.cpp
 #, c-format
@@ -330064,7 +330256,7 @@ msgstr "%s(이)가 유탄을 발사합니다!"
 #. ~ Sound of a atgm tube uncovering swiveling into place
 #: src/monattack.cpp
 msgid "whirrrrrclick."
-msgstr "위이이이이잉 끼긱."
+msgstr "위이이이이잉 끼긱 하는 소리"
 
 #: src/monattack.cpp
 #, c-format
@@ -330073,7 +330265,7 @@ msgstr "%s(이)가 120mm 포를 발사합니다!"
 
 #: src/monattack.cpp
 msgid "clank!"
-msgstr "철커덕!"
+msgstr "철커덕 하는 소리"
 
 #: src/monattack.cpp
 #, c-format
@@ -330213,7 +330405,7 @@ msgstr "조용, 조용"
 
 #: src/monattack.cpp
 msgid "a terrifying roar!"
-msgstr "공포스러운 포효!"
+msgstr "공포스러운 포효"
 
 #: src/monattack.cpp
 #, c-format
@@ -330497,7 +330689,7 @@ msgstr "손에 든 무기를 내려놓고 제자리에 멈춰주십시오!"
 
 #: src/monattack.cpp
 msgid "fzzzzzt"
-msgstr "파지지직"
+msgstr "파지직 하는 소리"
 
 #: src/monattack.cpp
 #, c-format
@@ -330567,7 +330759,7 @@ msgstr "발 아래 바닥이 흔들립니다."
 
 #: src/monattack.cpp
 msgid "a deafening roar!"
-msgstr "귀가 먹먹한 포효!"
+msgstr "귀가 먹먹해지는 포효"
 
 #: src/monattack.cpp
 #, c-format
@@ -330756,7 +330948,7 @@ msgstr "으스스한 해골이 지면에서 일어납니다!"
 
 #: src/monattack.cpp
 msgid "DOOT."
-msgstr "빵빵."
+msgstr "빵빵"
 
 #: src/mondeath.cpp
 #, c-format
@@ -330776,7 +330968,7 @@ msgstr "%s의 시체에서 강산이 새어나옵니다."
 #: src/mondeath.cpp
 #, c-format
 msgid "a %s explode!"
-msgstr "%s 폭발!"
+msgstr "%s (이)가 폭발하는 소리"
 
 #: src/mondeath.cpp
 msgid "The surrounding roots begin to crack and crumble."
@@ -330922,7 +331114,7 @@ msgstr "아침에 맡는 좀비 굽는 냄새가 좋더라."
 
 #: src/mondeath.cpp
 msgid "Toasty!"
-msgstr "노릇노릇!"
+msgstr "노릇노릇 구워지는 소리"
 
 #: src/mondeath.cpp
 #, c-format
@@ -340487,7 +340679,7 @@ msgstr "%s(이)가 뭔가에 사격합니다."
 #: src/ranged.cpp
 #, c-format
 msgid "You hear %s."
-msgstr "%s 소리를 들었습니다."
+msgstr "%s(을)를 들었습니다."
 
 #: src/ranged.cpp
 #, c-format
@@ -341552,7 +341744,7 @@ msgstr "%1$s (이)가 주변에서 들렸습니다."
 #: src/sounds.cpp
 #, c-format
 msgid "You hear %1$s"
-msgstr "%1$s 소리를 들었습니다."
+msgstr "%1$s(을)를 들었습니다."
 
 #: src/sounds.cpp src/suffer.cpp
 #, c-format
@@ -341851,7 +342043,7 @@ msgstr "이가 빠졌습니다!"
 
 #: src/suffer.cpp
 msgid "BZZZZZ"
-msgstr "붕붕"
+msgstr "붕붕거리는 소리"
 
 #: src/suffer.cpp
 msgid "Suddenly, you can't hear anything!"
@@ -342556,7 +342748,7 @@ msgstr "바닥에서 전기 광선이 나와 <npcname>의 살을 가릅니다!"
 
 #: src/trapfunc.cpp
 msgid "BRZZZAP"
-msgstr "파지지지직"
+msgstr "지지지직거리는 소리"
 
 #: src/trapfunc.cpp
 #, c-format
@@ -344095,11 +344287,11 @@ msgstr "어느 투하기에서 떨어뜨립니까?"
 
 #: src/vehicle/vehicle.cpp
 msgid "Minimum speed in tiles per turn? (1 tile/turn: 6.4 km/h, 4 mph)"
-msgstr ""
+msgstr "최소 속도를 턴당 몇 타일로 설정할까요? (턴당 1타일은 6.4km/h 또는 4mph)"
 
 #: src/vehicle/vehicle.cpp
 msgid "Maximum speed in tiles per turn? (1 tile/turn: 6.4 km/h, 4 mph)"
-msgstr ""
+msgstr "최대 속도를 턴당 몇 타일로 설정할까요? (턴당 1타일은 6.4km/h 또는 4mph)"
 
 #: src/vehicle/vehicle_autodrive.cpp
 msgid "You lose control as the vehicle starts skidding."
