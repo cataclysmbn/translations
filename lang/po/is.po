@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-27 18:55+0000\n"
+"POT-Creation-Date: 2026-12-28 17:23+0000\n"
 "Last-Translator: Coolthulhu <Coolthulhu@gmail.com>, 2026\n"
 "Language-Team: Icelandic (https://app.transifex.com/bn-team/teams/113585/is/)\n"
 "MIME-Version: 1.0\n"
@@ -52292,7 +52292,8 @@ msgstr[1] ""
 msgid ""
 "A hand built rocket, consisting of a simple explosive warhead attached onto "
 "a pipe, filled with improvised rocket fuel.  Not very powerful, but can be "
-"made from scratch."
+"made from scratch.  Lacks any sort of safety mechanism to prevent blowing "
+"yourself up at close range."
 msgstr ""
 
 #: data/json/items/ammo.json
@@ -52305,8 +52306,8 @@ msgstr[1] ""
 #: data/json/items/ammo.json
 msgid ""
 "A hand built rocket, consisting of a container of flammable gel attached "
-"onto a pipe, filled with improvised rocket fuel.  Short-range incendiary - "
-"handle with care!"
+"onto a pipe, filled with improvised rocket fuel.  Short-range incendiary "
+"with no minimum arming distance - handle with care!"
 msgstr ""
 
 #: data/json/items/ammo.json
@@ -66234,7 +66235,7 @@ msgstr[1] ""
 msgid ""
 "A high velocity 40x46mm HEDP grenade, loaded with a homemade explosive "
 "round.  Packs quite a punch, though less effective against armor than proper"
-" HEDP."
+" HEDP, and lacks a minimum arming distance."
 msgstr ""
 
 #: data/json/items/ammo/40x53mm.json
@@ -66295,7 +66296,7 @@ msgstr[1] ""
 msgid ""
 "A high velocity 40x53mm HEDP grenade, loaded with a homemade explosive "
 "round.  Packs quite a punch, though less effective against armor than proper"
-" HEDP."
+" HEDP, and lacks a minimum arming distance."
 msgstr ""
 
 #: data/json/items/ammo/410shot.json
@@ -66589,13 +66590,12 @@ msgstr[1] ""
 #. ~ Description for {'str': '.50 BMG Raufoss Mk 211'}
 #: data/json/items/ammo/50.json
 msgid ""
-"This variant of the .50 BMG round makes the most of the caliber's potential "
-"payload delivery: the tip is loaded with an incendiary mix, which ignites on"
-" impact, detonating the RDX or PETN charge.  This also ignites a secondary "
-"zirconium powder incendiary charge that surrounds a tungsten carbide "
-"penetrator, both encased by a mild steel cup.  Fragments from the cup and "
-"burning metallic powder follow the penetrator through armored targets, "
-"increasing lethality."
+"This variant of the .50 BMG round is loaded with an incendiary mix which "
+"ignites on impact, detonating a charge of RDX or PETN along with a secondary"
+" zirconium powder incendiary charge that surrounds a tungsten carbide "
+"penetrator.  Fragments and burning metallic powder follow the penetrator "
+"through armored targets, increasing lethality but also making it dangerous "
+"to use up close."
 msgstr ""
 
 #: data/json/items/ammo/50.json
@@ -66660,7 +66660,7 @@ msgstr[1] ""
 msgid ""
 "66mm incendiary rockets used in the M202 FLASH rocket launcher.  Their "
 "warheads are filled with a thickened pyrophoric agent, which burns at 2200 "
-"degrees Fahrenheit."
+"degrees Fahrenheit.  Dangerous to use at close range."
 msgstr ""
 
 #: data/json/items/ammo/66mm.json
@@ -67023,7 +67023,8 @@ msgstr[1] ""
 msgid ""
 "A bundle of wadding, black gunpowder, and a tightly-packed explosive shell "
 "with a percussion fuse.  A Civil War era \"common shell\" for cannons of "
-"3-inch bore, whatever it hits probably won't live to regret it."
+"3-inch bore, whatever it hits probably won't live to regret it.  Nor will "
+"you, if you're too close to the target."
 msgstr ""
 
 #: data/json/items/ammo/cannon.json
@@ -67389,7 +67390,7 @@ msgstr[1] ""
 #: data/json/items/ammo/shot.json
 msgid ""
 "A shotgun shell shooting a small explosive.  Damaging, but rather inaccurate"
-" and short ranged.  Banned in several states."
+" and dangerous to use at close range.  Banned in several states."
 msgstr ""
 
 #: data/json/items/ammo/shot.json
@@ -67643,7 +67644,7 @@ msgstr[1] ""
 msgid ""
 "A 25x137mm autocannon round with its primer replaced, loaded with a homemade"
 " explosive round.  Useful against lightly armored targets, though not as "
-"effective as the real thing."
+"effective as the real thing and lacks a minimum arming distance."
 msgstr ""
 
 #: data/json/items/ammo/tankammo.json
@@ -67710,7 +67711,8 @@ msgstr[1] ""
 #: data/json/items/ammo/tankammo.json
 msgid ""
 "A 105mm shell with a new electric primer installed, loaded with a homemade "
-"explosive round.  Obsolete or not, it packs quite a punch."
+"explosive round.  Obsolete or not it packs quite a punch, though it lacks a "
+"minimum arming distance"
 msgstr ""
 
 #: data/json/items/ammo/tankammo.json
@@ -67796,7 +67798,7 @@ msgstr[1] ""
 msgid ""
 "A makeshift, rebuilt 120mm shell with a new electric primer installed, "
 "loaded with a homemade explosive round.  Packs an explosive punch that could"
-" ruin anyone's whole day."
+" ruin anyone's whole day, though it lacks a minimum arming distance."
 msgstr ""
 
 #: data/json/items/ammo/tankammo.json
@@ -67888,7 +67890,8 @@ msgstr[1] ""
 msgid ""
 "A makeshift separate-loading HE round for 155mm.  Consists of a homemade "
 "explosive shell with fuze installed, a bag of propellant, and a replacement "
-"primer.  Using it for direct-fire isn't ideal, but it should be more than "
+"primer.  Using it for direct-fire isn't ideal, and it lacks any sort of "
+"safeguard against detonating at close range, but it should be more than "
 "enough to ruin anyone's day."
 msgstr ""
 
@@ -292788,6 +292791,10 @@ msgid "The %1$s embeds in %2$s!"
 msgstr ""
 
 #: src/ballistics.cpp
+msgid "The projectile was too close to detonate!"
+msgstr ""
+
+#: src/ballistics.cpp
 #, c-format
 msgid "The attack bounced to %s!"
 msgstr ""
@@ -312022,6 +312029,10 @@ msgid "Range: "
 msgstr ""
 
 #: src/item.cpp
+msgid "Minimum Arming Distance: "
+msgstr ""
+
+#: src/item.cpp
 msgid "Dispersion: "
 msgstr ""
 
@@ -330584,6 +330595,17 @@ msgid ""
 msgstr ""
 
 #: src/options.cpp
+msgid "Minimum arming distance"
+msgstr ""
+
+#: src/options.cpp
+msgid ""
+"If true, explosive ammunition with \"arming_distance\" defined will not "
+"explode on impacting targets within that distance.  Note that explosive ammo"
+" with no arming distance set will still be dangerous to use up close."
+msgstr ""
+
+#: src/options.cpp
 msgid "Use legacy pathfinding"
 msgstr ""
 
@@ -337221,14 +337243,18 @@ msgstr ""
 
 #: src/vehicle/veh_interact.cpp
 #, c-format
-msgid "Could not find base part in requirements for %s."
+msgid ""
+"Press space, choose a facing direction for the new %s and confirm with "
+"enter. Press esc or Space to cancel."
+msgstr ""
+
+#: src/vehicle/veh_interact.cpp
+msgid "Installation cancelled."
 msgstr ""
 
 #: src/vehicle/veh_interact.cpp
 #, c-format
-msgid ""
-"Press space, choose a facing direction for the new %s and confirm with "
-"enter."
+msgid "Could not find base part in requirements for %s."
 msgstr ""
 
 #: src/vehicle/veh_interact.cpp
