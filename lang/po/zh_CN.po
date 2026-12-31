@@ -17,7 +17,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-29 01:01+0000\n"
+"POT-Creation-Date: 2026-12-31 00:14+0000\n"
 "Last-Translator: Jeremy Wu <jeremy7986111@yahoo.com.tw>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/bn-team/teams/113585/zh_CN/)\n"
 "MIME-Version: 1.0\n"
@@ -243252,10 +243252,12 @@ msgstr "外挂式 C.R.I.T. 飞艇气囊"
 #. ~ Description for {'str': 'C.R.I.T. airship balloon'}
 #: data/mods/CRT_EXPANSION/vehicles/flying_parts.json
 msgid ""
-"A big plastic airbag lined with solar panels and filled with hydrogen gas.  "
-"Provides lift if installed on a vehicle, but you'll need a propeller to do "
-"anything more than float up and down."
-msgstr "一个巨大的塑料气囊，内衬太阳能电池板并充满氢气。安装在载具上可提供升力，但如果你想做除了上下漂浮以外的动作，还需要一个螺旋桨。"
+"A big plastic airbag lined with solar panels and filled with hydrogen gas, "
+"ready to be attached to a vehicle with a length of rope.  Provides lift if "
+"installed on a vehicle, but you'll need a propeller to do anything more than"
+" float up and down."
+msgstr ""
+"一个衬有太阳能板并充满氢气的巨大塑料气囊，随时可用一段绳子系在载具上。安装在载具上可提供升力，但如果你想做除了上下漂浮以外的动作，还需要一个螺旋桨。"
 
 #: data/mods/CheesyInnaWoodsFixes/modinfo.json
 msgid "CheesyInnaWoodFixes"
@@ -300065,6 +300067,16 @@ msgid "The %s on your wrists spark briefly, then release your hands!"
 msgstr "你手腕上的%s冒出轻微的火花，随后松开了你的双手！"
 
 #: src/faction.cpp
+#, c-format
+msgid "%1$s (%2$d%%)"
+msgstr "%1$s（%2$d%%）"
+
+#: src/faction.cpp src/iuse_actor.cpp src/npctalk.cpp
+#, c-format
+msgid "%1$s %2$s"
+msgstr "[神器]%1$s%2$s"
+
+#: src/faction.cpp
 msgid "Archenemy"
 msgstr "不共戴天"
 
@@ -300369,6 +300381,10 @@ msgstr "巡逻"
 #: src/faction.cpp
 msgid "Guarding"
 msgstr "警戒"
+
+#: src/faction.cpp
+msgid "Idle"
+msgstr "空闲"
 
 #: src/faction.cpp
 msgid "Condition: "
@@ -314692,11 +314708,6 @@ msgid "%s produces an annoying sound"
 msgstr "%s弹出了刺耳的噪音。"
 
 #: src/iuse_actor.cpp
-#, c-format
-msgid "%1$s %2$s"
-msgstr "[神器]%1$s%2$s"
-
-#: src/iuse_actor.cpp
 msgid "You can't do that while mounted."
 msgstr "不能在骑乘时这样做。"
 
@@ -321839,7 +321850,7 @@ msgstr "卸载武器（%s；已空）"
 msgid "%1$s (%2$d/%3$d)"
 msgstr "%1$s (%2$d/%3$d)"
 
-#: src/monexamine.cpp
+#: src/monexamine.cpp src/player_activity.cpp
 #, c-format
 msgid "%1$s (%2$d)"
 msgstr "%1$s（%2$d）"

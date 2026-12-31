@@ -10,7 +10,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-28 17:23+0000\n"
+"POT-Creation-Date: 2026-12-31 00:09+0000\n"
 "Last-Translator: Neko Sippo, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/bn-team/teams/113585/ja/)\n"
 "MIME-Version: 1.0\n"
@@ -244377,11 +244377,11 @@ msgstr "C.R.I.T. 外部飛行船用バルーン"
 #. ~ Description for {'str': 'C.R.I.T. airship balloon'}
 #: data/mods/CRT_EXPANSION/vehicles/flying_parts.json
 msgid ""
-"A big plastic airbag lined with solar panels and filled with hydrogen gas.  "
-"Provides lift if installed on a vehicle, but you'll need a propeller to do "
-"anything more than float up and down."
+"A big plastic airbag lined with solar panels and filled with hydrogen gas, "
+"ready to be attached to a vehicle with a length of rope.  Provides lift if "
+"installed on a vehicle, but you'll need a propeller to do anything more than"
+" float up and down."
 msgstr ""
-"ソーラーパネルが敷き詰められ、水素ガスが充填された巨大なプラスチック製エアバッグ。車両に設置すれば揚力を提供するが、プロペラがなければ上下に浮遊することしかできないだろう。"
 
 #: data/mods/CheesyInnaWoodsFixes/modinfo.json
 msgid "CheesyInnaWoodFixes"
@@ -301451,6 +301451,16 @@ msgid "The %s on your wrists spark briefly, then release your hands!"
 msgstr "%sが手首に巻き付いて火花を散らし、離れていった！"
 
 #: src/faction.cpp
+#, c-format
+msgid "%1$s (%2$d%%)"
+msgstr ""
+
+#: src/faction.cpp src/iuse_actor.cpp src/npctalk.cpp
+#, c-format
+msgid "%1$s %2$s"
+msgstr "%1$s%2$s"
+
+#: src/faction.cpp
 msgid "Archenemy"
 msgstr "大敵"
 
@@ -301755,6 +301765,10 @@ msgstr "巡回"
 #: src/faction.cpp
 msgid "Guarding"
 msgstr "見張り中"
+
+#: src/faction.cpp
+msgid "Idle"
+msgstr ""
 
 #: src/faction.cpp
 msgid "Condition: "
@@ -316097,11 +316111,6 @@ msgid "%s produces an annoying sound"
 msgstr "%sは耳障りな酷い音を奏でている"
 
 #: src/iuse_actor.cpp
-#, c-format
-msgid "%1$s %2$s"
-msgstr "%1$s%2$s"
-
-#: src/iuse_actor.cpp
 msgid "You can't do that while mounted."
 msgstr "騎乗中にその行動は出来ない。"
 
@@ -323240,7 +323249,7 @@ msgstr "武器から弾薬を抜く (%s；既に空)"
 msgid "%1$s (%2$d/%3$d)"
 msgstr "%1$s (%2$d/%3$d)"
 
-#: src/monexamine.cpp
+#: src/monexamine.cpp src/player_activity.cpp
 #, c-format
 msgid "%1$s (%2$d)"
 msgstr "%1$s(%2$d)"

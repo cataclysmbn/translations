@@ -33,7 +33,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-29 01:01+0000\n"
+"POT-Creation-Date: 2026-12-31 00:09+0000\n"
 "Last-Translator: midgardormr, 2026\n"
 "Language-Team: Russian (Russia) (https://app.transifex.com/bn-team/teams/113585/ru_RU/)\n"
 "MIME-Version: 1.0\n"
@@ -301526,14 +301526,11 @@ msgstr "внешний воздушный шар дирижабля К.Р.И.Т.
 #. ~ Description for {'str': 'C.R.I.T. airship balloon'}
 #: data/mods/CRT_EXPANSION/vehicles/flying_parts.json
 msgid ""
-"A big plastic airbag lined with solar panels and filled with hydrogen gas.  "
-"Provides lift if installed on a vehicle, but you'll need a propeller to do "
-"anything more than float up and down."
+"A big plastic airbag lined with solar panels and filled with hydrogen gas, "
+"ready to be attached to a vehicle with a length of rope.  Provides lift if "
+"installed on a vehicle, but you'll need a propeller to do anything more than"
+" float up and down."
 msgstr ""
-"Большая оболочка из полимерного материала со встроенными солнечными "
-"панелями, наполненная водородом. При установке на транспортное средство "
-"создаёт подъёмную силу, однако для горизонтального перемещения потребуется "
-"пропеллер."
 
 #: data/mods/CheesyInnaWoodsFixes/modinfo.json
 msgid "CheesyInnaWoodFixes"
@@ -368429,6 +368426,16 @@ msgstr ""
 "%s на ваших запястьях на миг заискрились, а затем освободили ваши руки!"
 
 #: src/faction.cpp
+#, c-format
+msgid "%1$s (%2$d%%)"
+msgstr ""
+
+#: src/faction.cpp src/iuse_actor.cpp src/npctalk.cpp
+#, c-format
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: src/faction.cpp
 msgid "Archenemy"
 msgstr "Заклятый враг"
 
@@ -368733,6 +368740,10 @@ msgstr "Патрулирование"
 #: src/faction.cpp
 msgid "Guarding"
 msgstr "На страже"
+
+#: src/faction.cpp
+msgid "Idle"
+msgstr ""
 
 #: src/faction.cpp
 msgid "Condition: "
@@ -383675,11 +383686,6 @@ msgid "%s produces an annoying sound"
 msgstr "%s производит раздражающий звук."
 
 #: src/iuse_actor.cpp
-#, c-format
-msgid "%1$s %2$s"
-msgstr "%1$s %2$s"
-
-#: src/iuse_actor.cpp
 msgid "You can't do that while mounted."
 msgstr "Нельзя делать это во время езды верхом."
 
@@ -391072,7 +391078,7 @@ msgstr "Разрядить оружие (%s; уже разряжено)"
 msgid "%1$s (%2$d/%3$d)"
 msgstr "%1$s (%2$d/%3$d)"
 
-#: src/monexamine.cpp
+#: src/monexamine.cpp src/player_activity.cpp
 #, c-format
 msgid "%1$s (%2$d)"
 msgstr "%1$s (%2$d)"
