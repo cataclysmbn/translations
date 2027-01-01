@@ -26,15 +26,15 @@
 # LunaeLum, 2026
 # toy goy “phil1999ru” loc, 2026
 # Vorpal Void <vorpal.void@gmail.com>, 2026
-# Coolthulhu <Coolthulhu@gmail.com>, 2026
 # Vadim, 2026
 # midgardormr, 2026
+# Coolthulhu <Coolthulhu@gmail.com>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-31 00:09+0000\n"
-"Last-Translator: midgardormr, 2026\n"
+"POT-Creation-Date: 2027-01-01 01:08+0000\n"
+"Last-Translator: Coolthulhu <Coolthulhu@gmail.com>, 2026\n"
 "Language-Team: Russian (Russia) (https://app.transifex.com/bn-team/teams/113585/ru_RU/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -41180,6 +41180,11 @@ msgstr "снаряжения патронов"
 msgctxt "tool quality name"
 msgid "sleep aid"
 msgstr "улучшения сна"
+
+#: data/json/tool_qualities.json
+msgctxt "tool quality name"
+msgid "hacking"
+msgstr "взлом"
 
 #: data/json/traps.json data/json/items/generic.json src/advanced_inv.cpp
 #: src/magic/magic.cpp src/mapgen/map_extras.cpp src/recipe.cpp
@@ -153122,13 +153127,9 @@ msgstr[3] "электронные отмычки"
 msgid ""
 "This device has many ports attached, allowing it to connect to almost any "
 "control panel or other electronic machine (but not computers).  With a "
-"little skill, it can be used to crack passwords and more.  It requires 25 "
-"charges of battery power per use."
+"little skill, it can be used to crack passwords and more.  It requires "
+"battery power per use."
 msgstr ""
-"Устройство оснащено множеством портов, позволяющих подключить его "
-"практически к любой консоли или другому электронному устройству (но не к "
-"компьютеру). При наличии нужных навыков с его помощью можно взламывать "
-"пароли и не только. Каждое использование расходует 25 зарядов батареи."
 
 #: data/json/items/tool/electronics.json
 msgid "Geiger counter (off)"
@@ -185491,12 +185492,8 @@ msgstr "Охотник"
 msgid ""
 "Your brain has a lot more in common with a predatory animal than a human, "
 "making it easier to control misplaced reactions to the death of your prey.  "
-"Additionally, combat skills, which you use to hunt, are easier to learn and "
-"maintain."
+"Additionally, combat skills, which you use to hunt, are easier to learn."
 msgstr ""
-"Ваш мозг теперь больше похож на мозг хищного зверя, чем человека. Вам легче "
-"подавлять неуместную реакцию на смерть добычи. Боевые навыки, которыми вы "
-"пользуетесь на охоте, легче осваивать и поддерживать."
 
 #: data/json/mutations/mutations.json
 msgid "Predator"
@@ -185506,12 +185503,9 @@ msgstr "Хищник"
 #: data/json/mutations/mutations.json
 msgid ""
 "You consider yourself something other than human and no longer empathize "
-"with them.  Combat skills are easy to learn and maintain, but your critical "
-"thinking, so characteristic to these creatures, suffers."
+"with them.  Combat skills are easy to learn, but your critical thinking, so "
+"characteristic to these creatures, suffers."
 msgstr ""
-"Вы больше не относите себя к людям и не испытываете к ним сочувствия. Боевые"
-" навыки легко осваивать и поддерживать, зато критическое мышление — столь "
-"свойственное этим существам — страдает."
 
 #: data/json/mutations/mutations.json
 msgid "Apex Predator"
@@ -185521,12 +185515,9 @@ msgstr "Высший хищник"
 #: data/json/mutations/mutations.json
 msgid ""
 "Your mind and brain have adapted to your new place in the world: as one on "
-"top of the food chain.  You can effortlessly master and maintain combat "
-"skills, but your critical thinking has atrophied further."
+"top of the food chain.  You can effortlessly master combat skills, but your "
+"critical thinking has atrophied further."
 msgstr ""
-"Ваш мозг и разум адаптировались к новому месту в мире: на вершине пищевой "
-"цепочки. Вы без проблем тренируете и поддерживаете боевые навыки, но ваше "
-"критическое мышление атрофировалось ещё больше."
 
 #: data/json/mutations/mutations.json
 msgid "Sapiovore"
@@ -352957,12 +352948,17 @@ msgid "You cause a short circuit!"
 msgstr "Вы вызываете короткое замыкание!"
 
 #: src/activity_actor.cpp
-msgid "Your electrohack is ruined!"
-msgstr "Ваш электрохак сломан!"
-
-#: src/activity_actor.cpp
 msgid "Your power is drained!"
 msgstr "Ваша энергия истощена!"
+
+#: src/activity_actor.cpp
+#, c-format
+msgid "Your %s is ruined!"
+msgstr ""
+
+#: src/activity_actor.cpp
+msgid "Your electrohack is ruined!"
+msgstr "Ваш электрохак сломан!"
 
 #: src/activity_actor.cpp
 msgid "You cannot hack this."
@@ -357269,7 +357265,7 @@ msgstr "Вы бросаете пустой контейнер: %s."
 msgid "You can't effectively throw while you're in your shell."
 msgstr "Вы не можете эффективно совершать броски, находясь в своей раковине."
 
-#: src/avatar_action.cpp src/game.cpp src/handle_action.cpp
+#: src/avatar_action.cpp src/game.cpp src/smash/smash.cpp
 #, c-format
 msgid "Your %s refuses to move as its batteries have been drained."
 msgstr "Ваш МЭК (%s) не двигается, так как у него сели батареи."
@@ -373038,7 +373034,7 @@ msgstr ""
 msgid "Smash where?"
 msgstr "Что разбить?"
 
-#: src/handle_action.cpp
+#: src/handle_action.cpp src/smash/smash.cpp
 #, c-format
 msgid "You don't seem to be damaging the %s."
 msgstr "Похоже, вы не наносите цели (%s) никакого урона."
@@ -373047,26 +373043,10 @@ msgstr "Похоже, вы не наносите цели (%s) никакого 
 msgid "Are you sure you want to pulp an acid filled corpse?"
 msgstr "Вы уверены, что хотите разбить кислотный труп?"
 
-#: src/handle_action.cpp src/melee.cpp
+#: src/handle_action.cpp
 #, c-format
-msgid "Your %s shatters!"
-msgstr "%s разбивается!"
-
-#: src/handle_action.cpp
-msgid "CRACK!"
-msgstr "ТРЕСК!"
-
-#: src/handle_action.cpp
-msgid "Floor below destroyed!  Move where?"
-msgstr "Пол под вами разрушен! Куда переместиться?"
-
-#: src/handle_action.cpp
-msgid "Fall down?"
-msgstr "Упасть вниз?"
-
-#: src/handle_action.cpp
-msgid "There's nothing there to smash!"
-msgstr "Здесь нечего разбивать!"
+msgid "Keep smashing the %s until it is destroyed?"
+msgstr ""
 
 #: src/handle_action.cpp
 msgid "You already have an alarm set.  What do you want to do?"
@@ -377719,6 +377699,10 @@ msgid "Portions: "
 msgstr "Порций: "
 
 #: src/item.cpp
+msgid "Healthy: "
+msgstr "Влияние на здоровье: "
+
+#: src/item.cpp
 msgid "* Consuming this item is <bad>addicting</bad>."
 msgstr "* Употребление этого предмета вызывает <bad>привыкание</bad>."
 
@@ -377737,10 +377721,6 @@ msgstr ""
 #: src/item.cpp
 msgid "<bold>Calories (kcal)</bold>: "
 msgstr "<bold>Калории (ккал)</bold>: "
-
-#: src/item.cpp
-msgid "Healthy: "
-msgstr "Влияние на здоровье: "
 
 #: src/item.cpp
 msgid "Smells like: "
@@ -388584,6 +388564,11 @@ msgstr "<npcname> наносит цели (%s) химический ожог."
 msgid "The %s cuts your hand!"
 msgstr "Оружие (%s) режет вам руку!"
 
+#: src/melee.cpp src/smash/smash.cpp
+#, c-format
+msgid "Your %s shatters!"
+msgstr "%s разбивается!"
+
 #: src/melee.cpp
 #, c-format
 msgid "<npcname>'s %s shatters!"
@@ -395857,6 +395842,17 @@ msgstr ""
 "запрашиваться подтверждение."
 
 #: src/options.cpp
+msgid "Offer to smash until destroyed"
+msgstr ""
+
+#: src/options.cpp
+msgid ""
+"If true, when a smash damages furniture or terrain but does not destroy it, "
+"ask whether to keep smashing until it is destroyed.  If false, each smash "
+"command hits once."
+msgstr ""
+
+#: src/options.cpp
 msgid "Query on keybinding removal"
 msgstr "Подтверждать удаление назначений клавиш"
 
@@ -402127,6 +402123,51 @@ msgstr "Длина конуса: <info>%d</info>, угол при вершине
 #: src/skill.cpp
 msgid "The zen-most skill there is."
 msgstr "Самый просветлённый навык."
+
+#: src/smash/smash.cpp
+msgid "CRACK!"
+msgstr "ТРЕСК!"
+
+#: src/smash/smash.cpp
+msgid "Floor below destroyed!  Move where?"
+msgstr "Пол под вами разрушен! Куда переместиться?"
+
+#: src/smash/smash.cpp
+msgid "Fall down?"
+msgstr "Упасть вниз?"
+
+#: src/smash/smash.cpp
+msgid "There's nothing there to smash!"
+msgstr "Здесь нечего разбивать!"
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You are getting tired.  What do you want to do?"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Rest when tired, then keep smashing"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Keep smashing without rest"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Stop smashing"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+#, c-format
+msgid "You can't damage the %s any further."
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You can't catch your breath, so you stop smashing."
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You stop smashing."
+msgstr ""
 
 #: src/sounds.cpp
 msgid "Your eardrums suddenly ache!"

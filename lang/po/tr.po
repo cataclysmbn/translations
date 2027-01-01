@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-31 00:09+0000\n"
+"POT-Creation-Date: 2027-01-01 01:08+0000\n"
 "Last-Translator: Arif Öcal, 2026\n"
 "Language-Team: Turkish (https://app.transifex.com/bn-team/teams/113585/tr/)\n"
 "MIME-Version: 1.0\n"
@@ -39963,6 +39963,11 @@ msgstr "mermi yeniden doldurma"
 msgctxt "tool quality name"
 msgid "sleep aid"
 msgstr "uyku yardımı"
+
+#: data/json/tool_qualities.json
+msgctxt "tool quality name"
+msgid "hacking"
+msgstr "hacklemek"
 
 #: data/json/traps.json data/json/items/generic.json src/advanced_inv.cpp
 #: src/magic/magic.cpp src/mapgen/map_extras.cpp src/recipe.cpp
@@ -139900,13 +139905,9 @@ msgstr[1] "elektrohacks"
 msgid ""
 "This device has many ports attached, allowing it to connect to almost any "
 "control panel or other electronic machine (but not computers).  With a "
-"little skill, it can be used to crack passwords and more.  It requires 25 "
-"charges of battery power per use."
+"little skill, it can be used to crack passwords and more.  It requires "
+"battery power per use."
 msgstr ""
-"Bu cihaz, neredeyse her kontrol paneline veya diğer elektronik makinelere "
-"(bilgisayarlar hariç) bağlanmasına olanak tanıyan birçok porta sahiptir. "
-"Biraz beceri ile şifreleri kırmak ve daha fazlası için kullanılabilir. Her "
-"kullanımda 25 şarjlık pil gücü gerektirir."
 
 #: data/json/items/tool/electronics.json
 msgid "Geiger counter (off)"
@@ -168984,13 +168985,8 @@ msgstr "Avcı"
 msgid ""
 "Your brain has a lot more in common with a predatory animal than a human, "
 "making it easier to control misplaced reactions to the death of your prey.  "
-"Additionally, combat skills, which you use to hunt, are easier to learn and "
-"maintain."
+"Additionally, combat skills, which you use to hunt, are easier to learn."
 msgstr ""
-"Beyniniz, bir insan yerine yırtıcı bir hayvanla daha çok ortak noktaya "
-"sahip, bu da avınızın ölümüne yanlış tepkileri kontrol etmeyi "
-"kolaylaştırıyor. Ayrıca, avlanmak için kullandığınız savaş becerilerini "
-"öğrenmek ve sürdürmek daha kolay."
 
 #: data/json/mutations/mutations.json
 msgid "Predator"
@@ -169000,12 +168996,9 @@ msgstr "Yırtıcı"
 #: data/json/mutations/mutations.json
 msgid ""
 "You consider yourself something other than human and no longer empathize "
-"with them.  Combat skills are easy to learn and maintain, but your critical "
-"thinking, so characteristic to these creatures, suffers."
+"with them.  Combat skills are easy to learn, but your critical thinking, so "
+"characteristic to these creatures, suffers."
 msgstr ""
-"Kendinizi insan dışı bir varlık olarak görüyorsunuz ve onlarla empati "
-"kurmuyorsunuz. Savaş becerilerini öğrenmek ve sürdürmek kolay, ancak bu "
-"yaratıklara özgü eleştirel düşünme yeteneğiniz zarar görüyor."
 
 #: data/json/mutations/mutations.json
 msgid "Apex Predator"
@@ -169015,12 +169008,9 @@ msgstr "Zirve Yırtıcı"
 #: data/json/mutations/mutations.json
 msgid ""
 "Your mind and brain have adapted to your new place in the world: as one on "
-"top of the food chain.  You can effortlessly master and maintain combat "
-"skills, but your critical thinking has atrophied further."
+"top of the food chain.  You can effortlessly master combat skills, but your "
+"critical thinking has atrophied further."
 msgstr ""
-"Zihniniz ve beyniniz, dünyadaki yeni yerinize uyum sağladı: besin zincirinin"
-" en üstünde biri olarak. Savaş becerilerini zahmetsizce ustalaşıp "
-"sürdürebilirsiniz, ancak eleştirel düşünme yeteneğiniz daha da köreldi."
 
 #: data/json/mutations/mutations.json
 msgid "Sapiovore"
@@ -322404,12 +322394,17 @@ msgid "You cause a short circuit!"
 msgstr "Kısa devreye neden oldunuz!"
 
 #: src/activity_actor.cpp
-msgid "Your electrohack is ruined!"
-msgstr "Elektrohack'iniz bozuldu!"
-
-#: src/activity_actor.cpp
 msgid "Your power is drained!"
 msgstr "Gücünüz tükendi!"
+
+#: src/activity_actor.cpp
+#, c-format
+msgid "Your %s is ruined!"
+msgstr ""
+
+#: src/activity_actor.cpp
+msgid "Your electrohack is ruined!"
+msgstr "Elektrohack'iniz bozuldu!"
 
 #: src/activity_actor.cpp
 msgid "You cannot hack this."
@@ -326553,7 +326548,7 @@ msgstr ""
 msgid "You can't effectively throw while you're in your shell."
 msgstr "Kabukta olduğunuzda etkili bir şekilde atış yapamazsınız."
 
-#: src/avatar_action.cpp src/game.cpp src/handle_action.cpp
+#: src/avatar_action.cpp src/game.cpp src/smash/smash.cpp
 #, c-format
 msgid "Your %s refuses to move as its batteries have been drained."
 msgstr "%s hareket etmeyi reddediyor çünkü pilleri bitmiş."
@@ -342023,7 +342018,7 @@ msgstr "Kırılabilecek bir eşya ile vurmak istediğine emin misin?"
 msgid "Smash where?"
 msgstr "Nereye vuracaksın?"
 
-#: src/handle_action.cpp
+#: src/handle_action.cpp src/smash/smash.cpp
 #, c-format
 msgid "You don't seem to be damaging the %s."
 msgstr "%s'a zarar veriyor gibi görünmüyorsun."
@@ -342032,26 +342027,10 @@ msgstr "%s'a zarar veriyor gibi görünmüyorsun."
 msgid "Are you sure you want to pulp an acid filled corpse?"
 msgstr "Asitle dolu bir cesedi ezmek istediğinden emin misin?"
 
-#: src/handle_action.cpp src/melee.cpp
+#: src/handle_action.cpp
 #, c-format
-msgid "Your %s shatters!"
-msgstr "%s parçalandı!"
-
-#: src/handle_action.cpp
-msgid "CRACK!"
+msgid "Keep smashing the %s until it is destroyed?"
 msgstr ""
-
-#: src/handle_action.cpp
-msgid "Floor below destroyed!  Move where?"
-msgstr "Alt kattaki zemin yok oldu! Nereye hareket edeceksin?"
-
-#: src/handle_action.cpp
-msgid "Fall down?"
-msgstr "Aşağı düşmek mi?"
-
-#: src/handle_action.cpp
-msgid "There's nothing there to smash!"
-msgstr "Orada vurulacak bir şey yok!"
 
 #: src/handle_action.cpp
 msgid "You already have an alarm set.  What do you want to do?"
@@ -346621,6 +346600,10 @@ msgid "Portions: "
 msgstr "Porsiyonlar:"
 
 #: src/item.cpp
+msgid "Healthy: "
+msgstr ""
+
+#: src/item.cpp
 msgid "* Consuming this item is <bad>addicting</bad>."
 msgstr "* Bu ürünü tüketmek <bad>bağımlılık yapıcıdır</bad>."
 
@@ -346641,10 +346624,6 @@ msgstr ""
 #: src/item.cpp
 msgid "<bold>Calories (kcal)</bold>: "
 msgstr "<bold>Kaloriler (kcal)</bold>:"
-
-#: src/item.cpp
-msgid "Healthy: "
-msgstr ""
 
 #: src/item.cpp
 msgid "Smells like: "
@@ -357316,6 +357295,11 @@ msgstr "<npcname>, %s'ı kimyasal olarak yakıyor."
 msgid "The %s cuts your hand!"
 msgstr "%s elinizi kesiyor!"
 
+#: src/melee.cpp src/smash/smash.cpp
+#, c-format
+msgid "Your %s shatters!"
+msgstr "%s parçalandı!"
+
 #: src/melee.cpp
 #, c-format
 msgid "<npcname>'s %s shatters!"
@@ -364503,6 +364487,17 @@ msgstr ""
 "Eğer doğruysa, parçalama sırasında eşyaları parçalamadan önce sorgulayacak."
 
 #: src/options.cpp
+msgid "Offer to smash until destroyed"
+msgstr ""
+
+#: src/options.cpp
+msgid ""
+"If true, when a smash damages furniture or terrain but does not destroy it, "
+"ask whether to keep smashing until it is destroyed.  If false, each smash "
+"command hits once."
+msgstr ""
+
+#: src/options.cpp
 msgid "Query on keybinding removal"
 msgstr "Tuş ataması kaldırma sorgusu"
 
@@ -370572,6 +370567,51 @@ msgstr "Uzunluğu <info>%d</info> olan koni, tepe açısı <info>%d</info>"
 #: src/skill.cpp
 msgid "The zen-most skill there is."
 msgstr "En zen beceri budur."
+
+#: src/smash/smash.cpp
+msgid "CRACK!"
+msgstr ""
+
+#: src/smash/smash.cpp
+msgid "Floor below destroyed!  Move where?"
+msgstr "Alt kattaki zemin yok oldu! Nereye hareket edeceksin?"
+
+#: src/smash/smash.cpp
+msgid "Fall down?"
+msgstr "Aşağı düşmek mi?"
+
+#: src/smash/smash.cpp
+msgid "There's nothing there to smash!"
+msgstr "Orada vurulacak bir şey yok!"
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You are getting tired.  What do you want to do?"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Rest when tired, then keep smashing"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Keep smashing without rest"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Stop smashing"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+#, c-format
+msgid "You can't damage the %s any further."
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You can't catch your breath, so you stop smashing."
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You stop smashing."
+msgstr ""
 
 #: src/sounds.cpp
 msgid "Your eardrums suddenly ache!"

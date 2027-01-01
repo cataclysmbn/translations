@@ -10,15 +10,15 @@
 # LuXts, 2026
 # Zarathustra, 2026
 # GeekDuanLian <dl@pbstu.com>, 2026
-# Coolthulhu <Coolthulhu@gmail.com>, 2026
 # hiro9888 <hiro9888@gmail.com>, 2026
 # Jeremy Wu <jeremy7986111@yahoo.com.tw>, 2026
+# Coolthulhu <Coolthulhu@gmail.com>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-31 00:14+0000\n"
-"Last-Translator: Jeremy Wu <jeremy7986111@yahoo.com.tw>, 2026\n"
+"POT-Creation-Date: 2027-01-01 01:08+0000\n"
+"Last-Translator: Coolthulhu <Coolthulhu@gmail.com>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/bn-team/teams/113585/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -37073,6 +37073,11 @@ msgstr "弹药复装"
 msgctxt "tool quality name"
 msgid "sleep aid"
 msgstr "助眠"
+
+#: data/json/tool_qualities.json
+msgctxt "tool quality name"
+msgid "hacking"
+msgstr "入侵"
 
 #: data/json/traps.json data/json/items/generic.json src/advanced_inv.cpp
 #: src/magic/magic.cpp src/mapgen/map_extras.cpp src/recipe.cpp
@@ -121379,10 +121384,9 @@ msgstr[0] "电子黑客仪"
 msgid ""
 "This device has many ports attached, allowing it to connect to almost any "
 "control panel or other electronic machine (but not computers).  With a "
-"little skill, it can be used to crack passwords and more.  It requires 25 "
-"charges of battery power per use."
+"little skill, it can be used to crack passwords and more.  It requires "
+"battery power per use."
 msgstr ""
-"这套仪器由好几个部分构成，当它们连接在一起之后，就可以用来侵入掉绝大多数的电子设备，如果你的技术再高一点的话，甚至可以通过需要身份ID卡的关卡。每次使用需要消耗25点电池。"
 
 #: data/json/items/tool/electronics.json
 msgid "Geiger counter (off)"
@@ -146379,10 +146383,8 @@ msgstr "狩猎者"
 msgid ""
 "Your brain has a lot more in common with a predatory animal than a human, "
 "making it easier to control misplaced reactions to the death of your prey.  "
-"Additionally, combat skills, which you use to hunt, are easier to learn and "
-"maintain."
+"Additionally, combat skills, which you use to hunt, are easier to learn."
 msgstr ""
-"你的大脑较人类而言更像是只猛兽，让你更容易控制自己在面对猎物死亡时所造成的负面情绪。此外，你能够更容易提升及保持你所用来进行狩猎的战斗技能。"
 
 #: data/json/mutations/mutations.json
 msgid "Predator"
@@ -146392,9 +146394,9 @@ msgstr "捕食者"
 #: data/json/mutations/mutations.json
 msgid ""
 "You consider yourself something other than human and no longer empathize "
-"with them.  Combat skills are easy to learn and maintain, but your critical "
-"thinking, so characteristic to these creatures, suffers."
-msgstr "你认为自己不再归属于人类，也不再同情他们。战斗技能很容易提升及保持，但你的批判性思维能力，那类生物的突出特点，变差了。"
+"with them.  Combat skills are easy to learn, but your critical thinking, so "
+"characteristic to these creatures, suffers."
+msgstr ""
 
 #: data/json/mutations/mutations.json
 msgid "Apex Predator"
@@ -146404,10 +146406,9 @@ msgstr "生杀予夺"
 #: data/json/mutations/mutations.json
 msgid ""
 "Your mind and brain have adapted to your new place in the world: as one on "
-"top of the food chain.  You can effortlessly master and maintain combat "
-"skills, but your critical thinking has atrophied further."
+"top of the food chain.  You can effortlessly master combat skills, but your "
+"critical thinking has atrophied further."
 msgstr ""
-"你是顶级掠食者，你的意识和大脑已经适应了你在世界上的新地位：食物链的巅峰。你可以毫不费力地提升及保持战斗技能，但你的批判性思维能力已进一步萎缩。"
 
 #: data/json/mutations/mutations.json
 msgid "Sapiovore"
@@ -285237,12 +285238,17 @@ msgid "You cause a short circuit!"
 msgstr "你造成了短路！"
 
 #: src/activity_actor.cpp
-msgid "Your electrohack is ruined!"
-msgstr "你的电子黑客仪损毁了！"
-
-#: src/activity_actor.cpp
 msgid "Your power is drained!"
 msgstr "你的能量被吸走了！"
+
+#: src/activity_actor.cpp
+#, c-format
+msgid "Your %s is ruined!"
+msgstr ""
+
+#: src/activity_actor.cpp
+msgid "Your electrohack is ruined!"
+msgstr "你的电子黑客仪损毁了！"
 
 #: src/activity_actor.cpp
 msgid "You cannot hack this."
@@ -289284,7 +289290,7 @@ msgstr "你丢下空%s。"
 msgid "You can't effectively throw while you're in your shell."
 msgstr "你缩在龟壳里无法有效投掷物品。"
 
-#: src/avatar_action.cpp src/game.cpp src/handle_action.cpp
+#: src/avatar_action.cpp src/game.cpp src/smash/smash.cpp
 #, c-format
 msgid "Your %s refuses to move as its batteries have been drained."
 msgstr "你的%s电量耗尽，无法移动。"
@@ -304543,7 +304549,7 @@ msgstr "你确定要用可能会碎裂的物品来砸吗？"
 msgid "Smash where?"
 msgstr "砸碎哪里？"
 
-#: src/handle_action.cpp
+#: src/handle_action.cpp src/smash/smash.cpp
 #, c-format
 msgid "You don't seem to be damaging the %s."
 msgstr "你看起来没有对 %s 造成任何损伤。"
@@ -304552,26 +304558,10 @@ msgstr "你看起来没有对 %s 造成任何损伤。"
 msgid "Are you sure you want to pulp an acid filled corpse?"
 msgstr "你确定要捣碎充满酸液的尸体吗？"
 
-#: src/handle_action.cpp src/melee.cpp
+#: src/handle_action.cpp
 #, c-format
-msgid "Your %s shatters!"
-msgstr "你的 %s 粉碎了！"
-
-#: src/handle_action.cpp
-msgid "CRACK!"
-msgstr "咔嚓！"
-
-#: src/handle_action.cpp
-msgid "Floor below destroyed!  Move where?"
-msgstr "下方地板已损坏！要移动到哪里？"
-
-#: src/handle_action.cpp
-msgid "Fall down?"
-msgstr "掉下去？"
-
-#: src/handle_action.cpp
-msgid "There's nothing there to smash!"
-msgstr "这里没有可以砸碎的东西！"
+msgid "Keep smashing the %s until it is destroyed?"
+msgstr ""
 
 #: src/handle_action.cpp
 msgid "You already have an alarm set.  What do you want to do?"
@@ -309026,6 +309016,10 @@ msgid "Portions: "
 msgstr "分量："
 
 #: src/item.cpp
+msgid "Healthy: "
+msgstr "健康："
+
+#: src/item.cpp
 msgid "* Consuming this item is <bad>addicting</bad>."
 msgstr "* 这件物品使用后会 <bad>上瘾</bad>。"
 
@@ -309042,10 +309036,6 @@ msgstr "由于<color_red>配方存在循环</color>，无法准确计算营养�
 #: src/item.cpp
 msgid "<bold>Calories (kcal)</bold>: "
 msgstr "<bold>热量（千卡）</bold>："
-
-#: src/item.cpp
-msgid "Healthy: "
-msgstr "健康："
 
 #: src/item.cpp
 msgid "Smells like: "
@@ -319450,6 +319440,11 @@ msgstr "<npcname> 用化学方法烧伤了 %s。"
 msgid "The %s cuts your hand!"
 msgstr "%s 划伤了你的手！"
 
+#: src/melee.cpp src/smash/smash.cpp
+#, c-format
+msgid "Your %s shatters!"
+msgstr "你的 %s 粉碎了！"
+
 #: src/melee.cpp
 #, c-format
 msgid "<npcname>'s %s shatters!"
@@ -326499,6 +326494,17 @@ msgid "If true, will query before disassembling items while butchering."
 msgstr "开启后，通过屠宰按键拆解物品时需要确认。"
 
 #: src/options.cpp
+msgid "Offer to smash until destroyed"
+msgstr ""
+
+#: src/options.cpp
+msgid ""
+"If true, when a smash damages furniture or terrain but does not destroy it, "
+"ask whether to keep smashing until it is destroyed.  If false, each smash "
+"command hits once."
+msgstr ""
+
+#: src/options.cpp
 msgid "Query on keybinding removal"
 msgstr "移除绑定按键前询问"
 
@@ -332285,6 +332291,51 @@ msgstr "锥形，长度为<info>%d</info>，顶角为<info>%d</info>。"
 #: src/skill.cpp
 msgid "The zen-most skill there is."
 msgstr "这是最有禅意的技能。"
+
+#: src/smash/smash.cpp
+msgid "CRACK!"
+msgstr "咔嚓！"
+
+#: src/smash/smash.cpp
+msgid "Floor below destroyed!  Move where?"
+msgstr "下方地板已损坏！要移动到哪里？"
+
+#: src/smash/smash.cpp
+msgid "Fall down?"
+msgstr "掉下去？"
+
+#: src/smash/smash.cpp
+msgid "There's nothing there to smash!"
+msgstr "这里没有可以砸碎的东西！"
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You are getting tired.  What do you want to do?"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Rest when tired, then keep smashing"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Keep smashing without rest"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Stop smashing"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+#, c-format
+msgid "You can't damage the %s any further."
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You can't catch your breath, so you stop smashing."
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You stop smashing."
+msgstr ""
 
 #: src/sounds.cpp
 msgid "Your eardrums suddenly ache!"

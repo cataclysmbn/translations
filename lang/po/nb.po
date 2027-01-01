@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2026-12-31 00:09+0000\n"
+"POT-Creation-Date: 2027-01-01 01:08+0000\n"
 "Last-Translator: Coolthulhu <Coolthulhu@gmail.com>, 2026\n"
 "Language-Team: Norwegian Bokmål (https://app.transifex.com/bn-team/teams/113585/nb/)\n"
 "MIME-Version: 1.0\n"
@@ -36271,6 +36271,11 @@ msgstr ""
 #: data/json/tool_qualities.json
 msgctxt "tool quality name"
 msgid "sleep aid"
+msgstr ""
+
+#: data/json/tool_qualities.json
+msgctxt "tool quality name"
+msgid "hacking"
 msgstr ""
 
 #: data/json/traps.json data/json/items/generic.json src/advanced_inv.cpp
@@ -124872,8 +124877,8 @@ msgstr[1] ""
 msgid ""
 "This device has many ports attached, allowing it to connect to almost any "
 "control panel or other electronic machine (but not computers).  With a "
-"little skill, it can be used to crack passwords and more.  It requires 25 "
-"charges of battery power per use."
+"little skill, it can be used to crack passwords and more.  It requires "
+"battery power per use."
 msgstr ""
 
 #: data/json/items/tool/electronics.json
@@ -150778,8 +150783,7 @@ msgstr ""
 msgid ""
 "Your brain has a lot more in common with a predatory animal than a human, "
 "making it easier to control misplaced reactions to the death of your prey.  "
-"Additionally, combat skills, which you use to hunt, are easier to learn and "
-"maintain."
+"Additionally, combat skills, which you use to hunt, are easier to learn."
 msgstr ""
 
 #: data/json/mutations/mutations.json
@@ -150790,8 +150794,8 @@ msgstr ""
 #: data/json/mutations/mutations.json
 msgid ""
 "You consider yourself something other than human and no longer empathize "
-"with them.  Combat skills are easy to learn and maintain, but your critical "
-"thinking, so characteristic to these creatures, suffers."
+"with them.  Combat skills are easy to learn, but your critical thinking, so "
+"characteristic to these creatures, suffers."
 msgstr ""
 
 #: data/json/mutations/mutations.json
@@ -150802,8 +150806,8 @@ msgstr ""
 #: data/json/mutations/mutations.json
 msgid ""
 "Your mind and brain have adapted to your new place in the world: as one on "
-"top of the food chain.  You can effortlessly master and maintain combat "
-"skills, but your critical thinking has atrophied further."
+"top of the food chain.  You can effortlessly master combat skills, but your "
+"critical thinking has atrophied further."
 msgstr ""
 
 #: data/json/mutations/mutations.json
@@ -288663,11 +288667,16 @@ msgid "You cause a short circuit!"
 msgstr ""
 
 #: src/activity_actor.cpp
-msgid "Your electrohack is ruined!"
+msgid "Your power is drained!"
 msgstr ""
 
 #: src/activity_actor.cpp
-msgid "Your power is drained!"
+#, c-format
+msgid "Your %s is ruined!"
+msgstr ""
+
+#: src/activity_actor.cpp
+msgid "Your electrohack is ruined!"
 msgstr ""
 
 #: src/activity_actor.cpp
@@ -292684,7 +292693,7 @@ msgstr ""
 msgid "You can't effectively throw while you're in your shell."
 msgstr ""
 
-#: src/avatar_action.cpp src/game.cpp src/handle_action.cpp
+#: src/avatar_action.cpp src/game.cpp src/smash/smash.cpp
 #, c-format
 msgid "Your %s refuses to move as its batteries have been drained."
 msgstr ""
@@ -307697,7 +307706,7 @@ msgstr ""
 msgid "Smash where?"
 msgstr "Knuse hvor?"
 
-#: src/handle_action.cpp
+#: src/handle_action.cpp src/smash/smash.cpp
 #, c-format
 msgid "You don't seem to be damaging the %s."
 msgstr "Du ser ikke ut til å ta skade %s."
@@ -307706,26 +307715,10 @@ msgstr "Du ser ikke ut til å ta skade %s."
 msgid "Are you sure you want to pulp an acid filled corpse?"
 msgstr ""
 
-#: src/handle_action.cpp src/melee.cpp
+#: src/handle_action.cpp
 #, c-format
-msgid "Your %s shatters!"
-msgstr "Din %s knuser!"
-
-#: src/handle_action.cpp
-msgid "CRACK!"
+msgid "Keep smashing the %s until it is destroyed?"
 msgstr ""
-
-#: src/handle_action.cpp
-msgid "Floor below destroyed!  Move where?"
-msgstr ""
-
-#: src/handle_action.cpp
-msgid "Fall down?"
-msgstr ""
-
-#: src/handle_action.cpp
-msgid "There's nothing there to smash!"
-msgstr "Det er ingenting der å knuse!"
 
 #: src/handle_action.cpp
 msgid "You already have an alarm set.  What do you want to do?"
@@ -312156,6 +312149,10 @@ msgid "Portions: "
 msgstr "Porsjoner:"
 
 #: src/item.cpp
+msgid "Healthy: "
+msgstr ""
+
+#: src/item.cpp
 msgid "* Consuming this item is <bad>addicting</bad>."
 msgstr "* Å konsumere denne tingen er <bad>dårlig</bad>"
 
@@ -312172,10 +312169,6 @@ msgstr ""
 #: src/item.cpp
 msgid "<bold>Calories (kcal)</bold>: "
 msgstr "<bold>Kalorier (kcal)</bold>\\:"
-
-#: src/item.cpp
-msgid "Healthy: "
-msgstr ""
 
 #: src/item.cpp
 msgid "Smells like: "
@@ -322551,6 +322544,11 @@ msgstr ""
 msgid "The %s cuts your hand!"
 msgstr ""
 
+#: src/melee.cpp src/smash/smash.cpp
+#, c-format
+msgid "Your %s shatters!"
+msgstr "Din %s knuser!"
+
 #: src/melee.cpp
 #, c-format
 msgid "<npcname>'s %s shatters!"
@@ -329540,6 +329538,17 @@ msgid "If true, will query before disassembling items while butchering."
 msgstr ""
 
 #: src/options.cpp
+msgid "Offer to smash until destroyed"
+msgstr ""
+
+#: src/options.cpp
+msgid ""
+"If true, when a smash damages furniture or terrain but does not destroy it, "
+"ask whether to keep smashing until it is destroyed.  If false, each smash "
+"command hits once."
+msgstr ""
+
+#: src/options.cpp
 msgid "Query on keybinding removal"
 msgstr ""
 
@@ -335286,6 +335295,51 @@ msgstr ""
 
 #: src/skill.cpp
 msgid "The zen-most skill there is."
+msgstr ""
+
+#: src/smash/smash.cpp
+msgid "CRACK!"
+msgstr ""
+
+#: src/smash/smash.cpp
+msgid "Floor below destroyed!  Move where?"
+msgstr ""
+
+#: src/smash/smash.cpp
+msgid "Fall down?"
+msgstr ""
+
+#: src/smash/smash.cpp
+msgid "There's nothing there to smash!"
+msgstr "Det er ingenting der å knuse!"
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You are getting tired.  What do you want to do?"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Rest when tired, then keep smashing"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Keep smashing without rest"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "Stop smashing"
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+#, c-format
+msgid "You can't damage the %s any further."
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You can't catch your breath, so you stop smashing."
+msgstr ""
+
+#: src/smash/smash_activity_actor.cpp
+msgid "You stop smashing."
 msgstr ""
 
 #: src/sounds.cpp
