@@ -27,15 +27,15 @@
 # 백도 <tmtm1379@gmail.com>, 2026
 # 김동현, 2026
 # 모랑랑, 2026
-# Coolthulhu <Coolthulhu@gmail.com>, 2026
-# Fruitybite, 2026
 # 김정국 <forforever12@gmail.com>, 2026
+# Fruitybite, 2027
+# Coolthulhu <Coolthulhu@gmail.com>, 2027
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2027-01-01 01:08+0000\n"
-"Last-Translator: 김정국 <forforever12@gmail.com>, 2026\n"
+"POT-Creation-Date: 2027-01-01 13:26+0000\n"
+"Last-Translator: Coolthulhu <Coolthulhu@gmail.com>, 2027\n"
 "Language-Team: Korean (https://app.transifex.com/bn-team/teams/113585/ko/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -9961,7 +9961,7 @@ msgstr "항천식제 복용"
 msgid "You have taken an antiasthmatic drug recently."
 msgstr "최근에 항천식제를 복용했습니다."
 
-#: data/json/effects.json data/json/artifact/artifact_passives.jsonc
+#: data/json/effects.json data/json/obsoletion/uncategorized.json
 msgid "Being Watched"
 msgstr "시선을 느끼는 중"
 
@@ -39456,8 +39456,8 @@ msgstr "아티팩트: 공간이동"
 
 #. ~ Description for {'str': 'Artifact Teleport'}
 #: data/json/artifact/artifact_actives.jsonc
-msgid "Randomly teleports you a short distance."
-msgstr "근거리 내 임의의 지점으로 공간이동합니다."
+msgid "Randomly teleports you a random distance."
+msgstr ""
 
 #. ~ Message for SPELL '{'str': 'Artifact Teleport'}'
 #: data/json/artifact/artifact_actives.jsonc
@@ -39854,11 +39854,6 @@ msgstr "사아아아아아아아악하아아아암!"
 #: data/json/artifact/artifact_passives.jsonc
 msgid "You debugged in this spell!  It makes you evil for 30 minutes."
 msgstr "주문으로 디버깅합니다! 30분간 사악해집니다."
-
-#. ~ Description for Being Watched
-#: data/json/artifact/artifact_passives.jsonc
-msgid "Grants nether attention for 30 minutes."
-msgstr "30분 동안 지옥의 관심을 받습니다."
 
 #: data/json/artifact/artifact_passives.jsonc
 msgid "Sap Life"
@@ -99452,16 +99447,16 @@ msgstr ""
 "준비되어있습니다."
 
 #: data/json/items/comestibles/med.json
-msgid "Lactaid"
-msgid_plural "Lactaids"
-msgstr[0] "유당 소화제"
+msgid "lactase"
+msgid_plural "lactases"
+msgstr[0] ""
 
-#. ~ Use action activation_message for {'str': 'Lactaid'}.
+#. ~ Use action activation_message for {'str': 'lactase'}.
 #: data/json/items/comestibles/med.json
-msgid "You take some lactaid."
-msgstr "유당 소화제를 복용합니다."
+msgid "You take some lactase."
+msgstr ""
 
-#. ~ Description for {'str': 'Lactaid'}
+#. ~ Description for {'str': 'lactase'}
 #: data/json/items/comestibles/med.json
 msgid ""
 "Capsules containing lactase, an enzyme essential to the digestion of milk "
@@ -190242,6 +190237,11 @@ msgstr "안쪽에 화려한 커튼이 달려있어, 시야를 가리고 빛을 �
 msgid "Dragon Scale"
 msgstr "용의 비늘"
 
+#. ~ Description for Being Watched
+#: data/json/obsoletion/uncategorized.json
+msgid "Grants nether attention for 30 minutes."
+msgstr "30분 동안 지옥의 관심을 받습니다."
+
 #. ~ Description for {'str': 'washing machine'}
 #: data/json/obsoletion/vehicle_parts.json
 msgid ""
@@ -227057,6 +227057,12 @@ msgid ""
 "  Its impacts have a chance of letting loose a blinding flashbang effect, "
 "making this weapon a double-edged sword without protection."
 msgstr ""
+
+#. ~ Name of a weapon attack of 'thunder_sigil'
+#: data/mods/Arcana_BN/items/ranged.json
+msgctxt "weapon attack"
+msgid "Jab"
+msgstr "잽"
 
 #: data/mods/Arcana_BN/items/ranged.json
 msgid "symbol of judgment"
@@ -319698,6 +319704,12 @@ msgstr "지구력 소모량: "
 msgid "Typical damage per second:"
 msgstr "예상 DPS:"
 
+#. ~ %s: name of a weapon attack, such as "Thrust"
+#: src/item.cpp
+#, c-format
+msgid "<bold>Attack</bold>: <stat>%s</stat>"
+msgstr ""
+
 #: src/item.cpp
 msgid "<bold>Melee damage</bold>:"
 msgstr "<bold>근접 피해</bold>: "
@@ -320503,6 +320515,61 @@ msgstr "%2$s의 %1$s(%3$s)"
 #, c-format
 msgid "digital copy of %s"
 msgstr "%s (디지털 복사본)"
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Bash"
+msgstr "타격"
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Close bash"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Reach bash"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Bayonet"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Cut"
+msgstr "절단"
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Reach cut"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Slash"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Stab"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Strike"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Thrust"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Reach thrust"
+msgstr ""
 
 #: src/item/book_scanning.cpp
 msgid "You need a powered reader to scan."

@@ -1,13 +1,13 @@
 # Translators:
 # Coolthulhu <Coolthulhu@gmail.com>, 2026
 # Raina Lute, 2026
-# Arif Öcal, 2026
+# Arif Öcal, 2027
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-bn\n"
-"POT-Creation-Date: 2027-01-01 01:08+0000\n"
-"Last-Translator: Arif Öcal, 2026\n"
+"POT-Creation-Date: 2027-01-01 13:26+0000\n"
+"Last-Translator: Arif Öcal, 2027\n"
 "Language-Team: Turkish (https://app.transifex.com/bn-team/teams/113585/tr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -10649,7 +10649,7 @@ msgstr "Antiasmatik ilaçlar alındı"
 msgid "You have taken an antiasthmatic drug recently."
 msgstr "Son zamanlarda bir antiasmatik ilaç aldınız."
 
-#: data/json/effects.json data/json/artifact/artifact_passives.jsonc
+#: data/json/effects.json data/json/obsoletion/uncategorized.json
 msgid "Being Watched"
 msgstr "İzleniyor"
 
@@ -40826,8 +40826,8 @@ msgstr "Eşya Teleportu"
 
 #. ~ Description for {'str': 'Artifact Teleport'}
 #: data/json/artifact/artifact_actives.jsonc
-msgid "Randomly teleports you a short distance."
-msgstr "Sizi rastgele kısa bir mesafeye ışınlar."
+msgid "Randomly teleports you a random distance."
+msgstr ""
 
 #. ~ Message for SPELL '{'str': 'Artifact Teleport'}'
 #: data/json/artifact/artifact_actives.jsonc
@@ -41227,11 +41227,6 @@ msgid "You debugged in this spell!  It makes you evil for 30 minutes."
 msgstr ""
 "Bu büyüyü hata ayıklama sırasında kullandınız!  Sizi 30 dakika boyunca kötü "
 "yapar."
-
-#. ~ Description for Being Watched
-#: data/json/artifact/artifact_passives.jsonc
-msgid "Grants nether attention for 30 minutes."
-msgstr ""
 
 #: data/json/artifact/artifact_passives.jsonc
 msgid "Sap Life"
@@ -108884,17 +108879,17 @@ msgstr ""
 " içilmeye hazır."
 
 #: data/json/items/comestibles/med.json
-msgid "Lactaid"
-msgid_plural "Lactaids"
+msgid "lactase"
+msgid_plural "lactases"
 msgstr[0] ""
 msgstr[1] ""
 
-#. ~ Use action activation_message for {'str': 'Lactaid'}.
+#. ~ Use action activation_message for {'str': 'lactase'}.
 #: data/json/items/comestibles/med.json
-msgid "You take some lactaid."
+msgid "You take some lactase."
 msgstr ""
 
-#. ~ Description for {'str': 'Lactaid'}
+#. ~ Description for {'str': 'lactase'}
 #: data/json/items/comestibles/med.json
 msgid ""
 "Capsules containing lactase, an enzyme essential to the digestion of milk "
@@ -211087,6 +211082,11 @@ msgstr ""
 msgid "Dragon Scale"
 msgstr "Ejderha Pulu"
 
+#. ~ Description for Being Watched
+#: data/json/obsoletion/uncategorized.json
+msgid "Grants nether attention for 30 minutes."
+msgstr ""
+
 #. ~ Description for {'str': 'washing machine'}
 #: data/json/obsoletion/vehicle_parts.json
 msgid ""
@@ -250466,6 +250466,12 @@ msgid ""
 "  Its impacts have a chance of letting loose a blinding flashbang effect, "
 "making this weapon a double-edged sword without protection."
 msgstr ""
+
+#. ~ Name of a weapon attack of 'thunder_sigil'
+#: data/mods/Arcana_BN/items/ranged.json
+msgctxt "weapon attack"
+msgid "Jab"
+msgstr "Direk"
 
 #: data/mods/Arcana_BN/items/ranged.json
 msgid "symbol of judgment"
@@ -347495,6 +347501,12 @@ msgstr "Dayanıklılık Maliyeti:"
 msgid "Typical damage per second:"
 msgstr "Saniye başına tipik hasar:"
 
+#. ~ %s: name of a weapon attack, such as "Thrust"
+#: src/item.cpp
+#, c-format
+msgid "<bold>Attack</bold>: <stat>%s</stat>"
+msgstr ""
+
 #: src/item.cpp
 msgid "<bold>Melee damage</bold>:"
 msgstr "<bold>Yakın dövüş hasarı</bold>:"
@@ -348326,6 +348338,61 @@ msgstr "%2$s'in %1$s'i, %3$s"
 #: src/item.cpp src/item/book_scanning.cpp
 #, c-format
 msgid "digital copy of %s"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Bash"
+msgstr "Vurma"
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Close bash"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Reach bash"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Bayonet"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Cut"
+msgstr "Kesme"
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Reach cut"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Slash"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Stab"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Strike"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Thrust"
+msgstr ""
+
+#: src/item/attack_name.cpp
+msgctxt "weapon attack"
+msgid "Reach thrust"
 msgstr ""
 
 #: src/item/book_scanning.cpp
